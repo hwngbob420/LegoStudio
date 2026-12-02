@@ -1,0 +1,2601 @@
+{
+  "title": "What If Humans Stopped Needing Sleep?",
+  "logline": "Từ đêm nay bạn không cần ngủ nữa, và cả thế giới bắt đầu bán lại thời gian đó cho bạn.",
+  "fps_world": 12,
+  "start_offset": 2.5,
+  "tail": 1.2,
+  "lines": [
+    {
+      "id": "L1",
+      "speaker": "classic_yellow",
+      "text": "It is 3:14 AM on a Tuesday.",
+      "gap_before": 0,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L2",
+      "speaker": "classic_yellow",
+      "text": "And you are wide awake.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L3",
+      "speaker": "classic_yellow",
+      "text": "Not because of three energy drinks.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L4",
+      "speaker": "classic_yellow",
+      "text": "Not because of a two-hour video rabbit hole.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L5",
+      "speaker": "classic_yellow",
+      "text": "You are awake because, as of tonight, you don't need sleep.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L6",
+      "speaker": "classic_yellow",
+      "text": "Neither does anyone else on Earth.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L7",
+      "speaker": "classic_yellow",
+      "text": "Twenty-six extra years. Handed out for free.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L8",
+      "speaker": "classic_yellow",
+      "text": "Sounds great.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L9",
+      "speaker": "classic_yellow",
+      "text": "It is also the beginning of your problem.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L10",
+      "speaker": "classic_yellow",
+      "text": "By day four, you have a plan.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L11",
+      "speaker": "classic_yellow",
+      "text": "You grab a tiny plastic wrench.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L12",
+      "speaker": "classic_yellow",
+      "text": "You start taking the bed apart, brick by brick.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L13",
+      "speaker": "classic_yellow",
+      "text": "The pieces snap together into a sofa.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L14",
+      "speaker": "classic_yellow",
+      "text": "Then a gaming desk.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L15",
+      "speaker": "classic_yellow",
+      "text": "No yawning. No dark circles. No drooping eyelids.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L16",
+      "speaker": "classic_yellow",
+      "text": "Your bedroom is now a slightly bigger living room.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L17",
+      "speaker": "classic_yellow",
+      "text": "You feel rested. Permanently.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L18",
+      "speaker": "classic_yellow",
+      "text": "Suspiciously pleased with yourself.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L19",
+      "speaker": "classic_yellow",
+      "text": "Here is why that's a problem.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L20",
+      "speaker": "classic_yellow",
+      "text": "Your brain has a cleanup crew.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L21",
+      "speaker": "classic_yellow",
+      "text": "It works mostly during sleep, flushing out waste.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L22",
+      "speaker": "classic_yellow",
+      "text": "Scientists at the University of Rochester mapped this system.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L23",
+      "speaker": "classic_yellow",
+      "text": "Without it, the waste piles up while you think and move.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L24",
+      "speaker": "classic_yellow",
+      "text": "Imagine a cleaning crew that only works while you are asleep.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L25",
+      "speaker": "classic_yellow",
+      "text": "Now imagine it quits.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L26",
+      "speaker": "classic_yellow",
+      "text": "From midnight Tuesday, the crew keeps working while you are awake.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L27",
+      "speaker": "classic_yellow",
+      "text": "No fatigue. No brain fog.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L28",
+      "speaker": "classic_yellow",
+      "text": "The cleanup crew works all night, and never clocks out.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L29",
+      "speaker": "classic_yellow",
+      "text": "Greg handles the news exactly the way you expected.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L30",
+      "speaker": "priya_lead",
+      "text": "Five goals. One whiteboard. Zero excuses.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L31",
+      "speaker": "priya_lead",
+      "text": "Spanish. Piano. A marathon. Two apps.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L32",
+      "speaker": "classic_yellow",
+      "text": "Fifty-six extra hours a week, and he has already spent them.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L33",
+      "speaker": "priya_lead",
+      "text": "Every minute I don't use is a minute someone else takes.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L34",
+      "speaker": "classic_yellow",
+      "text": "You are eating cereal at 4:15 AM.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L35",
+      "speaker": "priya_lead",
+      "text": "Do you know what this is?",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L36",
+      "speaker": "classic_yellow",
+      "text": "Greg is about to tell you.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L37",
+      "speaker": "priya_lead",
+      "text": "The human race is entering a new Renaissance.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L38",
+      "speaker": "classic_yellow",
+      "text": "He says it with complete sincerity.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L39",
+      "speaker": "priya_lead",
+      "text": "You're welcome to join. Bring a bigger whiteboard.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L40",
+      "speaker": "classic_yellow",
+      "text": "You do not own a whiteboard. Greg notices anyway.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L41",
+      "speaker": "classic_yellow",
+      "text": "Meanwhile, the economy has its first panic attack.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L42",
+      "speaker": "kofi_barista",
+      "text": "Fifty percent off, my friend! Ninety percent off!",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L43",
+      "speaker": "kofi_barista",
+      "text": "Please, just take one. They make great couches.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L44",
+      "speaker": "classic_yellow",
+      "text": "The mattress clerk pastes a new sign every hour.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L45",
+      "speaker": "kofi_barista",
+      "text": "Welcome! Today we serve NOSTALGIC BEAN WATER.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L46",
+      "speaker": "classic_yellow",
+      "text": "ZERO PURPOSE, in small print, under the price.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L47",
+      "speaker": "kofi_barista",
+      "text": "No espresso. No cold brew. Only bean water.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L48",
+      "speaker": "classic_yellow",
+      "text": "A barista stares into an empty cup.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L49",
+      "speaker": "kofi_barista",
+      "text": "Nobody needs to wake up anymore, Bricky. Why would they want espresso?",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L50",
+      "speaker": "classic_yellow",
+      "text": "Somewhere, a cash register dies mid-ring.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L51",
+      "speaker": "classic_yellow",
+      "text": "Hotels panic too.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L52",
+      "speaker": "classic_yellow",
+      "text": "Why pay two hundred dollars a night for a bed you won't lie in?",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L53",
+      "speaker": "classic_yellow",
+      "text": "So people take road trips and never stop driving.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L54",
+      "speaker": "classic_yellow",
+      "text": "They visit museums at 2:00 AM, and the halls are empty.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L55",
+      "speaker": "classic_yellow",
+      "text": "Friends hang out after work without checking their watches.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L56",
+      "speaker": "classic_yellow",
+      "text": "For fourteen glorious days, the world feels bigger.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L57",
+      "speaker": "classic_yellow",
+      "text": "Lighter. Unrushed.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L58",
+      "speaker": "classic_yellow",
+      "text": "The hotel is full. Nobody is sleeping in it.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L59",
+      "speaker": "classic_yellow",
+      "text": "Here is the honest part. The golden fortnight was good.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L60",
+      "speaker": "priya_lead",
+      "text": "Three books in two nights. Finished. Every page.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L61",
+      "speaker": "classic_yellow",
+      "text": "You read one of them. You liked the ending.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L62",
+      "speaker": "priya_lead",
+      "text": "Three books. Don't you dare call that a problem.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L63",
+      "speaker": "classic_yellow",
+      "text": "Honestly, you can't argue with that.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L64",
+      "speaker": "classic_yellow",
+      "text": "Friends were calmer. Laundry was folded. Nobody was bored.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L65",
+      "speaker": "priya_lead",
+      "text": "Nobody was sad either. That's a win.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L66",
+      "speaker": "classic_yellow",
+      "text": "For a while, the bonus was real.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L67",
+      "speaker": "classic_yellow",
+      "text": "Across the hall lives your neighbor, Clara.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L68",
+      "speaker": "classic_yellow",
+      "text": "Her bed is still there. Pillows fluffed. Quilt folded.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L69",
+      "speaker": "grandma_lin",
+      "text": "You are staring at my bed.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L70",
+      "speaker": "classic_yellow",
+      "text": "You offer to help. You still have the wrench.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L71",
+      "speaker": "grandma_lin",
+      "text": "I don't need help. I need the bed where it is.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L72",
+      "speaker": "classic_yellow",
+      "text": "You say you could take it apart in ten minutes.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L73",
+      "speaker": "grandma_lin",
+      "text": "Ten minutes is not a plan. It is a boast.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L74",
+      "speaker": "grandma_lin",
+      "text": "I like having a place to put the day, when I am done with it.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L75",
+      "speaker": "classic_yellow",
+      "text": "At ten o'clock sharp, her light clicks off.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L76",
+      "speaker": "grandma_lin",
+      "text": "Lights off. Covers on. Today is over.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L77",
+      "speaker": "classic_yellow",
+      "text": "You laugh on the way back to your room.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L78",
+      "speaker": "classic_yellow",
+      "text": "Every building has one person who refuses to update their operating system.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L79",
+      "speaker": "classic_yellow",
+      "text": "On Monday, your manager sends a message.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L80",
+      "speaker": "classic_yellow",
+      "text": "Subject: exciting all-hands meeting.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L81",
+      "speaker": "classic_yellow",
+      "text": "Exciting. That word makes your stomach drop.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L82",
+      "speaker": "classic_yellow",
+      "text": "Nothing exciting has ever started with a meeting.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L83",
+      "speaker": "classic_yellow",
+      "text": "Across the hall, at ten o'clock sharp, a light clicks off.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L84",
+      "speaker": "classic_yellow",
+      "text": "During week three, Greg makes a discovery.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L85",
+      "speaker": "priya_lead",
+      "text": "If I answer email at two in the morning, I look like a visionary.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L86",
+      "speaker": "classic_yellow",
+      "text": "Everyone else logs off at five.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L87",
+      "speaker": "priya_lead",
+      "text": "So I stay. Two unpaid hours. Then three.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L88",
+      "speaker": "classic_yellow",
+      "text": "A week later, Sarah in accounting notices the praise.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L89",
+      "speaker": "priya_lead",
+      "text": "Sarah answers at three. Good for Sarah.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L90",
+      "speaker": "classic_yellow",
+      "text": "Then four more people join in.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L91",
+      "speaker": "priya_lead",
+      "text": "Nobody loves accounting. We just hate looking uncommitted.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L92",
+      "speaker": "classic_yellow",
+      "text": "Leaving at five now looks suspiciously uncommitted.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L93",
+      "speaker": "priya_lead",
+      "text": "Four in the morning is the new five o'clock.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L94",
+      "speaker": "classic_yellow",
+      "text": "Economists have a polite name for this. A positional arms race.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L95",
+      "speaker": "classic_yellow",
+      "text": "Normal people have a less polite name for it. It mostly involves Greg.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B10"
+    },
+    {
+      "id": "L96",
+      "speaker": "classic_yellow",
+      "text": "By Month Two, the informal competition becomes official policy.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L97",
+      "speaker": "kofi_barista",
+      "text": "Good news, team! Nobody is being forced to work longer.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L98",
+      "speaker": "kofi_barista",
+      "text": "We are simply re-aligning the standard shift with modern biological capacity.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L99",
+      "speaker": "classic_yellow",
+      "text": "Pastel green slides. That is how you know bad news is coming.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L100",
+      "speaker": "kofi_barista",
+      "text": "Old standard day: eight hours. New standard: twelve.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L101",
+      "speaker": "classic_yellow",
+      "text": "By Month Five, competitive firms expect fourteen to sixteen.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L102",
+      "speaker": "kofi_barista",
+      "text": "Fourteen hours is the new normal, folks! Sixteen is the new fun!",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L103",
+      "speaker": "classic_yellow",
+      "text": "Overnight pay differentials are cancelled. Immediately.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L104",
+      "speaker": "kofi_barista",
+      "text": "Nighttime is now just daytime with slightly moodier lighting.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L105",
+      "speaker": "classic_yellow",
+      "text": "The eight-hour workday was built for a species that needed eight hours of sleep.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L106",
+      "speaker": "classic_yellow",
+      "text": "You are no longer that species.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L107",
+      "speaker": "kofi_barista",
+      "text": "Questions? Please don't ask me about sleep. Sleep is over.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L108",
+      "speaker": "classic_yellow",
+      "text": "Nobody in the room laughs. Vance does.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B11"
+    },
+    {
+      "id": "L109",
+      "speaker": "classic_yellow",
+      "text": "Here is the honest counterpoint. Sleep is not new.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L110",
+      "speaker": "classic_yellow",
+      "text": "Historian Roger Ekirch recorded hundreds of old accounts.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L111",
+      "speaker": "classic_yellow",
+      "text": "Before cheap light, many people slept in two separate parts.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L112",
+      "speaker": "classic_yellow",
+      "text": "They woke for an hour in the middle of the night.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L113",
+      "speaker": "classic_yellow",
+      "text": "Some of them just sat by the hearth.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L114",
+      "speaker": "classic_yellow",
+      "text": "Then artificial light and factory schedules arrived.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L115",
+      "speaker": "classic_yellow",
+      "text": "Society did not use the extra lit hours for poetry.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L116",
+      "speaker": "classic_yellow",
+      "text": "It used them to keep the machines running past sunset.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L117",
+      "speaker": "classic_yellow",
+      "text": "The market doesn't see leisure.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L118",
+      "speaker": "classic_yellow",
+      "text": "Remember Vance's moodier lighting? It sees unbilled inventory.",
+      "gap_before": 0.35,
+      "block": "b04",
+      "beat": "B12"
+    },
+    {
+      "id": "L119",
+      "speaker": "classic_yellow",
+      "text": "Then school. Students have no biological excuse anymore.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B13"
+    },
+    {
+      "id": "L120",
+      "speaker": "classic_yellow",
+      "text": "A late assignment is now a personal choice, says the teacher.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B13"
+    },
+    {
+      "id": "L121",
+      "speaker": "classic_yellow",
+      "text": "Homework doubles in a single semester.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B13"
+    },
+    {
+      "id": "L122",
+      "speaker": "classic_yellow",
+      "text": "The optional midnight study lab quietly becomes mandatory.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B13"
+    },
+    {
+      "id": "L123",
+      "speaker": "classic_yellow",
+      "text": "Attendance is taken at 2:00 AM. You are present, every time.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B13"
+    },
+    {
+      "id": "L124",
+      "speaker": "classic_yellow",
+      "text": "Nobody asks whether you are tired.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B13"
+    },
+    {
+      "id": "L125",
+      "speaker": "classic_yellow",
+      "text": "Nobody is allowed to be tired anymore.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B13"
+    },
+    {
+      "id": "L126",
+      "speaker": "classic_yellow",
+      "text": "At the start of Month Four, your lease comes up for renewal.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B14"
+    },
+    {
+      "id": "L127",
+      "speaker": "kofi_barista",
+      "text": "Good news, friend! We have exciting news about space efficiency.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B14"
+    },
+    {
+      "id": "L128",
+      "speaker": "classic_yellow",
+      "text": "Two workers arrive on Thursday, wearing yellow hardhats.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B14"
+    },
+    {
+      "id": "L129",
+      "speaker": "kofi_barista",
+      "text": "Humans don't need horizontal furniture anymore. Isn't that wonderful?",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B14"
+    },
+    {
+      "id": "L130",
+      "speaker": "classic_yellow",
+      "text": "They unclip your wall and slide it six feet inward.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B14"
+    },
+    {
+      "id": "L131",
+      "speaker": "kofi_barista",
+      "text": "Your old bedroom is now a micro-studio, for someone new!",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B14"
+    },
+    {
+      "id": "L132",
+      "speaker": "classic_yellow",
+      "text": "You try to push your chair back. You hit the wall.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B14"
+    },
+    {
+      "id": "L133",
+      "speaker": "kofi_barista",
+      "text": "Plenty of room, friend. Just don't move much.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B14"
+    },
+    {
+      "id": "L134",
+      "speaker": "classic_yellow",
+      "text": "Your new neighbor moves in the same week.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B15"
+    },
+    {
+      "id": "L135",
+      "speaker": "max_dev",
+      "text": "Hi. I'm starting my acoustic guitar now.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B15"
+    },
+    {
+      "id": "L136",
+      "speaker": "classic_yellow",
+      "text": "It is 3:00 AM, and the guitar is out of tune.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B15"
+    },
+    {
+      "id": "L137",
+      "speaker": "max_dev",
+      "text": "Nobody sleeps here anymore. That's the point.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B15"
+    },
+    {
+      "id": "L138",
+      "speaker": "classic_yellow",
+      "text": "Every string comes through the thin wall, clear as a doorbell.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B15"
+    },
+    {
+      "id": "L139",
+      "speaker": "max_dev",
+      "text": "You can hear it from your desk? Good. That's the third song.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B15"
+    },
+    {
+      "id": "L140",
+      "speaker": "classic_yellow",
+      "text": "You are stuck between a wall, a desk, and a guitar.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B15"
+    },
+    {
+      "id": "L141",
+      "speaker": "classic_yellow",
+      "text": "Behind that wall is where your bed used to be.",
+      "gap_before": 0.35,
+      "block": "b05",
+      "beat": "B15"
+    },
+    {
+      "id": "L142",
+      "speaker": "classic_yellow",
+      "text": "Now, do the math.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L143",
+      "speaker": "classic_yellow",
+      "text": "Rent goes up twelve percent, because the listing now says zero-bedroom living.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L144",
+      "speaker": "classic_yellow",
+      "text": "Your utility bill triples. The lights never turn off.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L145",
+      "speaker": "classic_yellow",
+      "text": "Air conditioning never gets a night off.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L146",
+      "speaker": "classic_yellow",
+      "text": "Grocery bills climb thirty percent.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L147",
+      "speaker": "classic_yellow",
+      "text": "Awake humans burn more calories, so they eat four meals a day.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L148",
+      "speaker": "classic_yellow",
+      "text": "Remember the twenty-six extra years?",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L149",
+      "speaker": "classic_yellow",
+      "text": "You are working fourteen-hour shifts now.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L150",
+      "speaker": "classic_yellow",
+      "text": "And paying for a fourth meal, just to stay where you were.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L151",
+      "speaker": "classic_yellow",
+      "text": "The free time didn't vanish.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L152",
+      "speaker": "classic_yellow",
+      "text": "It was digested, and billed back to you.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B16"
+    },
+    {
+      "id": "L153",
+      "speaker": "classic_yellow",
+      "text": "Pause here for a second.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B17"
+    },
+    {
+      "id": "L154",
+      "speaker": "classic_yellow",
+      "text": "Be honest with yourself.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B17"
+    },
+    {
+      "id": "L155",
+      "speaker": "classic_yellow",
+      "text": "Say tonight is that Tuesday, and eight guaranteed hours are added to your life.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B17"
+    },
+    {
+      "id": "L156",
+      "speaker": "classic_yellow",
+      "text": "What is the very first thing you would do?",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B17"
+    },
+    {
+      "id": "L157",
+      "speaker": "classic_yellow",
+      "text": "Learn a skill? Grind a side hustle? Catch up on a show?",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B17"
+    },
+    {
+      "id": "L158",
+      "speaker": "classic_yellow",
+      "text": "Drop it in the comments. We will wait.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B17"
+    },
+    {
+      "id": "L159",
+      "speaker": "classic_yellow",
+      "text": "For a long time, four little words ended every awkward conversation.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B18"
+    },
+    {
+      "id": "L160",
+      "speaker": "classic_yellow",
+      "text": "Sorry, I was asleep.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B18"
+    },
+    {
+      "id": "L161",
+      "speaker": "classic_yellow",
+      "text": "Nobody could argue with it.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B18"
+    },
+    {
+      "id": "L162",
+      "speaker": "classic_yellow",
+      "text": "Your boss can't demand an answer from an unconscious person.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B18"
+    },
+    {
+      "id": "L163",
+      "speaker": "classic_yellow",
+      "text": "Your friends can't be offended if you leave them on read at 1:00 AM.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B18"
+    },
+    {
+      "id": "L164",
+      "speaker": "classic_yellow",
+      "text": "Sleep was the one respectable way to resign from being seen.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B18"
+    },
+    {
+      "id": "L165",
+      "speaker": "classic_yellow",
+      "text": "Now that shield is shattered.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B18"
+    },
+    {
+      "id": "L166",
+      "speaker": "classic_yellow",
+      "text": "Everybody knows nobody is asleep.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B18"
+    },
+    {
+      "id": "L167",
+      "speaker": "classic_yellow",
+      "text": "At 2:42 AM, your phone buzzes.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L168",
+      "speaker": "kofi_barista",
+      "text": "Quick edit on the slide deck, friend. Can you do it now?",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L169",
+      "speaker": "classic_yellow",
+      "text": "You don't answer. You stare at the screen.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L170",
+      "speaker": "classic_yellow",
+      "text": "Ten minutes pass. Then twenty.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L171",
+      "speaker": "kofi_barista",
+      "text": "Hey, saw you were active earlier. Everything okay?",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L172",
+      "speaker": "classic_yellow",
+      "text": "Silence used to be a neutral thing.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L173",
+      "speaker": "kofi_barista",
+      "text": "Now silence is a decision, Bricky. A cold one.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L174",
+      "speaker": "classic_yellow",
+      "text": "Ignoring a message at 3 AM now means walking away while staring at someone.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L175",
+      "speaker": "classic_yellow",
+      "text": "You try the old line anyway. Sorry, I was asleep.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L176",
+      "speaker": "kofi_barista",
+      "text": "Nobody is buying that one, friend.",
+      "gap_before": 0.35,
+      "block": "b06",
+      "beat": "B19"
+    },
+    {
+      "id": "L177",
+      "speaker": "classic_yellow",
+      "text": "Rush hour traffic at 2:30 in the morning.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L178",
+      "speaker": "classic_yellow",
+      "text": "Construction crews jackhammer the street at 4:00 AM.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L179",
+      "speaker": "classic_yellow",
+      "text": "Noise ordinances were only ever written for people who sleep.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L180",
+      "speaker": "classic_yellow",
+      "text": "Then your new neighbor picks 3:15 AM to hang shelves.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L181",
+      "speaker": "max_dev",
+      "text": "Power drill. Good for shelves.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L182",
+      "speaker": "classic_yellow",
+      "text": "You knock on his door. He opens it, drill still running.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L183",
+      "speaker": "max_dev",
+      "text": "Hey. Is there a problem?",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L184",
+      "speaker": "classic_yellow",
+      "text": "You open your mouth to complain.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L185",
+      "speaker": "max_dev",
+      "text": "It's 3:15. Everybody's up.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L186",
+      "speaker": "classic_yellow",
+      "text": "He looks genuinely confused.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L187",
+      "speaker": "classic_yellow",
+      "text": "You realize you don't actually have an answer.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L188",
+      "speaker": "max_dev",
+      "text": "Let me know if it's too loud. I'll keep drilling.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B20"
+    },
+    {
+      "id": "L189",
+      "speaker": "classic_yellow",
+      "text": "Then comes the dinner party with no exit ramp.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L190",
+      "speaker": "classic_yellow",
+      "text": "Bedtime used to end every visit. Someone yawns, checks a watch, and leaves.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L191",
+      "speaker": "classic_yellow",
+      "text": "Without sleep, there is no polite way out.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L192",
+      "speaker": "classic_yellow",
+      "text": "By 1:30 AM, every topic is gone.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L193",
+      "speaker": "max_dev",
+      "text": "So. The weather.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L194",
+      "speaker": "classic_yellow",
+      "text": "By 2:45, four adults are reading the labels on a bag of chips.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L195",
+      "speaker": "max_dev",
+      "text": "Sodium is high. Did you know that?",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L196",
+      "speaker": "classic_yellow",
+      "text": "Nobody blinks first.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L197",
+      "speaker": "max_dev",
+      "text": "I have run out of things to say to you people.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L198",
+      "speaker": "max_dev",
+      "text": "I would like to sit alone now.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L199",
+      "speaker": "classic_yellow",
+      "text": "Everyone looks relieved.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L200",
+      "speaker": "max_dev",
+      "text": "Good. Bye.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B21"
+    },
+    {
+      "id": "L201",
+      "speaker": "classic_yellow",
+      "text": "Near the end of Year One, you drop off a charger at Greg's place.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L202",
+      "speaker": "classic_yellow",
+      "text": "He hasn't touched the Spanish app in seven months.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L203",
+      "speaker": "priya_lead",
+      "text": "The marathon? Month four. Gone.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L204",
+      "speaker": "classic_yellow",
+      "text": "He works fourteen-hour shifts plus a four-hour weekend contract.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L205",
+      "speaker": "priya_lead",
+      "text": "Financially, I'm doing great.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L206",
+      "speaker": "classic_yellow",
+      "text": "He stands in the kitchen, staring at a microwave.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L207",
+      "speaker": "classic_yellow",
+      "text": "The door is closed. The timer says zero. The microwave is off.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L208",
+      "speaker": "classic_yellow",
+      "text": "You ask what he is heating up.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L209",
+      "speaker": "priya_lead",
+      "text": "Nothing. I'm just standing here.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L210",
+      "speaker": "classic_yellow",
+      "text": "Behind him, the whiteboard still says SPANISH.",
+      "gap_before": 0.35,
+      "block": "b07",
+      "beat": "B22"
+    },
+    {
+      "id": "L211",
+      "speaker": "priya_lead",
+      "text": "Can I ask you something?",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B23"
+    },
+    {
+      "id": "L212",
+      "speaker": "classic_yellow",
+      "text": "Greg doesn't wait for an answer.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B23"
+    },
+    {
+      "id": "L213",
+      "speaker": "priya_lead",
+      "text": "When did you last want to do something?",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B23"
+    },
+    {
+      "id": "L214",
+      "speaker": "classic_yellow",
+      "text": "Not to fill the hour. Not to make the noise stop.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B23"
+    },
+    {
+      "id": "L215",
+      "speaker": "priya_lead",
+      "text": "Just want it. For real.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B23"
+    },
+    {
+      "id": "L216",
+      "speaker": "classic_yellow",
+      "text": "You open your mouth to make a joke.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B23"
+    },
+    {
+      "id": "L217",
+      "speaker": "classic_yellow",
+      "text": "Nothing comes out. Not even a sarcastic one.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B23"
+    },
+    {
+      "id": "L218",
+      "speaker": "priya_lead",
+      "text": "Me neither.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B23"
+    },
+    {
+      "id": "L219",
+      "speaker": "classic_yellow",
+      "text": "In Year Two, the doctors finally admit something is wrong.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L220",
+      "speaker": "classic_yellow",
+      "text": "Not with your body. Every blood test comes back spotless.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L221",
+      "speaker": "classic_yellow",
+      "text": "Your heart is perfect. Your brain runs at peak efficiency.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L222",
+      "speaker": "classic_yellow",
+      "text": "The problem is what happens when you remove the commas from time.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L223",
+      "speaker": "classic_yellow",
+      "text": "Sleep is the line between chapters.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L224",
+      "speaker": "classic_yellow",
+      "text": "You close your eyes on Monday. You wake up on Tuesday.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L225",
+      "speaker": "classic_yellow",
+      "text": "Without that curtain, the days bleed into one hallway with no doors.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L226",
+      "speaker": "classic_yellow",
+      "text": "You can't tell if the argument was yesterday or four months ago.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L227",
+      "speaker": "classic_yellow",
+      "text": "The sun rises and sets. It feels like a light switch.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L228",
+      "speaker": "classic_yellow",
+      "text": "Psychologists call it Temporal Drift. Everyone else calls it the Long Tuesday.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B24"
+    },
+    {
+      "id": "L229",
+      "speaker": "classic_yellow",
+      "text": "Here is what else sleep does.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L230",
+      "speaker": "classic_yellow",
+      "text": "During REM, the brain replays hard experiences.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L231",
+      "speaker": "classic_yellow",
+      "text": "It keeps the facts, and it files down the sting.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L232",
+      "speaker": "classic_yellow",
+      "text": "Researchers at UC Berkeley describe it as overnight emotional therapy.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L233",
+      "speaker": "classic_yellow",
+      "text": "That is why sleeping on it actually works.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L234",
+      "speaker": "classic_yellow",
+      "text": "Now take REM away.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L235",
+      "speaker": "classic_yellow",
+      "text": "Nothing gets filed down.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L236",
+      "speaker": "classic_yellow",
+      "text": "An awkward comment from three weeks ago still makes your chest tighten.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L237",
+      "speaker": "classic_yellow",
+      "text": "Grief doesn't soften into a sad memory.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L238",
+      "speaker": "classic_yellow",
+      "text": "It sits on the couch with you for six hundred hours.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L239",
+      "speaker": "classic_yellow",
+      "text": "People don't go zombie. They just get brittle.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L240",
+      "speaker": "classic_yellow",
+      "text": "Across the hall, Clara's light clicks off. It's ten o'clock.",
+      "gap_before": 0.35,
+      "block": "b08",
+      "beat": "B25"
+    },
+    {
+      "id": "L241",
+      "speaker": "classic_yellow",
+      "text": "Two weeks ago, you tripped in front of the office elevator.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L242",
+      "speaker": "classic_yellow",
+      "text": "Everyone saw. Someone laughed. You laughed too, a little.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L243",
+      "speaker": "classic_yellow",
+      "text": "That moment should have faded by now.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L244",
+      "speaker": "classic_yellow",
+      "text": "It doesn't fade. It hovers.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L245",
+      "speaker": "classic_yellow",
+      "text": "A red block floats right in front of your face.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L246",
+      "speaker": "classic_yellow",
+      "text": "It is stamped with that tiny, embarrassing moment.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L247",
+      "speaker": "classic_yellow",
+      "text": "Day after day, it stays bright and sharp.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L248",
+      "speaker": "classic_yellow",
+      "text": "Inches from your eyes.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L249",
+      "speaker": "classic_yellow",
+      "text": "Your chest tightens as if it happened ninety seconds ago.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B26"
+    },
+    {
+      "id": "L250",
+      "speaker": "classic_yellow",
+      "text": "Nobody dreams anymore.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B27"
+    },
+    {
+      "id": "L251",
+      "speaker": "classic_yellow",
+      "text": "No flying. No strange old friends. No midnight sparks.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B27"
+    },
+    {
+      "id": "L252",
+      "speaker": "classic_yellow",
+      "text": "Movies, paintings, and songs still get made, faster than ever.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B27"
+    },
+    {
+      "id": "L253",
+      "speaker": "classic_yellow",
+      "text": "They feel sterile. Logical. Predictable.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B27"
+    },
+    {
+      "id": "L254",
+      "speaker": "classic_yellow",
+      "text": "Symmetrical movie number four.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B27"
+    },
+    {
+      "id": "L255",
+      "speaker": "classic_yellow",
+      "text": "Accurate painting of a chair.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B27"
+    },
+    {
+      "id": "L256",
+      "speaker": "classic_yellow",
+      "text": "Like a committee that has been awake for nineteen months.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B27"
+    },
+    {
+      "id": "L257",
+      "speaker": "classic_yellow",
+      "text": "Nobody on the committee ever daydreams.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B27"
+    },
+    {
+      "id": "L258",
+      "speaker": "classic_yellow",
+      "text": "At 3:14 AM, you stand outside Apartment 4B and knock softly.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L259",
+      "speaker": "grandma_lin",
+      "text": "Come in. The door is open.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L260",
+      "speaker": "classic_yellow",
+      "text": "Inside, the lights are off. Only streetlight touches her bed.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L261",
+      "speaker": "classic_yellow",
+      "text": "You ask the obvious question.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L262",
+      "speaker": "classic_yellow",
+      "text": "Did you somehow keep the ability to sleep?",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L263",
+      "speaker": "grandma_lin",
+      "text": "Oh, no.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L264",
+      "speaker": "grandma_lin",
+      "text": "I'm just as awake as you are.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L265",
+      "speaker": "grandma_lin",
+      "text": "I turn the lights off at ten. Get under the covers.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L266",
+      "speaker": "grandma_lin",
+      "text": "And decide that today is over.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L267",
+      "speaker": "classic_yellow",
+      "text": "You stand in the hallway for a long time after she closes the door.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L268",
+      "speaker": "classic_yellow",
+      "text": "For the first time in two and a half years, someone said something that makes sense.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L269",
+      "speaker": "classic_yellow",
+      "text": "Lights off. Covers on. Today is over.",
+      "gap_before": 0.35,
+      "block": "b09",
+      "beat": "B28"
+    },
+    {
+      "id": "L270",
+      "speaker": "classic_yellow",
+      "text": "The queue stretches down the rainy alley.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L271",
+      "speaker": "classic_yellow",
+      "text": "The sign reads OFF-SWITCH. Five hundred dollars. Twenty minutes.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L272",
+      "speaker": "priya_lead",
+      "text": "Two hours in line. I'm not wasting it.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L273",
+      "speaker": "classic_yellow",
+      "text": "Five people ahead of you, Greg holds his coat collar tight.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L274",
+      "speaker": "priya_lead",
+      "text": "Add-on: simulated rain on a tin roof. Forty dollars.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L275",
+      "speaker": "classic_yellow",
+      "text": "Add-on: someone knocks at minute nineteen to say it's morning. Twenty-five dollars.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L276",
+      "speaker": "priya_lead",
+      "text": "I'm not wasting my nothing.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L277",
+      "speaker": "classic_yellow",
+      "text": "Greg pauses in the rain.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L278",
+      "speaker": "priya_lead",
+      "text": "I'm optimizing it.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L279",
+      "speaker": "classic_yellow",
+      "text": "Nobody in line laughs.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L280",
+      "speaker": "classic_yellow",
+      "text": "Greg stares at his wet shoes instead.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B29"
+    },
+    {
+      "id": "L281",
+      "speaker": "classic_yellow",
+      "text": "Further back, half-hidden under a tailored umbrella, is Mr. Vance.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L282",
+      "speaker": "classic_yellow",
+      "text": "No corporate smile this time. Just a blank, tired face.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L283",
+      "speaker": "kofi_barista",
+      "text": "Good morning, friend. Lovely weather for a quiet hour.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L284",
+      "speaker": "classic_yellow",
+      "text": "He is paying twenty-five dollars a minute for nothing.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L285",
+      "speaker": "kofi_barista",
+      "text": "Five hundred dollars for twenty minutes of nothing. Worth every cent.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L286",
+      "speaker": "classic_yellow",
+      "text": "He is the man who announced the fourteen-hour day.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L287",
+      "speaker": "kofi_barista",
+      "text": "Nighttime is daytime with moodier lighting. Remember?",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L288",
+      "speaker": "classic_yellow",
+      "text": "He does not smile when he says it.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L289",
+      "speaker": "kofi_barista",
+      "text": "The line moves when it wants to, friend.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B30"
+    },
+    {
+      "id": "L290",
+      "speaker": "classic_yellow",
+      "text": "Your turn comes. You step inside the dark box.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L291",
+      "speaker": "classic_yellow",
+      "text": "The heavy door clicks shut.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L292",
+      "speaker": "classic_yellow",
+      "text": "Three full seconds of pure black. Nobody needs an edit.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L293",
+      "speaker": "classic_yellow",
+      "text": "Then: beep, beep, beep.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L294",
+      "speaker": "classic_yellow",
+      "text": "The door swings open into blinding white lobby light.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L295",
+      "speaker": "classic_yellow",
+      "text": "A smiling attendant reminds you to rate your relaxation in the app.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L296",
+      "speaker": "classic_yellow",
+      "text": "Something clicks in your head. Not an epiphany. Just ridiculous.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L297",
+      "speaker": "classic_yellow",
+      "text": "Five hundred dollars for the thing Clara does for free at ten o'clock.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L298",
+      "speaker": "classic_yellow",
+      "text": "Five people back, Greg is still optimizing.",
+      "gap_before": 0.35,
+      "block": "b10",
+      "beat": "B31"
+    },
+    {
+      "id": "L299",
+      "speaker": "classic_yellow",
+      "text": "Back in your apartment, you find the storage bin in the closet.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L300",
+      "speaker": "classic_yellow",
+      "text": "Clara's voice drifts across the hall.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L301",
+      "speaker": "grandma_lin",
+      "text": "Still have the wrench?",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L302",
+      "speaker": "classic_yellow",
+      "text": "You do. It was in the bin all along.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L303",
+      "speaker": "grandma_lin",
+      "text": "Good. Beds should be built, not bought.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L304",
+      "speaker": "classic_yellow",
+      "text": "You kneel in the narrow gap between your desk and the moved wall.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L305",
+      "speaker": "classic_yellow",
+      "text": "It barely fits anymore. Your landlord made sure of that.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L306",
+      "speaker": "classic_yellow",
+      "text": "Click. Click. Click.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L307",
+      "speaker": "grandma_lin",
+      "text": "Smaller bed. Same bed.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L308",
+      "speaker": "classic_yellow",
+      "text": "You lay a single pillow on it.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L309",
+      "speaker": "classic_yellow",
+      "text": "It is smaller now. It still holds you.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B32"
+    },
+    {
+      "id": "L310",
+      "speaker": "classic_yellow",
+      "text": "You walk back through the bright, noisy street.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L311",
+      "speaker": "classic_yellow",
+      "text": "You ignore the buzzing phone on your desk.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L312",
+      "speaker": "classic_yellow",
+      "text": "You lie down on the bed and reach for the light switch.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L313",
+      "speaker": "classic_yellow",
+      "text": "Your body doesn't drift away.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L314",
+      "speaker": "classic_yellow",
+      "text": "Your brain keeps humming, wide awake and spotless.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L315",
+      "speaker": "classic_yellow",
+      "text": "You aren't going to sleep. You aren't going to dream.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L316",
+      "speaker": "classic_yellow",
+      "text": "You are just going to lie here in the dark, and refuse to answer your phone.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L317",
+      "speaker": "classic_yellow",
+      "text": "What you needed was never a switch.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L318",
+      "speaker": "classic_yellow",
+      "text": "It was a locked door, between yesterday and tomorrow.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B33"
+    },
+    {
+      "id": "L319",
+      "speaker": "classic_yellow",
+      "text": "Step 1 was never the bed.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B34"
+    },
+    {
+      "id": "L320",
+      "speaker": "classic_yellow",
+      "text": "The bed was just the proof.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B34"
+    },
+    {
+      "id": "L321",
+      "speaker": "classic_yellow",
+      "text": "The market will happily sell you a dark box.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B34"
+    },
+    {
+      "id": "L322",
+      "speaker": "classic_yellow",
+      "text": "Clara has been doing it for free, across the hall.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B34"
+    },
+    {
+      "id": "L323",
+      "speaker": "classic_yellow",
+      "text": "So here is the real instruction.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B34"
+    },
+    {
+      "id": "L324",
+      "speaker": "classic_yellow",
+      "text": "Step 2: Turn off the lights, and decide today is over. It's free.",
+      "gap_before": 0.35,
+      "block": "b11",
+      "beat": "B34"
+    }
+  ]
+}

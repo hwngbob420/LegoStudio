@@ -1,0 +1,63 @@
+{
+  "stage": "beats",
+  "rounds": [
+    {
+      "round": 1,
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "hook",
+          "pass": true,
+          "reason": "B1 đặt xung đột ngay câu đầu: không còn cần ngủ và đó là rắc rối."
+        },
+        {
+          "id": "one_idea",
+          "pass": true,
+          "reason": "Cả tập chỉ về một ý: giấc ngủ là cánh cửa khóa giữa các ngày, thị trường bán lại nó."
+        },
+        {
+          "id": "viewpoint",
+          "pass": true,
+          "reason": "Quan điểm nêu rõ ở twist B31 và payoff B33, và chốt ở B34."
+        },
+        {
+          "id": "escalation",
+          "pass": true,
+          "reason": "Ba bậc có số liệu: +56 giờ (B4), 8->12->14 giờ (B11), 12%/x3/30% (B16)."
+        },
+        {
+          "id": "twist",
+          "pass": true,
+          "reason": "Clara có tắt đèn 10 giờ được gài từ B8 và B9, nên lật ở B28 và B31 là hợp lý khi nhìn lại."
+        },
+        {
+          "id": "value_shift",
+          "pass": true,
+          "reason": "Mọi nhịp đều có value_shift khác nhau, không có nhịp đứng yên."
+        },
+        {
+          "id": "button",
+          "pass": true,
+          "reason": "B34 là 'STEP 2: ...' gọi lại STEP 1 và nói đúng ý tập."
+        },
+        {
+          "id": "on_screen",
+          "pass": true,
+          "reason": "Mỗi nhịp có thẻ chữ hoặc biểu đồ (giờ, phần trăm, bảng giá, bộ đếm)."
+        },
+        {
+          "id": "cast_fit",
+          "pass": true,
+          "reason": "Priya là Greg hăng hái rồi rỗng; Kofi là Vance ấm áp, lạnh lùng; Max là hàng xóm mệt mỏi deadpan; Grandma Lin là Clara điềm tĩnh; Bricky là người kể ngây thơ."
+        },
+        {
+          "id": "length_fit",
+          "pass": true,
+          "reason": "Tổng 330 câu, trong khoảng 308–400."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    }
+  ]
+}

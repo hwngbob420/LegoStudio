@@ -1,0 +1,63 @@
+{
+  "stage": "beats",
+  "rounds": [
+    {
+      "round": 1,
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "hook",
+          "pass": true,
+          "reason": "B1 đặt xung đột ngay: chìa khóa, viên gạch lỏng, hành lang có tên Bricky. Câu thoại đầu cần giữ đúng xung đột này."
+        },
+        {
+          "id": "one_idea",
+          "pass": true,
+          "reason": "Cả tập xoay quanh một ý: ta chỉ ghi lần trúng nên đời có vẻ bị sắp đặt. Người xem nói lại được trong một câu."
+        },
+        {
+          "id": "viewpoint",
+          "pass": true,
+          "reason": "Thông điệp lộ ở cú lật B26 và được nhắc lại ở câu chốt B40: ghi cả lần trượt."
+        },
+        {
+          "id": "escalation",
+          "pass": true,
+          "reason": "Có nhiều hơn hai bậc leo thang có số đo: B5 (thời tiết), B7 (3.812 mục), B14 (47 đèn xanh), B19 (xe 14 ở 3 chỗ), B29 (97%)."
+        },
+        {
+          "id": "twist",
+          "pass": true,
+          "reason": "Cú lật B26 (máy hủy giấy) được gài từ B3 (sổ ghi chép, Again) và B7 (3.812 trùng hợp đã ghi)."
+        },
+        {
+          "id": "value_shift",
+          "pass": true,
+          "reason": "Mỗi beat có giá trị đổi rõ, từ yên ổn -> hoảng ... đến tỉnh táo -> đồng ý. Không có nhịp đứng yên."
+        },
+        {
+          "id": "button",
+          "pass": true,
+          "reason": "B40 chốt bằng Step 4 và đúng ý tập, với câu hài Count the misses too."
+        },
+        {
+          "id": "on_screen",
+          "pass": true,
+          "reason": "Mọi nhịp đều có on_screen (núm, biểu đồ, bảng, mũi tên, sổ) phục vụ giải thích."
+        },
+        {
+          "id": "cast_fit",
+          "pass": true,
+          "reason": "Bricky ngây thơ, Max deadpan mệt mỏi, Priya tự mãn, Lin chẳng ấn tượng, Kofi vui quá đà. Không có vai nào trùng nhau."
+        },
+        {
+          "id": "length_fit",
+          "pass": true,
+          "reason": "Tổng 261 câu, trong khoảng 218–375."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "stage": "beats",
+  "rounds": [
+    {
+      "round": 1,
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "hook",
+          "pass": true,
+          "reason": "Câu đầu 'Your phone sent you a weekly report. It counts what you didn't do.' đặt xung đột và câu hỏi ngay."
+        },
+        {
+          "id": "one_idea",
+          "pass": true,
+          "reason": "Cả tập chỉ nói: đếm việc bỏ lỡ gây tự trách; thêm một hành động nhỏ là đủ."
+        },
+        {
+          "id": "viewpoint",
+          "pass": true,
+          "reason": "Thông điệp hiện rõ ở cú lật B7 (bạn đã làm người khác tốt hơn) và câu chốt B9."
+        },
+        {
+          "id": "escalation",
+          "pass": true,
+          "reason": "B3 (1 cuộc trò chuyện), B4 (1 ý tưởng bị mất), B5 (23 lần, 3,3 mỗi ngày) leo thang có số liệu cụ thể."
+        },
+        {
+          "id": "twist",
+          "pass": true,
+          "reason": "Nụ cười của Kofi ở B3 được gài trước; B7 lộ ra đó là người lạ đã được làm vui, hợp lý khi nhìn lại."
+        },
+        {
+          "id": "value_shift",
+          "pass": true,
+          "reason": "Mỗi nhịp đổi một giá trị: yên tâm->lo, ngủ quên->nhận ra, bình thường->bỏ lỡ, im lặng->mất công, hoảng->hờ hững, tự trách->nghi ngờ, tự trách->ấm lòng, ngại->nhẹ lòng, sợ->hành động."
+        },
+        {
+          "id": "button",
+          "pass": true,
+          "reason": "Câu chốt 'Step 2: Send one more message. Just one.' đúng dạng Step N, vừa hài vừa đúng ý tập."
+        },
+        {
+          "id": "on_screen",
+          "pass": true,
+          "reason": "Mỗi nhịp có thẻ chữ hoặc biểu đồ phục vụ việc đếm và giải thích."
+        },
+        {
+          "id": "cast_fit",
+          "pass": true,
+          "reason": "Bricky ngây thơ dẫn chuyện; Max mệt deadpan; Kofi ấm áp hay vui; Priya tự mãn; Bà Lin hờ hững, đúng bible."
+        },
+        {
+          "id": "length_fit",
+          "pass": true,
+          "reason": "Tổng 16 câu, trong khoảng 11–19."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    }
+  ]
+}

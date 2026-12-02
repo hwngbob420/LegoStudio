@@ -1,0 +1,117 @@
+{
+  "title": "Báo cáo tuần thầm lặng",
+  "logline": "Điện thoại đếm những điều bạn không làm, và một tin nhắn nhỏ là đủ để bắt đầu lại.",
+  "fps_world": 12,
+  "start_offset": 2.5,
+  "tail": 1.2,
+  "lines": [
+    {
+      "id": "L1",
+      "speaker": "classic_yellow",
+      "text": "Your phone sent you a weekly report.",
+      "gap_before": 0
+    },
+    {
+      "id": "L2",
+      "speaker": "classic_yellow",
+      "text": "It counts what you didn't do.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L3",
+      "speaker": "classic_yellow",
+      "text": "Monday. You type a message to an old friend. Then you delete it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L4",
+      "speaker": "max_dev",
+      "text": "Hey, long time. How are you... Three coffees later, still deleted.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L5",
+      "speaker": "classic_yellow",
+      "text": "Wednesday. A stranger in the elevator says, 'Love that shirt!' You nod at the floor.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L6",
+      "speaker": "kofi_barista",
+      "text": "A nod! Wonderful. Still smiling, friend.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L7",
+      "speaker": "classic_yellow",
+      "text": "Friday meeting. You have a good idea. You keep it to yourself.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L8",
+      "speaker": "priya_lead",
+      "text": "Great idea, team. I've been saying this for weeks.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L9",
+      "speaker": "classic_yellow",
+      "text": "You have not.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L10",
+      "speaker": "priya_lead",
+      "text": "I was right, so it counts.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L11",
+      "speaker": "classic_yellow",
+      "text": "The report totals twenty-three missed chances. That's three point three a day.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L12",
+      "speaker": "grandma_lin",
+      "text": "Twenty-three. Divided by seven. Three point three. Next.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L13",
+      "speaker": "grandma_lin",
+      "text": "A spreadsheet with no column for what you did. Bad spreadsheet.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L14",
+      "speaker": "classic_yellow",
+      "text": "Last line: times you made someone's day better. Four. Times you knew: zero.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L15",
+      "speaker": "kofi_barista",
+      "text": "The elevator! That was you? You made my whole week. Smiling since Wednesday.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L16",
+      "speaker": "classic_yellow",
+      "text": "Max finally sends the message he deleted on Monday.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L17",
+      "speaker": "max_dev",
+      "text": "'Ha, I was just thinking about you.' She replied in four seconds. I waited six days.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L18",
+      "speaker": "classic_yellow",
+      "text": "Step 2: Send one message. Then don't delete it.",
+      "gap_before": 0.35
+    }
+  ]
+}

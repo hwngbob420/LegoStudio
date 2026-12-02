@@ -1,0 +1,12 @@
+{
+  "id": "ep06_thu_luong_day_du",
+  "title": "Thu luong day du",
+  "created": "2026-11-27T05:26:20.714Z",
+  "language": "vi",
+  "settings": {
+    "quality": "final",
+    "chunk_sec": 120
+  },
+  "stages": {},
+  "chunks": []
+}

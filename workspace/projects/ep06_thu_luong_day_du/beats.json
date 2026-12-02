@@ -1,0 +1,752 @@
+{
+  "set": "Set_BrickCreatorDesk",
+  "beats": [
+    {
+      "line": "L1",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "It is 3 a.m. I have found a way to skip sleep."
+    },
+    {
+      "line": "L2",
+      "shot": "mcu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Is that true?"
+    },
+    {
+      "line": "L3",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "It is a plan. Not a question."
+    },
+    {
+      "line": "L4",
+      "shot": "two_shot",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "What is the plan?"
+    },
+    {
+      "line": "L5",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Coffee."
+    },
+    {
+      "line": "L6",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Coffee is not sleep."
+    },
+    {
+      "line": "L7",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Sleep is just coffee that has not been brewed yet."
+    },
+    {
+      "line": "L8",
+      "shot": "two_shot",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Good morning, Max! Your usual?"
+    },
+    {
+      "line": "L9",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Cup five, please. Strong."
+    },
+    {
+      "line": "L10",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Five? I have not even finished your fourth."
+    },
+    {
+      "line": "L11",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I am a multitasker."
+    },
+    {
+      "line": "L12",
+      "shot": "two_shot",
+      "speaker_expr": "happy_closed",
+      "summary": "You ordered the fifth before I finished the fourth."
+    },
+    {
+      "line": "L13",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I sleep four hours. Five cups. Very efficient."
+    },
+    {
+      "line": "L14",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Oh, my sweet friend. Sit down. I will make it gentle."
+    },
+    {
+      "line": "L15",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Max. I brought a chart.",
+      "flip": true
+    },
+    {
+      "line": "L16",
+      "shot": "two_shot",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Is it about sleep?"
+    },
+    {
+      "line": "L17",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Adults need seven to nine hours of sleep.",
+      "flip": true
+    },
+    {
+      "line": "L18",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I get four."
+    },
+    {
+      "line": "L19",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "So you are short by three hours. That is a bar, Max. A tall ",
+      "flip": true
+    },
+    {
+      "line": "L20",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I am efficient."
+    },
+    {
+      "line": "L21",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "My sleep is eight hours. I have never been wrong.",
+      "flip": true
+    },
+    {
+      "line": "L22",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Not once?"
+    },
+    {
+      "line": "L23",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Not once. I checked.",
+      "flip": true
+    },
+    {
+      "line": "L24",
+      "shot": "mcu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "How long does caffeine last?"
+    },
+    {
+      "line": "L25",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "It wears off."
+    },
+    {
+      "line": "L26",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "About five hours is the half-life. Half of your noon cup is "
+    },
+    {
+      "line": "L27",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "That is not how it works."
+    },
+    {
+      "line": "L28",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "A quarter is still in you at ten p.m."
+    },
+    {
+      "line": "L29",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "So I am a little awake at bedtime."
+    },
+    {
+      "line": "L30",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Your noon cup is still at the party when you go to bed."
+    },
+    {
+      "line": "L31",
+      "shot": "two_shot",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Who invited it?"
+    },
+    {
+      "line": "L32",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "You did. It is on your calendar. I checked."
+    },
+    {
+      "line": "L33",
+      "shot": "mcu",
+      "subject": "kofi_barista",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 9,
+        "expr": "happy_closed"
+      },
+      "listener_expr": "deadpan_tired",
+      "action": "talk_gestures",
+      "fx": {
+        "kind": "sparkle",
+        "word": 9
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Kofi muốn công bằng với cà phê"
+    },
+    {
+      "line": "L34",
+      "shot": "mcu",
+      "subject": "max_dev",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 7,
+        "expr": "angry_brow"
+      },
+      "listener_expr": "innocent_dot",
+      "action": "slump_tired",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Max mệt mỏi, không ai công bằng với cà phê"
+    },
+    {
+      "line": "L35",
+      "shot": "mcu",
+      "subject": "kofi_barista",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 6,
+        "expr": "happy_closed"
+      },
+      "listener_expr": "deadpan_tired",
+      "action": "talk_both_hands",
+      "fx": {
+        "kind": "sparkle",
+        "word": 6
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Cà phê giúp tỉnh táo"
+    },
+    {
+      "line": "L36",
+      "shot": "mcu",
+      "subject": "max_dev",
+      "speaker_expr": "smug_smirk",
+      "punch": {
+        "word": 1,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "point_explain",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Max tự mãn, nghĩ mình đúng"
+    },
+    {
+      "line": "L37",
+      "shot": "ecu",
+      "subject": "kofi_barista",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 12,
+        "expr": "sweating_nervous"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "lean_in",
+      "fx": {
+        "kind": "question",
+        "word": 12
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Đúng về tỉnh táo, sai ở chữ thay thế"
+    },
+    {
+      "line": "L38",
+      "shot": "mcu",
+      "subject": "max_dev",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 1,
+        "expr": "blink"
+      },
+      "listener_expr": "innocent_dot",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 4
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Max hỏi khác biệt ở đâu"
+    },
+    {
+      "line": "L39",
+      "shot": "mcu",
+      "subject": "kofi_barista",
+      "speaker_expr": "side_glance",
+      "punch": {
+        "word": 8,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "point_explain",
+      "fx": {
+        "kind": "exclaim",
+        "word": 8
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Cú lật: cà phê là khoản vay, không phải lương",
+      "flip": false
+    },
+    {
+      "line": "L40",
+      "shot": "mcu",
+      "subject": "priya_lead",
+      "speaker_expr": "smug_smirk",
+      "punch": {
+        "word": 10,
+        "expr": "shocked_wide"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "point_explain",
+      "ui": {
+        "type": "brick_chart",
+        "title": "Awake 17 hrs",
+        "bars": [
+          {
+            "label": "Hr 1-12",
+            "value": 12
+          },
+          {
+            "label": "Hr 13-17",
+            "value": 5
+          }
+        ],
+        "collapse_last": true
+      },
+      "summary": "Priya chỉ biểu đồ: Max thức 17 giờ",
+      "flip": true
+    },
+    {
+      "line": "L41",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Seventeen hours awake is about a 0.05 blood alcohol."
+    },
+    {
+      "line": "L42",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I feel fine."
+    },
+    {
+      "line": "L43",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Your last email was at 0.05. I read it twice."
+    },
+    {
+      "line": "L44",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "It was a good email."
+    },
+    {
+      "line": "L45",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "It said the bug was a ghost. Ghosts are not a thing, Max.",
+      "flip": true
+    },
+    {
+      "line": "L46",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I am seeing a pattern."
+    },
+    {
+      "line": "L47",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "The pattern is you. Go to bed. I will do the spreadsheet."
+    },
+    {
+      "line": "L48",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I found the bug. It took three nights."
+    },
+    {
+      "line": "L49",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Show me.",
+      "flip": true
+    },
+    {
+      "line": "L50",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "It is a loop. It never ends."
+    },
+    {
+      "line": "L51",
+      "shot": "two_shot",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Timestamp says 5:02 a.m. Who wrote it?"
+    },
+    {
+      "line": "L52",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I was very confident at 5 a.m."
+    },
+    {
+      "line": "L53",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "That is the problem.",
+      "flip": true
+    },
+    {
+      "line": "L54",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "So the computer wrote the bug?"
+    },
+    {
+      "line": "L55",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "No. My hands did. They were tired."
+    },
+    {
+      "line": "L56",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Your comment says TODO: sleep.",
+      "flip": true
+    },
+    {
+      "line": "L57",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I wrote that too. I was not joking."
+    },
+    {
+      "line": "L58",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Max, your decaf is ready."
+    },
+    {
+      "line": "L59",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I do not want decaf."
+    },
+    {
+      "line": "L60",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "It is decaf. You may want it anyway."
+    },
+    {
+      "line": "L61",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "What about the cup count?"
+    },
+    {
+      "line": "L62",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Cup count is closed. The coffee machine is also going to bed"
+    },
+    {
+      "line": "L63",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Sit down. This is not a request."
+    },
+    {
+      "line": "L64",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I am not tired."
+    },
+    {
+      "line": "L65",
+      "shot": "mcu",
+      "subject": "grandma_lin",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 8,
+        "expr": "angry_brow"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "hands_on_hips",
+      "fx": {
+        "kind": "anger",
+        "word": 8
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bà Lin bắt Max đi ngủ, không cho thêm lý do"
+    },
+    {
+      "line": "L66",
+      "shot": "two_shot",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 2
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bricky ngây thơ hỏi về đèn"
+    },
+    {
+      "line": "L67",
+      "shot": "mcu",
+      "subject": "max_dev",
+      "speaker_expr": "side_glance",
+      "punch": {
+        "word": 9,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "deadpan_tired",
+      "action": "talk_gestures",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Max cãi rằng lỗi vẫn còn đó sáng mai"
+    },
+    {
+      "line": "L68",
+      "shot": "ecu",
+      "subject": "grandma_lin",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 3,
+        "expr": "angry_brow"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "lean_in",
+      "fx": {
+        "kind": "sweat_drop",
+        "word": 4
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bà Lin đáp trả: anh cũng sẽ còn đó, chúc ngủ ngon"
+    },
+    {
+      "line": "L69",
+      "shot": "two_shot",
+      "subject": "priya_lead",
+      "speaker_expr": "side_glance",
+      "punch": {
+        "word": 8,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "deadpan_tired",
+      "action": "point_explain",
+      "fx": {
+        "kind": "question",
+        "word": 8
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Priya hỏi sửa lỗi mất bao lâu"
+    },
+    {
+      "line": "L70",
+      "shot": "mcu",
+      "subject": "max_dev",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 6,
+        "expr": "side_glance"
+      },
+      "listener_expr": "angry_brow",
+      "action": "sip_coffee",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Max: mười giây, chỉ xóa một dòng"
+    },
+    {
+      "line": "L71",
+      "shot": "mcu",
+      "subject": "priya_lead",
+      "speaker_expr": "smug_smirk",
+      "punch": {
+        "word": 12,
+        "expr": "sweating_nervous"
+      },
+      "listener_expr": "deadpan_tired",
+      "action": "talk_both_hands",
+      "fx": {
+        "kind": "shock_lines",
+        "word": 12
+      },
+      "ui": {
+        "type": "brick_chart",
+        "title": "Sleep 8 h vs fix 10 s",
+        "bars": [
+          {
+            "label": "Sleep",
+            "value": 8
+          },
+          {
+            "label": "Fix",
+            "value": 1
+          }
+        ]
+      },
+      "summary": "Priya tự tin khoe chưa từng sai, nhưng số liệu lệch",
+      "flip": true
+    },
+    {
+      "line": "L72",
+      "shot": "mcu",
+      "subject": "grandma_lin",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 17,
+        "expr": "angry_brow"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "shake_no",
+      "fx": {
+        "kind": "exclaim",
+        "word": 17
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bà Lin chốt: bước 1 không thay được bước 2"
+    },
+    {
+      "line": "L73",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Your decaf is still warm, Max."
+    },
+    {
+      "line": "L74",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Step 2: Sleep.",
+      "flip": false
+    }
+  ],
+  "ending": {
+    "step": "02",
+    "title": "Sleep"
+  }
+}

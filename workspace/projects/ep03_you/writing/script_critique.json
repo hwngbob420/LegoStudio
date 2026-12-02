@@ -1,0 +1,348 @@
+{
+  "stage": "script",
+  "rounds": [
+    {
+      "round": 1,
+      "label": "Phần 1 (B1–B5)",
+      "pass_rate": 0.875,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Có thoại cho đủ B1–B5 theo đúng thứ tự, tổng 35 câu, sát est_lines của dàn ý (5+6+8+7+9)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Bricky hỏi và ngây thơ, Max trả lời ngắn và mệt, Priya khoe và tự tin. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Các câu chốt đặt ở cuối: every panel says your name, I'm the one being watched, Nothing. It's a backup key, Standard procedure."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Mọi câu ngắn, một ý, ngắt bằng dấu chấm. Không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Thông tin đi qua hành động (đẩy gạch, hành lang, núm thời tiết) và qua hỏi đáp giữa các vai, không giảng bài dài."
+        },
+        {
+          "id": "callback",
+          "pass": false,
+          "reason": "Phần 1 chỉ gài (every Tuesday, every bus you missed, backup key) để callback ở các phần sau. Chưa có callback trong phần này. Cần kiểm lại khi ghép đủ 40 nhịp."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Các chi tiết bám tư liệu: hành lang có bảng tên, núm thời tiết ngày thi, phòng điều khiển cuộc đời, Priya có bảng số liệu. Không có con số mới bịa ra ngoài dàn ý."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy, không có tên thương hiệu thật."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 2,
+      "label": "Phần 2 (B6–B11)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Có thoại cho đủ B6–B11 đúng thứ tự, tổng 39 câu, sát est_lines của dàn ý (7+7+6+8+6+5 = 39)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Kofi hào hứng và đếm to, Priya khoe số liệu và tự tin, Lin cộc và chẳng ấn tượng, Max mệt và deadpan. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Punch nằm cuối câu: I love counting. Truly. / Nobody reads it. / Nothing surprises me. / Dice don't have favorites. / Whoever checks the other column. / The coffee is stressed."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu ngắn, một ý, ngắt bằng dấu chấm. Không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Thông tin đi qua hỏi đáp và phản biện giữa các vai (Lin với Priya, Bricky hỏi). Không có đoạn giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Running gag Drama KPI 47 được nhắc ở B7 và lặp lại ở B11 (We are at forty-seven). B8 gọi lại chữ late của B6. B7 gài 'Nobody reads it' để cú lật ở B26 có chỗ bám."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Số liệu bám dàn ý và tư liệu: 43 xe trễ, 3.812 trùng hợp, DRAMA KPI 47/60, mười triệu dân. Các chi tiết 'forty years' và 'Dice' là chất liệu hài của nhân vật, không phải số liệu khoa học bịa."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, nói được. Không có tên thương hiệu thật. Dấu ba chấm không dùng để ngắt nhịp liên tục."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 3,
+      "label": "Phần 3 (B12–B17)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Có thoại cho đủ B12–B17 đúng thứ tự, tổng 40 câu, sát est_lines của dàn ý (6+7+8+8+6+5 = 40)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Bricky ngây thơ và hỏi, Kofi reo lên và nói về bọt, Max đếm và chốt số, Priya thách và tự mãn, Lin cộc và logic. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Punch ở cuối câu: with foam on top. / Let's see how long your luck lasts. / Including the seat that belonged to someone else. / The bus does not get bigger. / Then write it down."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu ngắn, một ý, ngắt bằng dấu chấm. Không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Thông tin đi qua hành động (đẩy cần gạt, đèn xanh, ghế ngồi) và phản biện giữa các vai, không giảng bài dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Running gag 47 quay lại ở B14 (Forty-seven. New record.). B17 gài 'write it down' để móc sang sổ ghi chép ở chương 6. Chú ý: đây mới là phần giữa, callback cuối tập nằm ở các nhịp sau."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Các con số bám dàn ý: 47 đèn xanh, Drama KPI 70, bus 14 ở ba chỗ. Chi tiết ghế ngồi là logic 'đoạt ghế của người khác' từ phản biện của Lin (tư liệu: lịch chung có sức chứa hữu hạn)."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy, không có tên thương hiệu thật."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 4,
+      "label": "Phần 4 (B18–B23)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Có thoại cho đủ B18–B23 đúng thứ tự, tổng 39 câu, sát est_lines (5+8+7+6+7+5 = 38, chênh 1 câu ở B18)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Bricky hỏi và hoảng, Max mệt và deadpan, Kofi reo và thấy đẹp, Priya chối và tự mãn, Lin báo cáo kiểu kỹ sư. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Punch cuối câu: Ask the ceiling. / all floating. / before the ceiling falls. / That's the problem. / broke first. / The one nobody reads (câu chốt của B23 dùng nhịp hỏi 'Which page?' làm móc)."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Câu ngắn, một ý, ngắt bằng dấu chấm. Không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Thông tin đi qua hành động (tường nứt, đèn nhấp nháy, foam bay) và đối thoại chỉ trích. Biểu đồ của Lin được kể qua hỏi đáp ngắn."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "B18 gọi lại SAME TUESDAY từ B3 (You say that every Tuesday). B23 gọi lại 'Nobody reads it' từ B7 và 'logbook' từ B7, chuẩn bị chương 6."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Số liệu bám dàn ý: Drama KPI 88 rồi 100, bus 14 ở ba chỗ, sáu giai đoạn. Chi tiết 'thirteen foam hearts' và 'Stage one, weather' là hài và nội dung trong truyện, không phải thông tin khoa học."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy, không có tên thương hiệu thật. Không dùng dấu ba chấm liên tục để ngắt nhịp."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 5,
+      "label": "Phần 5 (B24–B28)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Có thoại cho đủ B24–B28 đúng thứ tự, tổng 34 câu (6+7+8+7+6), sát est_lines (34)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Max deadpan và ngắn, Bricky ngây thơ rồi sốc, Kofi háo hức đọc và kể chuyện latte art, Priya tự mãn chối, Lin dùng toán. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Punch cuối câu: Life is pretty good. / Not an event. / before breakfast. / after the throw. / is still nothing."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu ngắn, một ý, ngắt bằng dấu chấm. Không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Cú lật B26 được kể bằng hành động (máy hủy giấy dưới bàn) và đối thoại. Ví dụ phi tiêu của B27 là một hình ảnh ngắn, không giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "B26 gọi lại 3.812 của B7 (Your 3,812 entries are only the hits) và cú lật đã gài từ 'Nobody reads it' ở B7 và 'Which page?' ở B23. Riêng 'Misses are the denominator' ở B28 là câu chốt của Lin, chưa phải callback cuối tập."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Số 3.812 đúng với tư liệu dàn ý, các chi tiết hủy giấy và phi tiêu là ví dụ hình ảnh. Không có con số mới nào bịa ra."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy, không có tên thương hiệu thật. Không có dấu ba chấm liên tục."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 6,
+      "label": "Phần 6 (B29–B33)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Có thoại cho đủ B29–B33 đúng thứ tự, tổng 36 câu (9+8+8+5+6), sát est_lines (9+8+8+5+6 = 36)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Lin chốt bằng toán và trách mắng nhẹ, Bricky hỏi và ngây thơ, Max mệt và đếm cà phê, Priya khoe bảng tính, Kofi vui và nhớ tên khách. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Punch cuối câu: Just time. / Of course she has a spreadsheet. / Three of them. / Don't blame the stars for your bus route. / After coffee number four. / my favorite people."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu ngắn, một ý, ngắt bằng dấu chấm. Không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Phép tính 97% được kể qua hỏi đáp giữa Lin và Bricky, không giảng dài. Phần ảo giác tần suất là một câu so sánh ngắn."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "B30 gọi lại bảng tính của Priya (B4, B7). B32 gọi lại cà phê và Max ở B3 (coffee number three -> coffee number four). B33 gọi lại 'the same café' nối vào chủ đề quán của Kofi. Chú ý: callback cuối tập nằm ở chương 8."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Số liệu bám dàn ý: một cơ hội mỗi 100 ngày, 365 ngày, ~97% (tính 1 - 0,99^365 ≈ 0,974, làm tròn 97%). Khái niệm frequency illusion là kiến thức phổ thông. Con số 300 khách quen bám dàn ý."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy, không có tên thương hiệu thật."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 7,
+      "label": "Phần 7 (B34–B40)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Có thoại cho đủ B34–B40 đúng thứ tự, tổng 39 câu (5+7+6+6+5+5+5), sát est_lines (39)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Priya tự mãn rồi khiêm tốn, Bricky ngây thơ và đổi luật, Lin nhàm chán kiểu hài lòng, Max mệt và chốt topper, Kofi reo về bọt. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Punch cuối câu: 'Maybe there's another way.' / 'Efficient.' / 'nobody has ever tried.' / 'Your smug face is gone.' / 'Beautiful.' / 'Back to 47.' / 'Step 4: Count the misses too.'"
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu ngắn, một ý, ngắt bằng dấu chấm. Không dùng dấu ba chấm để ngắt nhịp."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Cú đáp B35 và B36 được kể qua hành động (Priya viết lần trượt, luật ghi cả hai). Thông điệp lộ qua đối thoại, không có đoạn giảng."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "B36 gọi lại núm thời tiết ở B5 (rain was never a backup). B38 gọi lại 47 từ B7 và B11. B40 gọi lại máy hủy giấy (B26) và coffee gag (B3, B32)."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Số liệu bám dàn ý: luck lever về 50, Drama KPI 47, biểu đồ phẳng dần. Không bịa số liệu mới ngoài dàn ý."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy, không có tên thương hiệu thật."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "extra_004",
+  "name": "Vai phụ 4",
+  "vibe": "Quần chúng",
+  "age": "",
+  "skin": "skin_light",
+  "hair": {
+    "style": "bald",
+    "color": "hair_blonde"
+  },
+  "torso": {
+    "color": "green",
+    "print": "tee_star",
+    "print_color": "tan"
+  },
+  "arms": "green",
+  "hands": "skin_light",
+  "hips": "brown_dark",
+  "legs": "brown_dark",
+  "accessories": [],
+  "face_details": [],
+  "default_expression": "happy_closed",
+  "voice": {
+    "sapi": "Microsoft David Desktop",
+    "rate": 0,
+    "pitch_semitones": 0.5
+  }
+}

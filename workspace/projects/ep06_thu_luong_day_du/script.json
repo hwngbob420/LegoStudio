@@ -1,0 +1,601 @@
+{
+  "title": "Coffee Is Not Sleep",
+  "logline": "Max bets that coffee can replace a night's sleep, and the bug he has been hunting turns out to be his own 5 a.m. code.",
+  "fps_world": 12,
+  "start_offset": 2.5,
+  "tail": 1.2,
+  "lines": [
+    {
+      "id": "L1",
+      "speaker": "max_dev",
+      "text": "It is 3 a.m. I have found a way to skip sleep.",
+      "gap_before": 0,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L2",
+      "speaker": "classic_yellow",
+      "text": "Is that true?",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L3",
+      "speaker": "max_dev",
+      "text": "It is a plan. Not a question.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L4",
+      "speaker": "classic_yellow",
+      "text": "What is the plan?",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L5",
+      "speaker": "max_dev",
+      "text": "Coffee.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L6",
+      "speaker": "classic_yellow",
+      "text": "Coffee is not sleep.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L7",
+      "speaker": "max_dev",
+      "text": "Sleep is just coffee that has not been brewed yet.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B1"
+    },
+    {
+      "id": "L8",
+      "speaker": "kofi_barista",
+      "text": "Good morning, Max! Your usual?",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L9",
+      "speaker": "max_dev",
+      "text": "Cup five, please. Strong.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L10",
+      "speaker": "kofi_barista",
+      "text": "Five? I have not even finished your fourth.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L11",
+      "speaker": "max_dev",
+      "text": "I am a multitasker.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L12",
+      "speaker": "kofi_barista",
+      "text": "You ordered the fifth before I finished the fourth.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L13",
+      "speaker": "max_dev",
+      "text": "I sleep four hours. Five cups. Very efficient.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L14",
+      "speaker": "kofi_barista",
+      "text": "Oh, my sweet friend. Sit down. I will make it gentle.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B2"
+    },
+    {
+      "id": "L15",
+      "speaker": "priya_lead",
+      "text": "Max. I brought a chart.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L16",
+      "speaker": "max_dev",
+      "text": "Is it about sleep?",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L17",
+      "speaker": "priya_lead",
+      "text": "Adults need seven to nine hours of sleep.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L18",
+      "speaker": "max_dev",
+      "text": "I get four.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L19",
+      "speaker": "priya_lead",
+      "text": "So you are short by three hours. That is a bar, Max. A tall one.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L20",
+      "speaker": "max_dev",
+      "text": "I am efficient.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L21",
+      "speaker": "priya_lead",
+      "text": "My sleep is eight hours. I have never been wrong.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L22",
+      "speaker": "max_dev",
+      "text": "Not once?",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L23",
+      "speaker": "priya_lead",
+      "text": "Not once. I checked.",
+      "gap_before": 0.35,
+      "block": "b01",
+      "beat": "B3"
+    },
+    {
+      "id": "L24",
+      "speaker": "grandma_lin",
+      "text": "How long does caffeine last?",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L25",
+      "speaker": "max_dev",
+      "text": "It wears off.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L26",
+      "speaker": "grandma_lin",
+      "text": "About five hours is the half-life. Half of your noon cup is still in you at five.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L27",
+      "speaker": "max_dev",
+      "text": "That is not how it works.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L28",
+      "speaker": "grandma_lin",
+      "text": "A quarter is still in you at ten p.m.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L29",
+      "speaker": "max_dev",
+      "text": "So I am a little awake at bedtime.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L30",
+      "speaker": "grandma_lin",
+      "text": "Your noon cup is still at the party when you go to bed.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L31",
+      "speaker": "max_dev",
+      "text": "Who invited it?",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L32",
+      "speaker": "grandma_lin",
+      "text": "You did. It is on your calendar. I checked.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B4"
+    },
+    {
+      "id": "L33",
+      "speaker": "kofi_barista",
+      "text": "Max, I want to be fair to your coffee.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L34",
+      "speaker": "max_dev",
+      "text": "Thank you. Nobody is fair to coffee.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L35",
+      "speaker": "kofi_barista",
+      "text": "It works. It makes you alert. I see it every morning.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L36",
+      "speaker": "max_dev",
+      "text": "So I am right.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L37",
+      "speaker": "kofi_barista",
+      "text": "You are right about alert. The word that is wrong is replace.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L38",
+      "speaker": "max_dev",
+      "text": "What is the difference?",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L39",
+      "speaker": "kofi_barista",
+      "text": "Coffee is a loan, Max, not a salary. Someone always has to pay it back.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B5"
+    },
+    {
+      "id": "L40",
+      "speaker": "priya_lead",
+      "text": "Max. Your chart says you have been awake for seventeen hours.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L41",
+      "speaker": "grandma_lin",
+      "text": "Seventeen hours awake is about a 0.05 blood alcohol.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L42",
+      "speaker": "max_dev",
+      "text": "I feel fine.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L43",
+      "speaker": "grandma_lin",
+      "text": "Your last email was at 0.05. I read it twice.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L44",
+      "speaker": "max_dev",
+      "text": "It was a good email.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L45",
+      "speaker": "priya_lead",
+      "text": "It said the bug was a ghost. Ghosts are not a thing, Max.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L46",
+      "speaker": "max_dev",
+      "text": "I am seeing a pattern.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L47",
+      "speaker": "grandma_lin",
+      "text": "The pattern is you. Go to bed. I will do the spreadsheet.",
+      "gap_before": 0.35,
+      "block": "b02",
+      "beat": "B6"
+    },
+    {
+      "id": "L48",
+      "speaker": "max_dev",
+      "text": "I found the bug. It took three nights.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L49",
+      "speaker": "priya_lead",
+      "text": "Show me.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L50",
+      "speaker": "max_dev",
+      "text": "It is a loop. It never ends.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L51",
+      "speaker": "priya_lead",
+      "text": "Timestamp says 5:02 a.m. Who wrote it?",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L52",
+      "speaker": "max_dev",
+      "text": "I was very confident at 5 a.m.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L53",
+      "speaker": "priya_lead",
+      "text": "That is the problem.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L54",
+      "speaker": "classic_yellow",
+      "text": "So the computer wrote the bug?",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L55",
+      "speaker": "max_dev",
+      "text": "No. My hands did. They were tired.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L56",
+      "speaker": "priya_lead",
+      "text": "Your comment says TODO: sleep.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L57",
+      "speaker": "max_dev",
+      "text": "I wrote that too. I was not joking.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B7"
+    },
+    {
+      "id": "L58",
+      "speaker": "kofi_barista",
+      "text": "Max, your decaf is ready.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L59",
+      "speaker": "max_dev",
+      "text": "I do not want decaf.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L60",
+      "speaker": "kofi_barista",
+      "text": "It is decaf. You may want it anyway.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L61",
+      "speaker": "max_dev",
+      "text": "What about the cup count?",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L62",
+      "speaker": "kofi_barista",
+      "text": "Cup count is closed. The coffee machine is also going to bed.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L63",
+      "speaker": "grandma_lin",
+      "text": "Sit down. This is not a request.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L64",
+      "speaker": "max_dev",
+      "text": "I am not tired.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L65",
+      "speaker": "grandma_lin",
+      "text": "You have said that for seventeen hours. Blanket, Max.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L66",
+      "speaker": "classic_yellow",
+      "text": "Lamp off?",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L67",
+      "speaker": "max_dev",
+      "text": "The bug will still be there in the morning.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L68",
+      "speaker": "grandma_lin",
+      "text": "So will you. Goodnight.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B8"
+    },
+    {
+      "id": "L69",
+      "speaker": "priya_lead",
+      "text": "Next morning. How long did the fix take?",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L70",
+      "speaker": "max_dev",
+      "text": "Ten seconds. I deleted one line.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L71",
+      "speaker": "priya_lead",
+      "text": "Ten seconds, after eight hours of sleep. I have never been wrong.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L72",
+      "speaker": "grandma_lin",
+      "text": "Step 1 is coffee. Step 2 is sleep. Step 1 is not a replacement for Step 2.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L73",
+      "speaker": "kofi_barista",
+      "text": "Your decaf is still warm, Max.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    },
+    {
+      "id": "L74",
+      "speaker": "max_dev",
+      "text": "Step 2: Sleep.",
+      "gap_before": 0.35,
+      "block": "b03",
+      "beat": "B9"
+    }
+  ]
+}

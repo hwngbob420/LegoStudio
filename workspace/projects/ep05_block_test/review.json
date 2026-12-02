@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "blocks": {
+    "b02": {
+      "status": "draft",
+      "comments": [
+        {
+          "id": "c1",
+          "text": "Câu L38 \"Is that true?\" nhạt quá. Cho Max phản ứng hoảng hốt và buồn cười hơn khi nghe đề nghị xoá một nửa việc. Giữ nguyên các câu khác.",
+          "kind": "content",
+          "created": "2026-11-27T03:46:24.590Z",
+          "resolved": true,
+          "resolved_by": "2026-11-27T03:49:30.613Z"
+        }
+      ],
+      "notes": [],
+      "history": [
+        {
+          "at": "2026-11-27T03:49:30.613Z",
+          "summary": "Sửa câu L38 của Max: thay 'Is that true?' bằng phản ứng hoảng hốt, buồn cười khi nghe đề nghị xoá nửa số việc. Các câu còn lại giữ nguyên chữ, kể cả câu chốt 'Step five'."
+        }
+      ]
+    }
+  }
+}

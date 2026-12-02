@@ -1,0 +1,116 @@
+{
+  "episode": "ep08_brick_sleep",
+  "title": "Brick-sleep",
+  "fps_world": 12,
+  "fps_out": 60,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "samples": 32,
+  "sets": [
+    {
+      "id": "Set_BrickCreatorDesk",
+      "lighting": "studio_bright"
+    }
+  ],
+  "cast": [
+    {
+      "id": "classic_yellow",
+      "set": "Set_BrickCreatorDesk",
+      "mark": "priya_mark"
+    },
+    {
+      "id": "max_dev",
+      "set": "Set_BrickCreatorDesk",
+      "mark": "max_mark"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "t0": 0,
+      "t1": "L1.start-0.1",
+      "set": "Set_BrickCreatorDesk",
+      "camera": {
+        "preset": "assembly_high",
+        "move": "push_in"
+      },
+      "subject_zone": "center",
+      "ui_safe_zone": "top_left",
+      "key_t": 1.9,
+      "assembly": {
+        "t0": 0.1,
+        "t1": 1.6
+      },
+      "actors": {
+        "classic_yellow": {
+          "appear": 1.8
+        },
+        "max_dev": {
+          "appear": 1.9
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "t0": "L1.start-0.1",
+      "t1": "END",
+      "set": "Set_BrickCreatorDesk",
+      "subjects": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "camera": {
+        "preset": "two_shot",
+        "move": "pull_out"
+      },
+      "subject_zone": "center",
+      "ui_safe_zone": "none",
+      "whoosh": true,
+      "actors": {
+        "classic_yellow": {
+          "acts": [
+            {
+              "a": "wave",
+              "t0": "L1.start",
+              "t1": "L1.end"
+            }
+          ],
+          "expr": [
+            {
+              "t": 0,
+              "e": "happy_closed"
+            }
+          ]
+        },
+        "max_dev": {
+          "acts": [
+            {
+              "a": "slump_tired",
+              "t0": "L2.start",
+              "t1": "END"
+            }
+          ],
+          "expr": [
+            {
+              "t": 0,
+              "e": "deadpan_tired"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "ui": [
+    {
+      "type": "step_badge",
+      "t0": 1,
+      "t1": "S1.t1",
+      "zone": "top_left",
+      "step": "01",
+      "title": "Brick-sleep"
+    }
+  ],
+  "sfx": []
+}

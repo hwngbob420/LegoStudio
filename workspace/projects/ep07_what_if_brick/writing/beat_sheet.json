@@ -1,0 +1,476 @@
+{
+  "title": "What If Humans Stopped Needing Sleep?",
+  "logline": "Từ đêm nay bạn không cần ngủ nữa, và cả thế giới bắt đầu bán lại thời gian đó cho bạn.",
+  "idea": "Giấc ngủ là cánh cửa khóa giữa hai ngày. Mất nó, thời gian bị kéo dài thành một hành lang vô tận và thị trường bán lại cánh cửa đó với giá 500 đô.",
+  "viewpoint": "Giấc ngủ không phải thời gian lãng phí; nó là cánh cửa khóa giữa hôm qua và ngày mai. Thị trường đem nó ra bán lại là việc đắt đỏ nhất.",
+  "runner": "Chiếc cờ lê của bạn và cú tắt đèn 10 giờ tối của bà Clara, gài từ B8 và gọi lại ở B32 và B34.",
+  "cast": [
+    "classic_yellow",
+    "priya_lead",
+    "kofi_barista",
+    "max_dev",
+    "grandma_lin"
+  ],
+  "beats": [
+    {
+      "id": "B1",
+      "chapter": "Mở đầu",
+      "kind": "hook",
+      "summary": "Mở bằng một xung đột: từ đêm nay bạn không còn cần ngủ, và đó chính là rắc rối. Người xem phải biết ngay vì sao phải xem tiếp.",
+      "value_shift": "yên ổn -> bất an",
+      "joke": "Twenty-six extra years, handed out for free. Sounds great, right?",
+      "on_screen": "3:14 AM - TUESDAY",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B2",
+      "chapter": "Mở đầu",
+      "kind": "setup",
+      "summary": "Bạn tháo giường, lắp thành sofa và bàn chơi game. Ai cũng thấy đây là trúng số: tỉnh táo, không mệt, không ngáp.",
+      "value_shift": "ngủ bình thường -> hào hứng",
+      "joke": "By day four, your bed is a sofa and your bedroom is a slightly bigger living room.",
+      "on_screen": "STEP 1: REMOVE THE BED",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B3",
+      "chapter": "Mở đầu",
+      "kind": "setup",
+      "summary": "Giải thích bằng hình ảnh đời thường: giấc ngủ là ca dọn dẹp của não, đưa rác chuyển hóa ra khỏi não (nghiên cứu hệ glymphatic ở Đại học Rochester). Luật của kịch bản: từ nửa đêm thứ Ba, não tự dọn trong lúc bạn thức.",
+      "value_shift": "tin chắc -> hiểu vì sao",
+      "joke": "Imagine a cleaning crew that only works while you are asleep. Now imagine it quits.",
+      "on_screen": "BRAIN CLEANUP SHIFT: 8 HRS / NIGHT",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 10
+    },
+    {
+      "id": "B4",
+      "chapter": "Tuần vàng",
+      "kind": "escalation",
+      "summary": "Greg (Priya đóng) dựng bảng trắng 5 việc và khoe mình có thêm 56 giờ mỗi tuần. Bậc 1: thời gian rảnh được tiêu xài ngay lập tức.",
+      "value_shift": "thảnh thơi -> tự mãn",
+      "joke": "Within seventy-two hours Greg has a whiteboard, three apps, and a marathon sign-up. He calls it a Renaissance.",
+      "on_screen": "+56 HRS / WEEK",
+      "speakers": [
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 12
+    },
+    {
+      "id": "B5",
+      "chapter": "Tuần vàng",
+      "kind": "escalation",
+      "summary": "Bậc 2: thị trường nệm sụp trong hai tuần. Giảm giá 50%, rồi 90%, rồi 'làm ơn mang một cái về, nó làm ghế tốt'. Quán cà phê đổi bảng thành NOSTALGIC BEAN WATER (ZERO PURPOSE).",
+      "value_shift": "kinh doanh ổn -> hoảng",
+      "joke": "A very soft, low-altitude trampoline for adults.",
+      "on_screen": "MATTRESS: 50% -> 90% OFF",
+      "speakers": [
+        "kofi_barista",
+        "classic_yellow"
+      ],
+      "est_lines": 10
+    },
+    {
+      "id": "B6",
+      "chapter": "Tuần vàng",
+      "kind": "escalation",
+      "summary": "Bậc 3: khách sạn trống, người ta đi đường dài không nghỉ, vào bảo tàng lúc 2 giờ sáng. Giá phòng 200 đô một đêm không ai ngủ nữa.",
+      "value_shift": "bình yên -> hưng phấn",
+      "joke": "Why pay two hundred dollars a night for a bed you won't lie in?",
+      "on_screen": "$200 / NIGHT: NOBODY SLEEPS HERE",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B7",
+      "chapter": "Tuần vàng",
+      "kind": "complication",
+      "summary": "Phản biện công bằng: tuần vàng thật sự vui. Priya đọc xong ba cuốn sách và không chịu nổi việc bị gọi là điều xấu.",
+      "value_shift": "sợ -> thấy đáng",
+      "joke": "Three books. Don't you dare call that a problem.",
+      "on_screen": "3 BOOKS / 2 NIGHTS",
+      "speakers": [
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B8",
+      "chapter": "Clara",
+      "kind": "setup",
+      "summary": "Hàng xóm 4B là bà Clara: giường còn nguyên, gối vuông vắn, và 10 giờ tối tắt đèn đúng giờ. Bà khuyên bạn đừng tháo giường vì có chỗ để cất ngày đi.",
+      "value_shift": "vui -> tò mò",
+      "joke": "You offer to help, you still have the wrench. She says she likes a place to put the day when it's done.",
+      "on_screen": "10:00 PM - DAY IS OVER",
+      "speakers": [
+        "grandma_lin",
+        "classic_yellow"
+      ],
+      "est_lines": 12
+    },
+    {
+      "id": "B9",
+      "chapter": "Clara",
+      "kind": "setup",
+      "summary": "Bạn cười một mình: nhà nào cũng có một người không chịu cập nhật hệ điều hành. Rồi sếp báo một cuộc họp 'thú vị' vào thứ Hai đầu tháng.",
+      "value_shift": "coi thường -> lo lắng",
+      "joke": "Every building has one person who refuses to update their operating system.",
+      "on_screen": "ALL-HANDS: MONDAY",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B10",
+      "chapter": "Cuộc đua",
+      "kind": "escalation",
+      "summary": "Greg trả lời email lúc 2 giờ sáng thành 'người dẫn đầu'. Sarah ở kế toán học theo, rồi bốn người nữa. Bậc: 2 giờ -> 3 giờ -> 4 giờ sáng, vì về lúc 5 giờ chiều trông 'thiếu cam kết'.",
+      "value_shift": "đơn độc -> cuộc đua",
+      "joke": "Economists have a polite phrase for this. Normal people mutter Greg's name.",
+      "on_screen": "2 AM -> 3 AM -> 4 AM",
+      "speakers": [
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 12
+    },
+    {
+      "id": "B11",
+      "chapter": "Cuộc đua",
+      "kind": "escalation",
+      "summary": "Sếp Vance trình chiếu slide xanh: ca 8 giờ -> 12 giờ -> 14 giờ, phụ cấp ca đêm bị bỏ. Ông ta nói ban đêm 'chỉ là ban ngày với ánh sáng u ám hơn'.",
+      "value_shift": "tin tưởng -> bị dồn ép",
+      "joke": "Nighttime is now just daytime with slightly moodier lighting.",
+      "on_screen": "8 HRS -> 12 HRS -> 14 HRS",
+      "speakers": [
+        "kofi_barista",
+        "classic_yellow"
+      ],
+      "est_lines": 13
+    },
+    {
+      "id": "B12",
+      "chapter": "Cuộc đua",
+      "kind": "complication",
+      "summary": "Phản biện từ lịch sử: sử gia Roger Ekirch ghi nhận người xưa ngủ hai đoạn trước khi có đèn. Khi đèn điện và nhà máy đến, giờ thừa không thành thơ mộng mà thành ca làm thêm.",
+      "value_shift": "hiện tại -> lịch sử lặp lại",
+      "joke": "The market doesn't see leisure. It sees unbilled inventory.",
+      "on_screen": "SLEEP IN TWO PARTS (BEFORE LIGHT)",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 10
+    },
+    {
+      "id": "B13",
+      "chapter": "Cuộc đua",
+      "kind": "escalation",
+      "summary": "Trường học cũng không có lý do sinh học để trễ hạn nữa. Bài tập tăng gấp đôi, lớp học tùy chọn lúc nửa đêm thành bắt buộc.",
+      "value_shift": "tự do -> bị ép",
+      "joke": "No biological excuse left. Homework doubles.",
+      "on_screen": "HOMEWORK x2",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B14",
+      "chapter": "Căn hộ co lại",
+      "kind": "setup",
+      "summary": "Chủ nhà cười như Vance, cho thợ tháo vách và trượt vách sát bàn làm việc của bạn. Bạn không đẩy được ghế ra nữa.",
+      "value_shift": "bình thường -> bị kẹt",
+      "joke": "Space efficiency. Your landlord says it fondly, looking at the empty space where the bed used to be.",
+      "on_screen": "ROOM: HALF ITS SIZE",
+      "speakers": [
+        "kofi_barista",
+        "classic_yellow"
+      ],
+      "est_lines": 10
+    },
+    {
+      "id": "B15",
+      "chapter": "Căn hộ co lại",
+      "kind": "escalation",
+      "summary": "Hàng xóm mới ở phòng bên chơi guitar ngay lập tức, qua vách mỏng nghe rõ từng dây. Bạn bị kẹt giữa hai bức tường.",
+      "value_shift": "kẹt -> bực bội",
+      "joke": "Out-of-tune acoustic guitar, two feet away, at 3 AM.",
+      "on_screen": "THIN WALL",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B16",
+      "chapter": "Căn hộ co lại",
+      "kind": "escalation",
+      "summary": "Bậc cuối của phép tính: tiền thuê tăng 12%, điện tăng gấp ba, đồ ăn tăng 30% vì bốn bữa một ngày. 26 năm thời gian rảnh đã bị tiêu hóa và đòi lại.",
+      "value_shift": "nhẹ nhõm -> phép tính đau",
+      "joke": "Do the math. The free time was digested and billed back to you.",
+      "on_screen": "RENT +12% | POWER x3 | FOOD +30%",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 11
+    },
+    {
+      "id": "B17",
+      "chapter": "Căn hộ co lại",
+      "kind": "complication",
+      "summary": "Một nhịp dừng giữa chừng (mid-roll): nếu có thêm tám giờ mỗi đêm, bạn sẽ làm gì trước tiên? Đây là câu hỏi mời người xem trả lời.",
+      "value_shift": "bị đẩy -> tự xét mình",
+      "joke": "Be honest with yourself. Drop it in the comments.",
+      "on_screen": "WHAT WOULD YOU DO WITH 8 HRS?",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B18",
+      "chapter": "Mất lá chắn",
+      "kind": "setup",
+      "summary": "Câu 'Xin lỗi, tôi đang ngủ' là lá chắn xã hội lâu đời. Giờ lá chắn đó không còn: ai cũng biết không ai đang ngủ.",
+      "value_shift": "an toàn -> lộ diện",
+      "joke": "Six magical words. Now they are useless.",
+      "on_screen": "SORRY, I WAS ASLEEP",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B19",
+      "chapter": "Mất lá chắn",
+      "kind": "escalation",
+      "summary": "2:42 sáng Vance nhắn sửa slide. Bạn im 20 phút, và tin nhắn tiếp theo là 'Thấy bạn online lúc nãy, có ổn không?'. Im lặng nay bị coi là ngầm từ chối.",
+      "value_shift": "riêng tư -> bị theo dõi",
+      "joke": "Ignoring a message at 3 AM is now the same as walking away while staring at someone.",
+      "on_screen": "2:42 AM / 20 MIN OF SILENCE",
+      "speakers": [
+        "kofi_barista",
+        "classic_yellow"
+      ],
+      "est_lines": 10
+    },
+    {
+      "id": "B20",
+      "chapter": "Mất lá chắn",
+      "kind": "escalation",
+      "summary": "Bậc tiếng ồn: kẹt xe 2:30 sáng, máy khoan đường 4 giờ sáng, rồi hàng xóm khoan kệ lúc 3:15. Bạn gõ cửa, anh ta ngơ ngác hỏi có vấn đề gì không.",
+      "value_shift": "bực tức -> không còn câu trả lời",
+      "joke": "You realize you don't actually have an answer.",
+      "on_screen": "DRILL: 3:15 AM",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 12
+    },
+    {
+      "id": "B21",
+      "chapter": "Không có lối thoát",
+      "kind": "complication",
+      "summary": "Buổi tụ tập không có lối thoát. Bốn người đọc nhãn dinh dưỡng bánh khoai tây lúc 2:45 sáng. Max nói mình hết chuyện để nói và muốn ngồi một mình, mọi người nhẹ nhõm.",
+      "value_shift": "xã giao -> trơ trọi",
+      "joke": "Nutrition labels, in complete silence, waiting for someone to blink first.",
+      "on_screen": "NO EXIT RAMP",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 12
+    },
+    {
+      "id": "B22",
+      "chapter": "Chiếc lò vi sóng",
+      "kind": "escalation",
+      "summary": "Greg bỏ app tiếng Tây Ban Nha 7 tháng, bỏ marathon từ tháng thứ tư. Anh đứng bất động trước lò vi sóng tắt, bộ đếm chỉ 00:00.",
+      "value_shift": "hăng hái -> rỗng",
+      "joke": "Financially, he is doing great.",
+      "on_screen": "00:00",
+      "speakers": [
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 10
+    },
+    {
+      "id": "B23",
+      "chapter": "Chiếc lò vi sóng",
+      "kind": "complication",
+      "summary": "Greg hỏi: lần cuối bạn thật sự muốn làm điều gì, không phải chỉ để lấp giờ cho bớt ồn? Bạn mở miệng và không trả lời được.",
+      "value_shift": "rỗng -> tự vấn",
+      "joke": "Nothing comes out. Not even a sarcastic joke.",
+      "on_screen": "WHEN DID YOU WANT SOMETHING?",
+      "speakers": [
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B24",
+      "chapter": "Tuesday kéo dài",
+      "kind": "setup",
+      "summary": "Năm thứ hai, xét nghiệm máu và tim đều hoàn hảo. Nhưng không còn dấu phân cách giữa các ngày; mọi thứ thành một hành lang không cửa.",
+      "value_shift": "khỏe mạnh -> lạc lối",
+      "joke": "Every blood test comes back spotless. The problem is what happens when you remove the commas from time.",
+      "on_screen": "BLOOD TESTS: CLEAN",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 10
+    },
+    {
+      "id": "B25",
+      "chapter": "Tuesday kéo dài",
+      "kind": "escalation",
+      "summary": "Giấc ngủ REM là giờ lọc cảm xúc: não tách ký ức khỏi nỗi đau, như nghiên cứu ở Đại học California, Berkeley mô tả. Không ngủ, nỗi đau còn nguyên sáu trăm giờ.",
+      "value_shift": "chữa lành -> còn nguyên vẹn",
+      "joke": "Grief doesn't soften into a sad memory. It sits on the couch with you for six hundred hours.",
+      "on_screen": "REM = EMOTIONAL FILING",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 12
+    },
+    {
+      "id": "B26",
+      "chapter": "Tuesday kéo dài",
+      "kind": "escalation",
+      "summary": "Cú vấp trước thang máy hai tuần trước vẫn lơ lửng trước mặt bạn dưới dạng khối gạch đỏ. Nó không mờ đi mà còn sắc hơn từng ngày.",
+      "value_shift": "nhẹ -> đau nguyên",
+      "joke": "A tiny embarrassment at full volume, from two weeks ago.",
+      "on_screen": "RED BLOCK: 2 WEEKS AGO",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B27",
+      "chapter": "Tuesday kéo dài",
+      "kind": "escalation",
+      "summary": "Không còn ai mơ. Phim, tranh, nhạc vẫn ra, nhưng khô và logic như một hội đồng đã thức mười chín tháng. Người ta làm việc không ngừng và không còn sáng tạo ngoài lề.",
+      "value_shift": "sáng tạo -> đều đều",
+      "joke": "Symmetrical movie number four. Accurate painting of a chair.",
+      "on_screen": "DREAMS: 0",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B28",
+      "chapter": "Tuesday kéo dài",
+      "kind": "twist",
+      "summary": "3:14 sáng bạn gõ cửa 4B và hỏi bà Clara có giữ được khả năng ngủ không. Bà nói bà tỉnh như bạn, chỉ tắt đèn lúc 10 giờ, nằm xuống và quyết định hôm nay đã hết.",
+      "value_shift": "hy vọng -> sững sờ",
+      "joke": "Oh, no. I'm just as awake as you are.",
+      "on_screen": "10:00 PM: DAY IS OVER",
+      "speakers": [
+        "grandma_lin",
+        "classic_yellow"
+      ],
+      "est_lines": 12
+    },
+    {
+      "id": "B29",
+      "chapter": "Hộp đen 500 đô",
+      "kind": "escalation",
+      "summary": "Hàng dưới mưa dài dằng dặc trước biển OFF-SWITCH $500 / 20 MIN. Add-on tiếng mưa 40 đô, người gõ cửa báo sáng 25 đô. Greg đứng sau năm người, tự nhận là đang tối ưu hóa khoảng không.",
+      "value_shift": "chế nhạo -> xấu hổ",
+      "joke": "I'm not wasting my nothing. I'm optimizing it.",
+      "on_screen": "$500 / 20 MIN",
+      "speakers": [
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 11
+    },
+    {
+      "id": "B30",
+      "chapter": "Hộp đen 500 đô",
+      "kind": "escalation",
+      "summary": "Vance đứng sau ô dù, mặt phẳng lì không còn nụ cười. Ông ta trả tiền để làm không gì cả, cái thứ mà chính ông ta đã cho là vô nghĩa.",
+      "value_shift": "quyền lực -> kiệt sức",
+      "joke": "Five hundred dollars for twenty minutes of nothing. Worth every cent.",
+      "on_screen": "VANCE: NO SMILE",
+      "speakers": [
+        "kofi_barista",
+        "classic_yellow"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B31",
+      "chapter": "Hộp đen 500 đô",
+      "kind": "twist",
+      "summary": "Trong hộp đen, im lặng, rồi tiếng bíp. Bạn nhận ra mình vừa trả 500 đô cho thứ bà Clara làm miễn phí lúc 10 giờ tối: tắt đèn và quyết định hôm nay đã hết.",
+      "value_shift": "ngờ vực -> rõ ràng",
+      "joke": "Please rate your relaxation experience in the app.",
+      "on_screen": "FREE: LIGHTS OFF AT 10 PM",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 10
+    },
+    {
+      "id": "B32",
+      "chapter": "Hộp đen 500 đô",
+      "kind": "payoff",
+      "summary": "Gọi lại cờ lê: bà Clara hỏi bạn còn giữ cờ lê không. Bạn lôi thùng nhựa từ tủ, lắp lại giường trong khe hẹp giữa bàn và vách. Click, click, click.",
+      "value_shift": "bất lực -> chủ động",
+      "joke": "It barely fits anymore. Your landlord made sure of that.",
+      "on_screen": "BED: REBUILT (SMALLER)",
+      "speakers": [
+        "grandma_lin",
+        "classic_yellow"
+      ],
+      "est_lines": 11
+    },
+    {
+      "id": "B33",
+      "chapter": "Hộp đen 500 đô",
+      "kind": "payoff",
+      "summary": "Bạn nằm xuống, tắt đèn. Cơ thể không ngủ, não vẫn ồn. Điện thoại bị bỏ mặc. Thứ bạn cần không phải một công tắc mà là một cánh cửa khóa.",
+      "value_shift": "kiệt quệ -> quyết định",
+      "joke": "You aren't going to sleep. You are going to decide that today is over.",
+      "on_screen": "A LOCKED DOOR, NOT A SWITCH",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B34",
+      "chapter": "Hộp đen 500 đô",
+      "kind": "button",
+      "summary": "Câu chốt, gọi lại STEP 1 (tháo giường): STEP 2 là tắt đèn và quyết định hôm nay đã hết. Thứ này miễn phí.",
+      "value_shift": "kiệt quệ -> bình yên",
+      "joke": "Step 1 was never the bed. Step 2 is free.",
+      "on_screen": "STEP 2: DECIDE TODAY IS OVER",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    }
+  ],
+  "approved": true
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ep05_block_test",
+  "title": "Thử block 2 phút (bản sao ep02)",
+  "created": "2026-11-27T00:00:00Z",
+  "settings": {
+    "quality": "final",
+    "chunk_sec": 120
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "id": "b01",
+      "f0": 1,
+      "f1": 1682,
+      "key": "052cb9190acc289e",
+      "file": "chunks/blk_052cb9190acc289e.mp4",
+      "status": "done"
+    },
+    {
+      "index": 1,
+      "id": "b02",
+      "f0": 1683,
+      "f1": 2336,
+      "key": "80b643a3ba63318a",
+      "file": "chunks/blk_80b643a3ba63318a.mp4",
+      "status": "done"
+    }
+  ],
+  "timeline_hash": "23149e3c475fa2c4",
+  "chunk_mode": "blocks"
+}

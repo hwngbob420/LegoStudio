@@ -1,0 +1,591 @@
+{
+  "title": "Phòng Điều Khiển sau bức tường",
+  "logline": "Lệch một viên gạch, Bricky thấy hành lang nơi mọi trùng hợp trong đời mình được ghi sổ, và sổ chỉ ghi lần trúng.",
+  "idea": "Cảm giác đời bị sắp đặt đến từ việc ta chỉ ghi lại những lần trúng và quên các lần trượt. Xác suất cộng dồn qua nhiều lần thử làm trùng hợp gần như chắc chắn.",
+  "viewpoint": "Đời không bị ai sắp đặt. Ta chỉ đọc sổ thiếu một nửa. Hãy ghi cả những lần trượt.",
+  "runner": "",
+  "cast": [
+    "classic_yellow",
+    "max_dev",
+    "priya_lead",
+    "grandma_lin",
+    "kofi_barista"
+  ],
+  "beats": [
+    {
+      "id": "B1",
+      "chapter": "1. Viên gạch lỏng",
+      "kind": "hook",
+      "summary": "Bricky làm rơi chìa khóa sát chân tường phòng ngủ, đẩy viên gạch lỏng, bức tường nhúc nhích. Sau đó là hành lang dài đầy bảng điều khiển dán tên Bricky.",
+      "value_shift": "yên ổn -> hoảng",
+      "joke": "",
+      "on_screen": "STEP 1: Đẩy viên gạch lỏng",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B2",
+      "chapter": "1. Viên gạch lỏng",
+      "kind": "setup",
+      "summary": "Một buổi tối bình thường: mệt, trễ xe buýt, đèn đỏ liên tiếp. Bricky tự hỏi có ai đang sắp đặt đời mình không.",
+      "value_shift": "chán -> tò mò",
+      "joke": "",
+      "on_screen": "Một buổi tối bình thường",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B3",
+      "chapter": "1. Viên gạch lỏng",
+      "kind": "setup",
+      "summary": "Max, lập trình viên mệt mỏi, cầm cốc cà phê thứ ba, nhìn lên: Oh. It's you. Again. Max giải thích đây là phòng điều khiển trùng hợp của đời Bricky.",
+      "value_shift": "tò mò -> rợn người",
+      "joke": "Oh. It's you. Again.",
+      "on_screen": "MAX: BÀN ĐIỀU KHIỂN",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B4",
+      "chapter": "1. Viên gạch lỏng",
+      "kind": "setup",
+      "summary": "Priya, trưởng nhóm tự tin, khoe mọi trùng hợp đều đi qua phòng này, có bảng số liệu. Bricky nhận ra mình là người đang bị theo dõi, không phải người điều khiển.",
+      "value_shift": "rợn người -> nghi ngờ",
+      "joke": "",
+      "on_screen": "PHÒNG ĐIỀU KHIỂN: ĐỜI BẠN v1",
+      "speakers": [
+        "priya_lead",
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B5",
+      "chapter": "2. Các núm đo",
+      "kind": "escalation",
+      "summary": "Núm THỜI TIẾT cho thấy ngày thi của Bricky được đặt mưa. Priya bảo đó là khóa dự phòng. Bậc leo thang đầu tiên, có núm đo cụ thể.",
+      "value_shift": "nghi ngờ -> hoảng",
+      "joke": "",
+      "on_screen": "NÚM THỜI TIẾT / ngày thi: MƯA",
+      "speakers": [
+        "priya_lead",
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B6",
+      "chapter": "2. Các núm đo",
+      "kind": "escalation",
+      "summary": "Kofi, barista hiền và mê bọt sữa, đếm xe buýt số 14 đến trễ 43 lần trong năm. Kofi vui quá đà vì được đếm.",
+      "value_shift": "hoảng -> sững sờ",
+      "joke": "I counted. I love counting.",
+      "on_screen": "Xe buýt trễ: 43 lần",
+      "speakers": [
+        "kofi_barista",
+        "classic_yellow"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B7",
+      "chapter": "2. Các núm đo",
+      "kind": "escalation",
+      "summary": "Priya đưa số tổng: 3.812 trùng hợp đã ghi trong năm. Max ngáp, núm DRAMA KPI chỉ 47 trên 60. Bậc leo thang thứ ba, và gài sổ ghi chép.",
+      "value_shift": "sững sờ -> bị kẹt",
+      "joke": "",
+      "on_screen": "Biểu đồ: 3.812 trùng hợp đã ghi | DRAMA KPI 47/60",
+      "speakers": [
+        "priya_lead",
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B8",
+      "chapter": "3. Đội vận hành",
+      "kind": "setup",
+      "summary": "Grandma Lin, kỹ sư về hưu 78 tuổi, ngồi giữa đống bảng tính, chẳng ấn tượng với phòng điều khiển. Cô nói đã tự kiểm lịch xe buýt và nó trễ thật.",
+      "value_shift": "bị kẹt -> bực",
+      "joke": "I built the bus schedule. I know when it's late.",
+      "on_screen": "LIN: KỸ SƯ VỀ HƯU",
+      "speakers": [
+        "grandma_lin",
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B9",
+      "chapter": "3. Đội vận hành",
+      "kind": "complication",
+      "summary": "Lin đưa phản biện công bằng: trùng hợp có thật. Hàng chục triệu người trong thành phố, gặp nhau tình cờ là chuyện toán học, không phải ai sắp đặt.",
+      "value_shift": "bực -> thách thức",
+      "joke": "",
+      "on_screen": "Dân số thành phố: 10.000.000",
+      "speakers": [
+        "grandma_lin",
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B10",
+      "chapter": "3. Đội vận hành",
+      "kind": "complication",
+      "summary": "Lin và Priya tranh cãi: Priya nói số liệu cho thấy đời đã được đặt sẵn. Lin nói bảng tính là kết quả, không phải nguyên nhân.",
+      "value_shift": "thách thức -> tự tin bị thử",
+      "joke": "A spreadsheet is a report, not a cause.",
+      "on_screen": "BẢNG TÍNH KHÔNG PHẢI NGUYÊN NHÂN",
+      "speakers": [
+        "grandma_lin",
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B11",
+      "chapter": "3. Đội vận hành",
+      "kind": "escalation",
+      "summary": "Max giải thích DRAMA KPI: nhóm bị thúc đẩy đạt 60 để đời người xem kịch tính. Đang ở 47, Priya chịu áp lực.",
+      "value_shift": "tự tin -> áp lực",
+      "joke": "",
+      "on_screen": "DRAMA KPI 47 / mục tiêu 60",
+      "speakers": [
+        "max_dev",
+        "priya_lead"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B12",
+      "chapter": "3. Đội vận hành",
+      "kind": "setup",
+      "summary": "Bricky hỏi cần gạt LUCK làm gì. Kofi bước vào với khay bọt sữa và trả lời: Đẩy lên tối đa đi. Móc cuối chương.",
+      "value_shift": "áp lực -> ngờ vực",
+      "joke": "",
+      "on_screen": "CẦN GẠT MAY MẮN",
+      "speakers": [
+        "classic_yellow",
+        "kofi_barista"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B13",
+      "chapter": "4. Cần gạt May mắn",
+      "kind": "escalation",
+      "summary": "Bricky đẩy cần gạt MAY MẮN lên 100. Kofi reo: Bold. I like bold. Priya đọc con số 100 như một lời thách.",
+      "value_shift": "ngờ vực -> liều",
+      "joke": "Bold. I like bold.",
+      "on_screen": "MAY MẮN: 100",
+      "speakers": [
+        "classic_yellow",
+        "kofi_barista",
+        "priya_lead"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B14",
+      "chapter": "4. Cần gạt May mắn",
+      "kind": "escalation",
+      "summary": "Sáng hôm sau, đèn xanh liên tiếp: 47 đèn xanh một hàng. Max gật gù: Forty-seven. New record.",
+      "value_shift": "liều -> phấn khích",
+      "joke": "Forty-seven. That's a record.",
+      "on_screen": "ĐÈN XANH LIÊN TIẾP: 47",
+      "speakers": [
+        "classic_yellow",
+        "max_dev",
+        "kofi_barista"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B15",
+      "chapter": "4. Cần gạt May mắn",
+      "kind": "escalation",
+      "summary": "Chỗ ngồi tốt nhất, chiếc ô cuối cùng, một lời mời việc. Mọi thứ đều dành cho Bricky. Priya báo DRAMA KPI nhảy lên 70.",
+      "value_shift": "phấn khích -> bất an",
+      "joke": "",
+      "on_screen": "CHỖ NGỒI, Ô, LỜI MỜI: TẤT CẢ CỦA BẠN",
+      "speakers": [
+        "classic_yellow",
+        "priya_lead",
+        "max_dev"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B16",
+      "chapter": "4. Cần gạt May mắn",
+      "kind": "complication",
+      "summary": "Lin hỏi: may mắn của Bricky lấy từ đâu? Lịch chung có sức chứa hữu hạn, nếu một người được ưu tiên thì người khác trả giá. Phản biện công bằng về cái giá.",
+      "value_shift": "bất an -> lo ngại",
+      "joke": "",
+      "on_screen": "AI TRẢ TIỀN VÉ XE BUÝT?",
+      "speakers": [
+        "grandma_lin",
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B17",
+      "chapter": "4. Cần gạt May mắn",
+      "kind": "complication",
+      "summary": "Priya gạt đi, gọi đó là ẩn dụ hệ thống. Lin hỏi tại sao xe 14 xuất hiện ba chỗ cùng lúc. Priya im lặng.",
+      "value_shift": "lo ngại -> sợ",
+      "joke": "",
+      "on_screen": "LỊCH TRÌNH: XE 14 Ở 3 NƠI",
+      "speakers": [
+        "priya_lead",
+        "grandma_lin"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B18",
+      "chapter": "4. Cần gạt May mắn",
+      "kind": "setup",
+      "summary": "Một mảng tường nứt, hành lang chớp, một bảng hiện SAME TUESDAY (cùng một thứ Ba). Móc cuối chương: chuyện gì đang sụp?",
+      "value_shift": "sợ -> hoảng loạn",
+      "joke": "",
+      "on_screen": "BẢNG: SAME TUESDAY",
+      "speakers": [
+        "classic_yellow",
+        "max_dev"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B19",
+      "chapter": "5. Dây chuyền sụp",
+      "kind": "escalation",
+      "summary": "Xe 14 hiện ở ba chỗ cùng lúc. Bọt sữa của Kofi lơ lửng trong không khí. Bậc leo thang bằng hình ảnh đo được.",
+      "value_shift": "hoảng loạn -> hỗn loạn",
+      "joke": "",
+      "on_screen": "XE 14: 3 CHỖ CÙNG LÚC",
+      "speakers": [
+        "classic_yellow",
+        "kofi_barista",
+        "max_dev"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B20",
+      "chapter": "5. Dây chuyền sụp",
+      "kind": "escalation",
+      "summary": "DRAMA KPI vọt lên 88, rồi 100. Priya báo quá tải. Hành lang rung nhẹ, các bảng nhấp nháy đỏ.",
+      "value_shift": "hỗn loạn -> sợ hãi",
+      "joke": "",
+      "on_screen": "DRAMA KPI 100 / QUÁ TẢI",
+      "speakers": [
+        "priya_lead",
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B21",
+      "chapter": "5. Dây chuyền sụp",
+      "kind": "complication",
+      "summary": "Priya chối: lỗi không phải của cô, số liệu vẫn đúng. Max đáp: số liệu của cô chính là vấn đề. Priya lần đầu bị dồn vào góc.",
+      "value_shift": "tự mãn -> bị dồn",
+      "joke": "",
+      "on_screen": "PRIYA: KHÔNG PHẢI LỖI CỦA TÔI",
+      "speakers": [
+        "priya_lead",
+        "max_dev"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B22",
+      "chapter": "5. Dây chuyền sụp",
+      "kind": "escalation",
+      "summary": "Lin mở biểu đồ: đường đỏ đi lên, có điểm gãy. Cô gọi tên giai đoạn sụp dây chuyền. Đây là bậc leo thang thứ ba của chương.",
+      "value_shift": "bị dồn -> sợ hãi",
+      "joke": "",
+      "on_screen": "BIỂU ĐỒ SỤP: 6 GIAI ĐOẠN",
+      "speakers": [
+        "grandma_lin",
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B23",
+      "chapter": "5. Dây chuyền sụp",
+      "kind": "setup",
+      "summary": "Bricky hỏi làm sao dừng lại. Max đưa hai lựa chọn: hạ cần gạt MAY MẮN xuống, hoặc mở sổ ghi chép. Móc sang chương sau.",
+      "value_shift": "sợ hãi -> nghi vấn",
+      "joke": "",
+      "on_screen": "LỰA CHỌN A / LỰA CHỌN B",
+      "speakers": [
+        "classic_yellow",
+        "max_dev"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B24",
+      "chapter": "6. Sổ ghi",
+      "kind": "setup",
+      "summary": "Max kéo ngăn kéo, lấy sổ ghi chép. Các dòng đều là trùng hợp đã xảy ra: xe đến đúng giờ, gặp đúng người. Bricky thấy rất ổn.",
+      "value_shift": "nghi vấn -> tin tưởng",
+      "joke": "",
+      "on_screen": "SỔ: CÁC DÒNG ĐÃ XẢY RA",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B25",
+      "chapter": "6. Sổ ghi",
+      "kind": "twist",
+      "summary": "Kofi đọc kỹ: mọi dòng đều là lần trúng. Không có dòng nào ghi lần trượt. Priya đáp: lần trượt không phải sự kiện.",
+      "value_shift": "tin tưởng -> ngờ vực",
+      "joke": "",
+      "on_screen": "SỔ: CHỈ GHI LẦN TRÚNG",
+      "speakers": [
+        "kofi_barista",
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B26",
+      "chapter": "6. Sổ ghi",
+      "kind": "twist",
+      "summary": "Max chỉ xuống gầm bàn: máy hủy giấy. Mọi lần trượt của Bricky trong năm đã bị nghiền. Lật lớn, gài từ B3 và B7 (sổ ghi chép và số 3.812).",
+      "value_shift": "ngờ vực -> sốc",
+      "joke": "Every time I wasn't lucky?",
+      "on_screen": "LẦN TRƯỢT -> MÁY HỦY GIẤY",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B27",
+      "chapter": "6. Sổ ghi",
+      "kind": "escalation",
+      "summary": "Ví dụ bia ngắm: như người vẽ vòng tròn quanh phi tiêu sau khi ném, rồi khoe mình bắn chuẩn. Kofi bật cười vì nghe quen.",
+      "value_shift": "sốc -> nhận ra",
+      "joke": "Aim looks great once you paint the target after the throw.",
+      "on_screen": "VẼ BIA SAU KHI NÉM",
+      "speakers": [
+        "max_dev",
+        "classic_yellow",
+        "kofi_barista"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B28",
+      "chapter": "6. Sổ ghi",
+      "kind": "complication",
+      "summary": "Priya phản biện: lần trượt chỉ là nhiễu. Lin đáp: lần trượt chính là mẫu số. Không có nó, tỉ lệ trúng chẳng có nghĩa gì.",
+      "value_shift": "nhận ra -> Priya bị dồn",
+      "joke": "Misses are the denominator.",
+      "on_screen": "LẦN TRƯỢT = MẪU SỐ",
+      "speakers": [
+        "priya_lead",
+        "grandma_lin"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B29",
+      "chapter": "6. Sổ ghi",
+      "kind": "escalation",
+      "summary": "Phép tính: một cơ hội trùng hợp mỗi 100 ngày, qua một năm có khoảng 97% xác suất ít nhất một lần. Số liệu cụ thể, đo được: trùng hợp gần như chắc chắn.",
+      "value_shift": "Priya bị dồn -> hiểu ra",
+      "joke": "",
+      "on_screen": "1 trên 100 mỗi ngày -> khoảng 97% mỗi năm",
+      "speakers": [
+        "grandma_lin",
+        "classic_yellow",
+        "max_dev"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B30",
+      "chapter": "6. Sổ ghi",
+      "kind": "twist",
+      "summary": "Não bộ cũng làm vậy: giữ sổ lần trúng, không giữ sổ lần trượt. Khi đã để ý một thứ, ta thấy nó ở khắp nơi (ảo giác tần suất). Priya thừa nhận: đúng, cô có bảng tính.",
+      "value_shift": "hiểu ra -> tỉnh ngộ",
+      "joke": "Of course she has a spreadsheet.",
+      "on_screen": "SỔ NÃO: CHỈ LẦN TRÚNG",
+      "speakers": [
+        "classic_yellow",
+        "priya_lead",
+        "grandma_lin"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B31",
+      "chapter": "7. Đếm công bằng",
+      "kind": "complication",
+      "summary": "Lin cảnh báo đừng sửa quá tay: một phần là thói quen. Đi đường nào, ghé quán nào, quyết định bạn gặp ai. Đây là phản biện công bằng.",
+      "value_shift": "tỉnh ngộ -> suy nghĩ lại",
+      "joke": "",
+      "on_screen": "ĐƯỜNG ĐI = NGƯỜI GẶP",
+      "speakers": [
+        "grandma_lin",
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B32",
+      "chapter": "7. Đếm công bằng",
+      "kind": "complication",
+      "summary": "Max đồng ý: cùng một quán cà phê bốn năm, nên đời anh cũng cứ quay vòng. Anh nói về nó với giọng mệt mỏi.",
+      "value_shift": "suy nghĩ lại -> đồng tình",
+      "joke": "I've had the same café for four years. Life routes me there.",
+      "on_screen": "CÙNG QUÁN, CÙNG NGƯỜI",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B33",
+      "chapter": "7. Đếm công bằng",
+      "kind": "escalation",
+      "summary": "Kofi kể mình biết 300 khách quen bằng tên. Mỗi trùng hợp trong quán đều là một khách quen bước vào mỗi ngày.",
+      "value_shift": "đồng tình -> ấm lòng",
+      "joke": "",
+      "on_screen": "KHÁCH QUEN: 300",
+      "speakers": [
+        "kofi_barista",
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B34",
+      "chapter": "7. Đếm công bằng",
+      "kind": "setup",
+      "summary": "Sổ đã đầy, dây chuyền vẫn lan rộng. Priya đề xuất xóa hết may mắn. Bricky ngập ngừng: Hay là...",
+      "value_shift": "ấm lòng -> quyết định",
+      "joke": "",
+      "on_screen": "SỔ ĐẦY / DÂY CHUYỀN CHƯA DỪNG",
+      "speakers": [
+        "priya_lead",
+        "classic_yellow"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B35",
+      "chapter": "8. Bước cuối",
+      "kind": "payoff",
+      "summary": "Bricky không xóa may mắn mà đổi luật: ghi cả lần trượt. Ghi xe đã lỡ và xe đã bắt được cùng lúc. Đây là cú đáp của thông điệp.",
+      "value_shift": "quyết định -> giải quyết",
+      "joke": "",
+      "on_screen": "LUẬT MỚI: GHI CẢ HAI",
+      "speakers": [
+        "classic_yellow",
+        "max_dev"
+      ],
+      "est_lines": 7
+    },
+    {
+      "id": "B36",
+      "chapter": "8. Bước cuối",
+      "kind": "payoff",
+      "summary": "Priya viết lần trượt đầu tiên của mình: Tôi đã sai về thời tiết. Nụ cười tự mãn biến mất. Gọi lại núm THỜI TIẾT ở B5.",
+      "value_shift": "tự mãn -> khiêm tốn",
+      "joke": "",
+      "on_screen": "LẦN TRƯỢT ĐẦU TIÊN CỦA PRIYA",
+      "speakers": [
+        "priya_lead",
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B37",
+      "chapter": "8. Bước cuối",
+      "kind": "payoff",
+      "summary": "Lin nhìn biểu đồ: đường đỏ phẳng dần, trung bình trở về, nhàm chán. Cô hài lòng đúng kiểu người chẳng ấn tượng gì.",
+      "value_shift": "hỗn loạn -> yên ổn",
+      "joke": "Average. Boring. Beautiful.",
+      "on_screen": "BIỂU ĐỒ: PHẲNG",
+      "speakers": [
+        "grandma_lin",
+        "max_dev"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B38",
+      "chapter": "8. Bước cuối",
+      "kind": "payoff",
+      "summary": "Cần gạt MAY MẮN hạ về 50. DRAMA KPI về 47. Max thở ra: Back to 47. Gọi lại con số 47 của running gag.",
+      "value_shift": "yên ổn -> nhẹ nhõm",
+      "joke": "",
+      "on_screen": "DRAMA KPI: 47",
+      "speakers": [
+        "max_dev",
+        "classic_yellow",
+        "kofi_barista"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B39",
+      "chapter": "8. Bước cuối",
+      "kind": "setup",
+      "summary": "Bricky về phòng, tìm được chìa khóa, viên gạch trông bình thường. Anh vẫn mở app xe buýt theo thói quen cũ. Đúng như những gì Lin đã nói.",
+      "value_shift": "nhẹ nhõm -> tỉnh táo",
+      "joke": "",
+      "on_screen": "VIÊN GẠCH: BÌNH THƯỜNG",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 5
+    },
+    {
+      "id": "B40",
+      "chapter": "8. Bước cuối",
+      "kind": "button",
+      "summary": "Câu chốt: Step 4 — đếm cả những lần trượt. Không ai điều khiển xe buýt của bạn; bạn chỉ quên ghi những chuyến đã lỡ. Topper hài từ Kofi hoặc Max.",
+      "value_shift": "tỉnh táo -> đồng ý",
+      "joke": "Step 4: Count the misses too.",
+      "on_screen": "STEP 4: ĐẾM CẢ LẦN TRƯỢT",
+      "speakers": [
+        "classic_yellow",
+        "max_dev"
+      ],
+      "est_lines": 5
+    }
+  ],
+  "approved": true
+}

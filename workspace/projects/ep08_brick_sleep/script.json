@@ -1,0 +1,20 @@
+{
+  "title": "Brick-sleep",
+  "fps_world": 12,
+  "start_offset": 2.2,
+  "tail": 1,
+  "lines": [
+    {
+      "id": "L1",
+      "speaker": "classic_yellow",
+      "text": "Hi! Welcome to a brand new brick episode.",
+      "gap_before": 0
+    },
+    {
+      "id": "L2",
+      "speaker": "max_dev",
+      "text": "Great. Another one.",
+      "gap_before": 0.35
+    }
+  ]
+}

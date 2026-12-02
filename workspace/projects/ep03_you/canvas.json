@@ -1,0 +1,24 @@
+{
+  "nodes": {
+    "actor:classic_yellow": {
+      "x": 0,
+      "y": 0
+    },
+    "actor:max_dev": {
+      "x": 0,
+      "y": 70
+    },
+    "set:Set_BrickCreatorDesk": {
+      "x": 0,
+      "y": 180
+    },
+    "shot:S1": {
+      "x": 347,
+      "y": -15.5
+    },
+    "shot:S2": {
+      "x": 360,
+      "y": 90
+    }
+  }
+}

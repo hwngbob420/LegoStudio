@@ -1,0 +1,30 @@
+{
+  "id": "extra_006",
+  "name": "Vai phụ 6",
+  "vibe": "Quần chúng",
+  "age": "",
+  "skin": "skin_light_warm",
+  "hair": {
+    "style": "cap",
+    "color": "hair_grey"
+  },
+  "torso": {
+    "color": "brick_red",
+    "print": "hoodie",
+    "print_color": "tan"
+  },
+  "arms": "brick_red",
+  "hands": "skin_light_warm",
+  "hips": "red",
+  "legs": "red",
+  "accessories": [],
+  "face_details": [
+    "wrinkles"
+  ],
+  "default_expression": "deadpan_tired",
+  "voice": {
+    "sapi": "Microsoft Zira Desktop",
+    "rate": 0,
+    "pitch_semitones": -1.5
+  }
+}

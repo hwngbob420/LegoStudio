@@ -1,0 +1,2349 @@
+{
+  "set": "Set_BrickCreatorDesk",
+  "beats": [
+    {
+      "line": "L1",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It is 3:14 AM on a Tuesday."
+    },
+    {
+      "line": "L2",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "And you are wide awake."
+    },
+    {
+      "line": "L3",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Not because of three energy drinks."
+    },
+    {
+      "line": "L4",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Not because of a two-hour video rabbit hole."
+    },
+    {
+      "line": "L5",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You are awake because, as of tonight, you don't need sleep."
+    },
+    {
+      "line": "L6",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Neither does anyone else on Earth."
+    },
+    {
+      "line": "L7",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Twenty-six extra years. Handed out for free."
+    },
+    {
+      "line": "L8",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Sounds great."
+    },
+    {
+      "line": "L9",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It is also the beginning of your problem."
+    },
+    {
+      "line": "L10",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "By day four, you have a plan."
+    },
+    {
+      "line": "L11",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You grab a tiny plastic wrench."
+    },
+    {
+      "line": "L12",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You start taking the bed apart, brick by brick."
+    },
+    {
+      "line": "L13",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The pieces snap together into a sofa."
+    },
+    {
+      "line": "L14",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Then a gaming desk."
+    },
+    {
+      "line": "L15",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "No yawning. No dark circles. No drooping eyelids."
+    },
+    {
+      "line": "L16",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your bedroom is now a slightly bigger living room."
+    },
+    {
+      "line": "L17",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You feel rested. Permanently."
+    },
+    {
+      "line": "L18",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Suspiciously pleased with yourself."
+    },
+    {
+      "line": "L19",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Here is why that's a problem."
+    },
+    {
+      "line": "L20",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your brain has a cleanup crew."
+    },
+    {
+      "line": "L21",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It works mostly during sleep, flushing out waste."
+    },
+    {
+      "line": "L22",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Scientists at the University of Rochester mapped this system"
+    },
+    {
+      "line": "L23",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Without it, the waste piles up while you think and move."
+    },
+    {
+      "line": "L24",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Imagine a cleaning crew that only works while you are asleep"
+    },
+    {
+      "line": "L25",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Now imagine it quits."
+    },
+    {
+      "line": "L26",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "From midnight Tuesday, the crew keeps working while you are "
+    },
+    {
+      "line": "L27",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "No fatigue. No brain fog."
+    },
+    {
+      "line": "L28",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "The cleanup crew works all night, and never clocks out."
+    },
+    {
+      "line": "L29",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Greg handles the news exactly the way you expected."
+    },
+    {
+      "line": "L30",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Five goals. One whiteboard. Zero excuses."
+    },
+    {
+      "line": "L31",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Spanish. Piano. A marathon. Two apps."
+    },
+    {
+      "line": "L32",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Fifty-six extra hours a week, and he has already spent them."
+    },
+    {
+      "line": "L33",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Every minute I don't use is a minute someone else takes."
+    },
+    {
+      "line": "L34",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You are eating cereal at 4:15 AM."
+    },
+    {
+      "line": "L35",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Do you know what this is?"
+    },
+    {
+      "line": "L36",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Greg is about to tell you."
+    },
+    {
+      "line": "L37",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "The human race is entering a new Renaissance."
+    },
+    {
+      "line": "L38",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "He says it with complete sincerity."
+    },
+    {
+      "line": "L39",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "You're welcome to join. Bring a bigger whiteboard."
+    },
+    {
+      "line": "L40",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You do not own a whiteboard. Greg notices anyway."
+    },
+    {
+      "line": "L41",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Meanwhile, the economy has its first panic attack."
+    },
+    {
+      "line": "L42",
+      "shot": "mcu",
+      "speaker_expr": "shocked_wide",
+      "listener_expr": "sweating_nervous",
+      "action": "shock_jump",
+      "fx": {
+        "kind": "exclaim",
+        "word": 1
+      },
+      "summary": "Fifty percent off, my friend! Ninety percent off!"
+    },
+    {
+      "line": "L43",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Please, just take one. They make great couches."
+    },
+    {
+      "line": "L44",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "The mattress clerk pastes a new sign every hour."
+    },
+    {
+      "line": "L45",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Welcome! Today we serve NOSTALGIC BEAN WATER."
+    },
+    {
+      "line": "L46",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "ZERO PURPOSE, in small print, under the price."
+    },
+    {
+      "line": "L47",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "No espresso. No cold brew. Only bean water."
+    },
+    {
+      "line": "L48",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "A barista stares into an empty cup."
+    },
+    {
+      "line": "L49",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Nobody needs to wake up anymore, Bricky. Why would they want"
+    },
+    {
+      "line": "L50",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Somewhere, a cash register dies mid-ring."
+    },
+    {
+      "line": "L51",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Hotels panic too."
+    },
+    {
+      "line": "L52",
+      "shot": "two_shot",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Why pay two hundred dollars a night for a bed you won't lie "
+    },
+    {
+      "line": "L53",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "So people take road trips and never stop driving."
+    },
+    {
+      "line": "L54",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "They visit museums at 2:00 AM, and the halls are empty."
+    },
+    {
+      "line": "L55",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Friends hang out after work without checking their watches."
+    },
+    {
+      "line": "L56",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "For fourteen glorious days, the world feels bigger."
+    },
+    {
+      "line": "L57",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Lighter. Unrushed."
+    },
+    {
+      "line": "L58",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The hotel is full. Nobody is sleeping in it."
+    },
+    {
+      "line": "L59",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Here is the honest part. The golden fortnight was good."
+    },
+    {
+      "line": "L60",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Three books in two nights. Finished. Every page."
+    },
+    {
+      "line": "L61",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You read one of them. You liked the ending."
+    },
+    {
+      "line": "L62",
+      "shot": "two_shot",
+      "speaker_expr": "smug_smirk",
+      "summary": "Three books. Don't you dare call that a problem."
+    },
+    {
+      "line": "L63",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Honestly, you can't argue with that."
+    },
+    {
+      "line": "L64",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Friends were calmer. Laundry was folded. Nobody was bored."
+    },
+    {
+      "line": "L65",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Nobody was sad either. That's a win."
+    },
+    {
+      "line": "L66",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "For a while, the bonus was real."
+    },
+    {
+      "line": "L67",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Across the hall lives your neighbor, Clara."
+    },
+    {
+      "line": "L68",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Her bed is still there. Pillows fluffed. Quilt folded."
+    },
+    {
+      "line": "L69",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "You are staring at my bed.",
+      "flip": true
+    },
+    {
+      "line": "L70",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You offer to help. You still have the wrench."
+    },
+    {
+      "line": "L71",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I don't need help. I need the bed where it is.",
+      "flip": true
+    },
+    {
+      "line": "L72",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You say you could take it apart in ten minutes."
+    },
+    {
+      "line": "L73",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Ten minutes is not a plan. It is a boast.",
+      "flip": true
+    },
+    {
+      "line": "L74",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I like having a place to put the day, when I am done with it"
+    },
+    {
+      "line": "L75",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "At ten o'clock sharp, her light clicks off."
+    },
+    {
+      "line": "L76",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Lights off. Covers on. Today is over.",
+      "flip": true
+    },
+    {
+      "line": "L77",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You laugh on the way back to your room."
+    },
+    {
+      "line": "L78",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Every building has one person who refuses to update their op"
+    },
+    {
+      "line": "L79",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "On Monday, your manager sends a message."
+    },
+    {
+      "line": "L80",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Subject: exciting all-hands meeting."
+    },
+    {
+      "line": "L81",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Exciting. That word makes your stomach drop."
+    },
+    {
+      "line": "L82",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nothing exciting has ever started with a meeting."
+    },
+    {
+      "line": "L83",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Across the hall, at ten o'clock sharp, a light clicks off."
+    },
+    {
+      "line": "L84",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "During week three, Greg makes a discovery."
+    },
+    {
+      "line": "L85",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "If I answer email at two in the morning, I look like a visio"
+    },
+    {
+      "line": "L86",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Everyone else logs off at five."
+    },
+    {
+      "line": "L87",
+      "shot": "two_shot",
+      "speaker_expr": "smug_smirk",
+      "summary": "So I stay. Two unpaid hours. Then three."
+    },
+    {
+      "line": "L88",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "A week later, Sarah in accounting notices the praise."
+    },
+    {
+      "line": "L89",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Sarah answers at three. Good for Sarah."
+    },
+    {
+      "line": "L90",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Then four more people join in."
+    },
+    {
+      "line": "L91",
+      "shot": "two_shot",
+      "speaker_expr": "smug_smirk",
+      "summary": "Nobody loves accounting. We just hate looking uncommitted."
+    },
+    {
+      "line": "L92",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Leaving at five now looks suspiciously uncommitted."
+    },
+    {
+      "line": "L93",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Four in the morning is the new five o'clock."
+    },
+    {
+      "line": "L94",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Economists have a polite name for this. A positional arms ra"
+    },
+    {
+      "line": "L95",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Normal people have a less polite name for it. It mostly invo"
+    },
+    {
+      "line": "L96",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "By Month Two, the informal competition becomes official poli"
+    },
+    {
+      "line": "L97",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Good news, team! Nobody is being forced to work longer."
+    },
+    {
+      "line": "L98",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "We are simply re-aligning the standard shift with modern bio"
+    },
+    {
+      "line": "L99",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Pastel green slides. That is how you know bad news is coming"
+    },
+    {
+      "line": "L100",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Old standard day: eight hours. New standard: twelve."
+    },
+    {
+      "line": "L101",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "By Month Five, competitive firms expect fourteen to sixteen."
+    },
+    {
+      "line": "L102",
+      "shot": "mcu",
+      "speaker_expr": "shocked_wide",
+      "listener_expr": "sweating_nervous",
+      "action": "shock_jump",
+      "fx": {
+        "kind": "exclaim",
+        "word": 1
+      },
+      "summary": "Fourteen hours is the new normal, folks! Sixteen is the new "
+    },
+    {
+      "line": "L103",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Overnight pay differentials are cancelled. Immediately."
+    },
+    {
+      "line": "L104",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Nighttime is now just daytime with slightly moodier lighting"
+    },
+    {
+      "line": "L105",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The eight-hour workday was built for a species that needed e"
+    },
+    {
+      "line": "L106",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You are no longer that species."
+    },
+    {
+      "line": "L107",
+      "shot": "two_shot",
+      "speaker_expr": "happy_closed",
+      "summary": "Questions? Please don't ask me about sleep. Sleep is over."
+    },
+    {
+      "line": "L108",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nobody in the room laughs. Vance does."
+    },
+    {
+      "line": "L109",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Here is the honest counterpoint. Sleep is not new."
+    },
+    {
+      "line": "L110",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Historian Roger Ekirch recorded hundreds of old accounts."
+    },
+    {
+      "line": "L111",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Before cheap light, many people slept in two separate parts."
+    },
+    {
+      "line": "L112",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "They woke for an hour in the middle of the night."
+    },
+    {
+      "line": "L113",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Some of them just sat by the hearth."
+    },
+    {
+      "line": "L114",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Then artificial light and factory schedules arrived."
+    },
+    {
+      "line": "L115",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Society did not use the extra lit hours for poetry."
+    },
+    {
+      "line": "L116",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It used them to keep the machines running past sunset."
+    },
+    {
+      "line": "L117",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The market doesn't see leisure."
+    },
+    {
+      "line": "L118",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Remember Vance's moodier lighting? It sees unbilled inventor"
+    },
+    {
+      "line": "L119",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Then school. Students have no biological excuse anymore."
+    },
+    {
+      "line": "L120",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "A late assignment is now a personal choice, says the teacher"
+    },
+    {
+      "line": "L121",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Homework doubles in a single semester."
+    },
+    {
+      "line": "L122",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "The optional midnight study lab quietly becomes mandatory."
+    },
+    {
+      "line": "L123",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Attendance is taken at 2:00 AM. You are present, every time."
+    },
+    {
+      "line": "L124",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nobody asks whether you are tired."
+    },
+    {
+      "line": "L125",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nobody is allowed to be tired anymore."
+    },
+    {
+      "line": "L126",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "At the start of Month Four, your lease comes up for renewal."
+    },
+    {
+      "line": "L127",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Good news, friend! We have exciting news about space efficie"
+    },
+    {
+      "line": "L128",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Two workers arrive on Thursday, wearing yellow hardhats."
+    },
+    {
+      "line": "L129",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Humans don't need horizontal furniture anymore. Isn't that w"
+    },
+    {
+      "line": "L130",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "They unclip your wall and slide it six feet inward."
+    },
+    {
+      "line": "L131",
+      "shot": "mcu",
+      "speaker_expr": "shocked_wide",
+      "listener_expr": "sweating_nervous",
+      "action": "shock_jump",
+      "fx": {
+        "kind": "exclaim",
+        "word": 1
+      },
+      "summary": "Your old bedroom is now a micro-studio, for someone new!"
+    },
+    {
+      "line": "L132",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You try to push your chair back. You hit the wall."
+    },
+    {
+      "line": "L133",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Plenty of room, friend. Just don't move much."
+    },
+    {
+      "line": "L134",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your new neighbor moves in the same week."
+    },
+    {
+      "line": "L135",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Hi. I'm starting my acoustic guitar now."
+    },
+    {
+      "line": "L136",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It is 3:00 AM, and the guitar is out of tune."
+    },
+    {
+      "line": "L137",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Nobody sleeps here anymore. That's the point."
+    },
+    {
+      "line": "L138",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Every string comes through the thin wall, clear as a doorbel"
+    },
+    {
+      "line": "L139",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "You can hear it from your desk? Good. That's the third song."
+    },
+    {
+      "line": "L140",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You are stuck between a wall, a desk, and a guitar."
+    },
+    {
+      "line": "L141",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Behind that wall is where your bed used to be."
+    },
+    {
+      "line": "L142",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Now, do the math."
+    },
+    {
+      "line": "L143",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Rent goes up twelve percent, because the listing now says ze"
+    },
+    {
+      "line": "L144",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your utility bill triples. The lights never turn off."
+    },
+    {
+      "line": "L145",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Air conditioning never gets a night off."
+    },
+    {
+      "line": "L146",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Grocery bills climb thirty percent."
+    },
+    {
+      "line": "L147",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Awake humans burn more calories, so they eat four meals a da"
+    },
+    {
+      "line": "L148",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Remember the twenty-six extra years?"
+    },
+    {
+      "line": "L149",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You are working fourteen-hour shifts now."
+    },
+    {
+      "line": "L150",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "And paying for a fourth meal, just to stay where you were."
+    },
+    {
+      "line": "L151",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The free time didn't vanish."
+    },
+    {
+      "line": "L152",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It was digested, and billed back to you."
+    },
+    {
+      "line": "L153",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Pause here for a second."
+    },
+    {
+      "line": "L154",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Be honest with yourself."
+    },
+    {
+      "line": "L155",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Say tonight is that Tuesday, and eight guaranteed hours are "
+    },
+    {
+      "line": "L156",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "What is the very first thing you would do?"
+    },
+    {
+      "line": "L157",
+      "shot": "two_shot",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Learn a skill? Grind a side hustle? Catch up on a show?"
+    },
+    {
+      "line": "L158",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Drop it in the comments. We will wait."
+    },
+    {
+      "line": "L159",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "For a long time, four little words ended every awkward conve"
+    },
+    {
+      "line": "L160",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Sorry, I was asleep."
+    },
+    {
+      "line": "L161",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 5,
+        "expr": "deadpan_tired"
+      },
+      "listener_expr": "side_glance",
+      "action": "talk_gestures",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bricky mở ý: không ai cãi được cách này."
+    },
+    {
+      "line": "L162",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 9,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "shrug_confused",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Sếp không thể đòi câu trả lời từ người bất tỉnh."
+    },
+    {
+      "line": "L163",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "smug_smirk",
+      "punch": {
+        "word": 11,
+        "expr": "deadpan_tired"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "point_explain",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bạn bè không thể giận nếu bạn 'seen' họ lúc 1 giờ sáng."
+    },
+    {
+      "line": "L164",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 5,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "deadpan_tired",
+      "action": "slump_tired",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Ngủ là cách đàng hoàng để rút khỏi tầm nhìn."
+    },
+    {
+      "line": "L165",
+      "shot": "ecu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 5,
+        "expr": "shocked_wide"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "shock_jump",
+      "fx": {
+        "kind": "shock_lines",
+        "word": 5
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Tấm chắn giấc ngủ vỡ tan: cú lật bắt đầu."
+    },
+    {
+      "line": "L166",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 5,
+        "expr": "side_glance"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "point_explain",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Ai cũng biết chẳng ai đang ngủ."
+    },
+    {
+      "line": "L167",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 6,
+        "expr": "shocked_wide"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "talk_gestures",
+      "fx": {
+        "kind": "motion_arcs",
+        "word": 6
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Đúng 2:42 sáng, điện thoại rung."
+    },
+    {
+      "line": "L168",
+      "shot": "two_shot",
+      "subject": "kofi_barista",
+      "speaker_expr": "happy_closed",
+      "punch": {
+        "word": 12,
+        "expr": "innocent_dot"
+      },
+      "listener_expr": "deadpan_tired",
+      "action": "lean_in",
+      "fx": {
+        "kind": "question",
+        "word": 12
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Kofi nhờ sửa slide ngay bây giờ."
+    },
+    {
+      "line": "L169",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You don't answer. You stare at the screen."
+    },
+    {
+      "line": "L170",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Ten minutes pass. Then twenty."
+    },
+    {
+      "line": "L171",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Hey, saw you were active earlier. Everything okay?"
+    },
+    {
+      "line": "L172",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Silence used to be a neutral thing."
+    },
+    {
+      "line": "L173",
+      "shot": "two_shot",
+      "speaker_expr": "happy_closed",
+      "summary": "Now silence is a decision, Bricky. A cold one."
+    },
+    {
+      "line": "L174",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Ignoring a message at 3 AM now means walking away while star"
+    },
+    {
+      "line": "L175",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You try the old line anyway. Sorry, I was asleep."
+    },
+    {
+      "line": "L176",
+      "shot": "mcu",
+      "speaker_expr": "happy_closed",
+      "summary": "Nobody is buying that one, friend."
+    },
+    {
+      "line": "L177",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Rush hour traffic at 2:30 in the morning."
+    },
+    {
+      "line": "L178",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Construction crews jackhammer the street at 4:00 AM."
+    },
+    {
+      "line": "L179",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Noise ordinances were only ever written for people who sleep"
+    },
+    {
+      "line": "L180",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Then your new neighbor picks 3:15 AM to hang shelves."
+    },
+    {
+      "line": "L181",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Power drill. Good for shelves."
+    },
+    {
+      "line": "L182",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You knock on his door. He opens it, drill still running."
+    },
+    {
+      "line": "L183",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Hey. Is there a problem?"
+    },
+    {
+      "line": "L184",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You open your mouth to complain."
+    },
+    {
+      "line": "L185",
+      "shot": "mcu",
+      "subject": "max_dev",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 4,
+        "expr": "shocked_wide"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "talk_gestures",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Max reports the 3:15 AM situation, deadpan."
+    },
+    {
+      "line": "L186",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bricky notes the confusion on the listener's face."
+    },
+    {
+      "line": "L187",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 8,
+        "expr": "sweating_nervous"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "point_explain",
+      "fx": {
+        "kind": "question",
+        "word": 8
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bricky points out there is no real answer."
+    },
+    {
+      "line": "L188",
+      "shot": "mcu",
+      "subject": "max_dev",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 10,
+        "expr": "deadpan_tired"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "talk_gestures",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Max offers to keep drilling despite the noise."
+    },
+    {
+      "line": "L189",
+      "shot": "two_shot",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "listener_expr": "shocked_wide",
+      "action": "lean_in",
+      "fx": {
+        "kind": "sweat_drop",
+        "word": 9
+      },
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bricky sets up the dinner party with no exit."
+    },
+    {
+      "line": "L190",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "listener_expr": "deadpan_tired",
+      "action": "talk_both_hands",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Bricky explains how bedtime used to end visits."
+    },
+    {
+      "line": "L191",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "listener_expr": "side_glance",
+      "action": "shrug_confused",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Without sleep there is no polite way out."
+    },
+    {
+      "line": "L192",
+      "shot": "ecu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 9,
+        "expr": "shocked_wide"
+      },
+      "listener_expr": "side_glance",
+      "action": "idle_breathe",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "By 1:30 AM every topic is gone, a close-up punchline."
+    },
+    {
+      "line": "L193",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "So. The weather."
+    },
+    {
+      "line": "L194",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "By 2:45, four adults are reading the labels on a bag of chip"
+    },
+    {
+      "line": "L195",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Sodium is high. Did you know that?"
+    },
+    {
+      "line": "L196",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nobody blinks first."
+    },
+    {
+      "line": "L197",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I have run out of things to say to you people."
+    },
+    {
+      "line": "L198",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I would like to sit alone now."
+    },
+    {
+      "line": "L199",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Everyone looks relieved."
+    },
+    {
+      "line": "L200",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Good. Bye."
+    },
+    {
+      "line": "L201",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Near the end of Year One, you drop off a charger at Greg's p"
+    },
+    {
+      "line": "L202",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "He hasn't touched the Spanish app in seven months."
+    },
+    {
+      "line": "L203",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "The marathon? Month four. Gone."
+    },
+    {
+      "line": "L204",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "He works fourteen-hour shifts plus a four-hour weekend contr"
+    },
+    {
+      "line": "L205",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Financially, I'm doing great."
+    },
+    {
+      "line": "L206",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "He stands in the kitchen, staring at a microwave."
+    },
+    {
+      "line": "L207",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The door is closed. The timer says zero. The microwave is of"
+    },
+    {
+      "line": "L208",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You ask what he is heating up."
+    },
+    {
+      "line": "L209",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "listener_expr": "sweating_nervous",
+      "action": "idle_breathe",
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L210",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "listener_expr": "innocent_dot",
+      "action": "point_explain",
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L211",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "listener_expr": "shocked_wide",
+      "action": "lean_in",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L212",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "listener_expr": "smug_smirk",
+      "action": "shrug_confused",
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L213",
+      "shot": "ecu",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 8,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "lean_in",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L214",
+      "shot": "ecu",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 11,
+        "expr": "sweating_nervous"
+      },
+      "listener_expr": "blink",
+      "action": "lean_in",
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L215",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 5,
+        "expr": "happy_closed"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "nod_yes",
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L216",
+      "shot": "ecu",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 8,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "point_explain",
+      "fx": {
+        "kind": "sweat_drop",
+        "word": 8
+      },
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L217",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nothing comes out. Not even a sarcastic one."
+    },
+    {
+      "line": "L218",
+      "shot": "two_shot",
+      "speaker_expr": "smug_smirk",
+      "summary": "Me neither."
+    },
+    {
+      "line": "L219",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "In Year Two, the doctors finally admit something is wrong."
+    },
+    {
+      "line": "L220",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Not with your body. Every blood test comes back spotless."
+    },
+    {
+      "line": "L221",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your heart is perfect. Your brain runs at peak efficiency."
+    },
+    {
+      "line": "L222",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "The problem is what happens when you remove the commas from "
+    },
+    {
+      "line": "L223",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Sleep is the line between chapters."
+    },
+    {
+      "line": "L224",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You close your eyes on Monday. You wake up on Tuesday."
+    },
+    {
+      "line": "L225",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Without that curtain, the days bleed into one hallway with n"
+    },
+    {
+      "line": "L226",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You can't tell if the argument was yesterday or four months "
+    },
+    {
+      "line": "L227",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The sun rises and sets. It feels like a light switch."
+    },
+    {
+      "line": "L228",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Psychologists call it Temporal Drift. Everyone else calls it"
+    },
+    {
+      "line": "L229",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Here is what else sleep does."
+    },
+    {
+      "line": "L230",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "During REM, the brain replays hard experiences."
+    },
+    {
+      "line": "L231",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It keeps the facts, and it files down the sting."
+    },
+    {
+      "line": "L232",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Researchers at UC Berkeley describe it as overnight emotiona"
+    },
+    {
+      "line": "L233",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "That is why sleeping on it actually works."
+    },
+    {
+      "line": "L234",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Now take REM away."
+    },
+    {
+      "line": "L235",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nothing gets filed down."
+    },
+    {
+      "line": "L236",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "An awkward comment from three weeks ago still makes your che"
+    },
+    {
+      "line": "L237",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Grief doesn't soften into a sad memory."
+    },
+    {
+      "line": "L238",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "It sits on the couch with you for six hundred hours."
+    },
+    {
+      "line": "L239",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "People don't go zombie. They just get brittle."
+    },
+    {
+      "line": "L240",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Across the hall, Clara's light clicks off. It's ten o'clock."
+    },
+    {
+      "line": "L241",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Two weeks ago, you tripped in front of the office elevator."
+    },
+    {
+      "line": "L242",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Everyone saw. Someone laughed. You laughed too, a little."
+    },
+    {
+      "line": "L243",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "That moment should have faded by now."
+    },
+    {
+      "line": "L244",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "It doesn't fade. It hovers."
+    },
+    {
+      "line": "L245",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "A red block floats right in front of your face."
+    },
+    {
+      "line": "L246",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It is stamped with that tiny, embarrassing moment."
+    },
+    {
+      "line": "L247",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Day after day, it stays bright and sharp."
+    },
+    {
+      "line": "L248",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Inches from your eyes."
+    },
+    {
+      "line": "L249",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your chest tightens as if it happened ninety seconds ago."
+    },
+    {
+      "line": "L250",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nobody dreams anymore."
+    },
+    {
+      "line": "L251",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "No flying. No strange old friends. No midnight sparks."
+    },
+    {
+      "line": "L252",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Movies, paintings, and songs still get made, faster than eve"
+    },
+    {
+      "line": "L253",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "They feel sterile. Logical. Predictable."
+    },
+    {
+      "line": "L254",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Symmetrical movie number four."
+    },
+    {
+      "line": "L255",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Accurate painting of a chair."
+    },
+    {
+      "line": "L256",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Like a committee that has been awake for nineteen months."
+    },
+    {
+      "line": "L257",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nobody on the committee ever daydreams."
+    },
+    {
+      "line": "L258",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "At 3:14 AM, you stand outside Apartment 4B and knock softly."
+    },
+    {
+      "line": "L259",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Come in. The door is open.",
+      "flip": true
+    },
+    {
+      "line": "L260",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Inside, the lights are off. Only streetlight touches her bed"
+    },
+    {
+      "line": "L261",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You ask the obvious question."
+    },
+    {
+      "line": "L262",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Did you somehow keep the ability to sleep?"
+    },
+    {
+      "line": "L263",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Oh, no.",
+      "flip": true
+    },
+    {
+      "line": "L264",
+      "shot": "two_shot",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I'm just as awake as you are."
+    },
+    {
+      "line": "L265",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "I turn the lights off at ten. Get under the covers.",
+      "flip": true
+    },
+    {
+      "line": "L266",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "And decide that today is over.",
+      "flip": true
+    },
+    {
+      "line": "L267",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You stand in the hallway for a long time after she closes th"
+    },
+    {
+      "line": "L268",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "For the first time in two and a half years, someone said som"
+    },
+    {
+      "line": "L269",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Lights off. Covers on. Today is over."
+    },
+    {
+      "line": "L270",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The queue stretches down the rainy alley."
+    },
+    {
+      "line": "L271",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The sign reads OFF-SWITCH. Five hundred dollars. Twenty minu"
+    },
+    {
+      "line": "L272",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Two hours in line. I'm not wasting it."
+    },
+    {
+      "line": "L273",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Five people ahead of you, Greg holds his coat collar tight."
+    },
+    {
+      "line": "L274",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "Add-on: simulated rain on a tin roof. Forty dollars."
+    },
+    {
+      "line": "L275",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Add-on: someone knocks at minute nineteen to say it's mornin"
+    },
+    {
+      "line": "L276",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "I'm not wasting my nothing."
+    },
+    {
+      "line": "L277",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Greg pauses in the rain."
+    },
+    {
+      "line": "L278",
+      "shot": "mcu",
+      "speaker_expr": "smug_smirk",
+      "summary": "I'm optimizing it."
+    },
+    {
+      "line": "L279",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Nobody in line laughs."
+    },
+    {
+      "line": "L280",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Greg stares at his wet shoes instead."
+    },
+    {
+      "line": "L281",
+      "shot": "wide_establish",
+      "subject": "vance",
+      "speaker_expr": "innocent_dot",
+      "listener_expr": "side_glance",
+      "action": "point_explain"
+    },
+    {
+      "line": "L282",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 9,
+        "expr": "deadpan_tired"
+      },
+      "listener_expr": "deadpan_tired",
+      "action": "talk_gestures"
+    },
+    {
+      "line": "L283",
+      "shot": "mcu",
+      "subject": "kofi_barista",
+      "speaker_expr": "happy_closed",
+      "listener_expr": "side_glance",
+      "action": "wave",
+      "fx": {
+        "kind": "sparkle",
+        "word": 4
+      }
+    },
+    {
+      "line": "L284",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 9,
+        "expr": "deadpan_tired"
+      },
+      "listener_expr": "smug_smirk",
+      "action": "shrug_confused",
+      "ui": {
+        "type": "none"
+      },
+      "flip": true
+    },
+    {
+      "line": "L285",
+      "shot": "mcu",
+      "subject": "kofi_barista",
+      "speaker_expr": "happy_closed",
+      "punch": {
+        "word": 8,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "shocked_wide",
+      "action": "talk_both_hands",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Trả 500 đô cho 20 phút",
+      "flip": true
+    },
+    {
+      "line": "L286",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 8,
+        "expr": "shocked_wide"
+      },
+      "listener_expr": "sweating_nervous",
+      "action": "point_explain",
+      "fx": {
+        "kind": "shock_lines",
+        "word": 8
+      }
+    },
+    {
+      "line": "L287",
+      "shot": "mcu",
+      "subject": "kofi_barista",
+      "speaker_expr": "innocent_dot",
+      "punch": {
+        "word": 7,
+        "expr": "smug_smirk"
+      },
+      "listener_expr": "blink",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 7
+      }
+    },
+    {
+      "line": "L288",
+      "shot": "mcu",
+      "subject": "classic_yellow",
+      "speaker_expr": "deadpan_tired",
+      "punch": {
+        "word": 4,
+        "expr": "side_glance"
+      },
+      "listener_expr": "innocent_dot",
+      "action": "idle_breathe",
+      "ui": {
+        "type": "none"
+      }
+    },
+    {
+      "line": "L289",
+      "shot": "two_shot",
+      "speaker_expr": "happy_closed",
+      "summary": "The line moves when it wants to, friend."
+    },
+    {
+      "line": "L290",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your turn comes. You step inside the dark box."
+    },
+    {
+      "line": "L291",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The heavy door clicks shut."
+    },
+    {
+      "line": "L292",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Three full seconds of pure black. Nobody needs an edit."
+    },
+    {
+      "line": "L293",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Then: beep, beep, beep."
+    },
+    {
+      "line": "L294",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The door swings open into blinding white lobby light."
+    },
+    {
+      "line": "L295",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "A smiling attendant reminds you to rate your relaxation in t"
+    },
+    {
+      "line": "L296",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Something clicks in your head. Not an epiphany. Just ridicul"
+    },
+    {
+      "line": "L297",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Five hundred dollars for the thing Clara does for free at te"
+    },
+    {
+      "line": "L298",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Five people back, Greg is still optimizing."
+    },
+    {
+      "line": "L299",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Back in your apartment, you find the storage bin in the clos"
+    },
+    {
+      "line": "L300",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Clara's voice drifts across the hall."
+    },
+    {
+      "line": "L301",
+      "shot": "ecu",
+      "speaker_expr": "side_glance",
+      "listener_expr": "deadpan_tired",
+      "action": "shrug_confused",
+      "fx": {
+        "kind": "question",
+        "word": 1
+      },
+      "summary": "Still have the wrench?"
+    },
+    {
+      "line": "L302",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You do. It was in the bin all along."
+    },
+    {
+      "line": "L303",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Good. Beds should be built, not bought.",
+      "flip": true
+    },
+    {
+      "line": "L304",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You kneel in the narrow gap between your desk and the moved "
+    },
+    {
+      "line": "L305",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It barely fits anymore. Your landlord made sure of that."
+    },
+    {
+      "line": "L306",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Click. Click. Click."
+    },
+    {
+      "line": "L307",
+      "shot": "mcu",
+      "speaker_expr": "deadpan_tired",
+      "summary": "Smaller bed. Same bed.",
+      "flip": true
+    },
+    {
+      "line": "L308",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You lay a single pillow on it."
+    },
+    {
+      "line": "L309",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "It is smaller now. It still holds you."
+    },
+    {
+      "line": "L310",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "You walk back through the bright, noisy street."
+    },
+    {
+      "line": "L311",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You ignore the buzzing phone on your desk."
+    },
+    {
+      "line": "L312",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You lie down on the bed and reach for the light switch."
+    },
+    {
+      "line": "L313",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your body doesn't drift away."
+    },
+    {
+      "line": "L314",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Your brain keeps humming, wide awake and spotless."
+    },
+    {
+      "line": "L315",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You aren't going to sleep. You aren't going to dream."
+    },
+    {
+      "line": "L316",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "You are just going to lie here in the dark, and refuse to an"
+    },
+    {
+      "line": "L317",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "What you needed was never a switch."
+    },
+    {
+      "line": "L318",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "It was a locked door, between yesterday and tomorrow."
+    },
+    {
+      "line": "L319",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "Step 1 was never the bed."
+    },
+    {
+      "line": "L320",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The bed was just the proof."
+    },
+    {
+      "line": "L321",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "summary": "The market will happily sell you a dark box."
+    },
+    {
+      "line": "L322",
+      "shot": "two_shot",
+      "speaker_expr": "innocent_dot",
+      "summary": "Clara has been doing it for free, across the hall."
+    },
+    {
+      "line": "L323",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "So here is the real instruction.",
+      "flip": true
+    },
+    {
+      "line": "L324",
+      "shot": "mcu",
+      "speaker_expr": "innocent_dot",
+      "ui": {
+        "type": "none"
+      },
+      "summary": "Step 2: Turn off the lights, and decide today is over. It's ",
+      "flip": true
+    }
+  ],
+  "ending": {
+    "step": "02",
+    "title": "DECIDE TODAY IS OVER"
+  }
+}

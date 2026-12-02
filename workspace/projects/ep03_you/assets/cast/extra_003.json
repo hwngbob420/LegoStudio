@@ -1,0 +1,28 @@
+{
+  "id": "extra_003",
+  "name": "Vai phụ 3",
+  "vibe": "Quần chúng",
+  "age": "",
+  "skin": "skin_light",
+  "hair": {
+    "style": "bald",
+    "color": "hair_blonde"
+  },
+  "torso": {
+    "color": "coral",
+    "print": "cardigan",
+    "print_color": "white"
+  },
+  "arms": "coral",
+  "hands": "skin_light",
+  "hips": "lavender",
+  "legs": "lavender",
+  "accessories": [],
+  "face_details": [],
+  "default_expression": "deadpan_tired",
+  "voice": {
+    "sapi": "Microsoft Zira Desktop",
+    "rate": 0,
+    "pitch_semitones": 1
+  }
+}

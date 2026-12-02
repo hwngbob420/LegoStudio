@@ -1,0 +1,149 @@
+{
+  "title": "Coffee Is Not Sleep",
+  "logline": "Max bets that coffee can replace a night's sleep, and the bug he has been hunting turns out to be his own 5 a.m. code.",
+  "idea": "Coffee hides tiredness. It does not replace sleep.",
+  "viewpoint": "Coffee lends you alertness now and bills you sleep later. The bill always arrives.",
+  "runner": "",
+  "cast": [
+    "max_dev",
+    "priya_lead",
+    "kofi_barista",
+    "grandma_lin",
+    "classic_yellow"
+  ],
+  "beats": [
+    {
+      "id": "B1",
+      "chapter": "Cold open",
+      "kind": "hook",
+      "summary": "At 3 a.m., Max tells Bricky he has found a way to skip sleep: coffee. Bricky asks if that is true. Max says it is a plan, not a question.",
+      "value_shift": "Max is sure of himself, Bricky is doubtful",
+      "joke": "Max: 'Sleep is just coffee that has not been brewed yet.'",
+      "on_screen": "Cup count: 1",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 6
+    },
+    {
+      "id": "B2",
+      "chapter": "Routine",
+      "kind": "setup",
+      "summary": "Max shows the coffee routine at the counter. Kofi, the barista, is delighted by every order and quietly worried by the count. Max sleeps four hours and calls it efficient.",
+      "value_shift": "Calm routine becomes a suspicious habit",
+      "joke": "Kofi: 'You ordered a fifth one before I finished the fourth.' Max: 'I am a multitasker.'",
+      "on_screen": "Sleep: 4 hrs. Cups: 5",
+      "speakers": [
+        "max_dev",
+        "kofi_barista"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B3",
+      "chapter": "The chart",
+      "kind": "escalation",
+      "summary": "Priya walks in with a bar chart. Adults need seven to nine hours of sleep. Max has been getting four. Priya says her own number is eight and she has never been wrong.",
+      "value_shift": "Max's plan looks reasonable becomes Max's plan looks short",
+      "joke": "Priya: 'I have never been wrong. Not once. I checked.'",
+      "on_screen": "Adults: 7 to 9 hrs. Max: 4 hrs",
+      "speakers": [
+        "priya_lead",
+        "max_dev"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B4",
+      "chapter": "Half-life",
+      "kind": "escalation",
+      "summary": "Grandma Lin, unimpressed, asks how long caffeine lasts. Max says it wears off. She says about five hours is the half-life, so half of the noon cup is still in him at 5 p.m. and a quarter at 10 p.m.",
+      "value_shift": "Max thinks the coffee is gone becomes the coffee is still here",
+      "joke": "Grandma Lin: 'Your noon cup is still at the party when you go to bed.'",
+      "on_screen": "Caffeine half-life: about 5 hrs",
+      "speakers": [
+        "grandma_lin",
+        "max_dev"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B5",
+      "chapter": "Honest counter",
+      "kind": "complication",
+      "summary": "Kofi makes the fair point: coffee does work, it makes you alert. The problem is only the word replace. Coffee is a loan, not a salary.",
+      "value_shift": "Max's belief is challenged, but Kofi is kind, not preachy",
+      "joke": "Kofi: 'Coffee is a great friend. It is a terrible landlord.'",
+      "on_screen": "Coffee helps alertness. It does not restore sleep.",
+      "speakers": [
+        "kofi_barista",
+        "max_dev"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B6",
+      "chapter": "Seventeen hours",
+      "kind": "escalation",
+      "summary": "Priya's chart and Grandma Lin's sheet both show Max has been awake for seventeen hours. Grandma says that is about where a 0.05 blood alcohol level sits. Max is now making decisions like a tired man, and he knows it.",
+      "value_shift": "Max feels fine becomes Max feels fine and is measurably impaired",
+      "joke": "Grandma Lin: 'Your last email was in 0.05. I read it twice.'",
+      "on_screen": "Awake 17 hrs = about BAC 0.05",
+      "speakers": [
+        "priya_lead",
+        "grandma_lin",
+        "max_dev"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B7",
+      "chapter": "The bug",
+      "kind": "twist",
+      "summary": "Max shows the bug he has been hunting for three nights. Priya points at a loop he wrote at 5 a.m. The bug was never in the system. It was in his tired hands, and his own comment reads 'TODO: sleep'.",
+      "value_shift": "Max blames the system becomes Max sees the cause is himself",
+      "joke": "Max: 'I was very confident at 5 a.m.' Priya: 'That is the problem.'",
+      "on_screen": "TODO: sleep (written 5:02 a.m.)",
+      "speakers": [
+        "priya_lead",
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 8
+    },
+    {
+      "id": "B8",
+      "chapter": "Lights out",
+      "kind": "payoff",
+      "summary": "Max stops at the counter. Kofi makes him a decaf and quietly takes the cup count off the board. Grandma Lin puts a blanket over his chair. Bricky turns off the desk lamp. Max sleeps, and the bug waits until morning.",
+      "value_shift": "Max is stubborn becomes Max accepts help",
+      "joke": "Kofi: 'Cup count is closed. The coffee machine is also going to bed.'",
+      "on_screen": "Cups: 0. Sleep: 0 hrs, then 8",
+      "speakers": [
+        "max_dev",
+        "kofi_barista",
+        "grandma_lin",
+        "classic_yellow"
+      ],
+      "est_lines": 9
+    },
+    {
+      "id": "B9",
+      "chapter": "Step 2",
+      "kind": "button",
+      "summary": "Next morning Max wakes, sees the fix in seconds, and the team gives him the final rule. The last card shows the step that matters.",
+      "value_shift": "Max wants a fix becomes Max understands the real fix is rest",
+      "joke": "Grandma Lin: 'Step 1: Make coffee. Step 2: Sleep. Step 1 is not a replacement for Step 2.'",
+      "on_screen": "Step 2: Sleep.",
+      "speakers": [
+        "priya_lead",
+        "grandma_lin",
+        "max_dev",
+        "kofi_barista"
+      ],
+      "est_lines": 6
+    }
+  ],
+  "approved": true
+}

@@ -1,0 +1,51 @@
+{
+  "director_note": "",
+  "handled": [
+    "c1"
+  ],
+  "summary": "Sửa câu L38 của Max: thay 'Is that true?' bằng phản ứng hoảng hốt, buồn cười khi nghe đề nghị xoá nửa số việc. Các câu còn lại giữ nguyên chữ, kể cả câu chốt 'Step five'.",
+  "checks": [
+    {
+      "id": "covers_beats",
+      "pass": true,
+      "reason": "Đủ 15 câu theo đúng thứ tự L38-L52, không thêm hay bớt câu."
+    },
+    {
+      "id": "distinct_voices",
+      "pass": true,
+      "reason": "Max hoảng và than, Grandma Lin ngắn gọn bình thản, Priya tự tin nói ngắn."
+    },
+    {
+      "id": "setup_punch",
+      "pass": true,
+      "reason": "Các cặp setup-punch cũ giữ nguyên; câu mở mới đặt punch 'leave' ở cuối."
+    },
+    {
+      "id": "short_lines",
+      "pass": true,
+      "reason": "Mọi câu ngắn, có dấu chấm, không có câu dài hơn khoảng 16 từ."
+    },
+    {
+      "id": "no_exposition_dump",
+      "pass": true,
+      "reason": "Không có câu giảng bài, thông tin đi qua hội thoại."
+    },
+    {
+      "id": "callback",
+      "pass": true,
+      "reason": "Giữ callback 'Step four' và 'Step five' ở cuối block, cùng running gag cà phê."
+    },
+    {
+      "id": "facts_from_source",
+      "pass": true,
+      "reason": "Số 'twenty-three' là phép tính từ 'forty six' chia đôi, 'two thousand five' giữ nguyên, không bịa số mới."
+    },
+    {
+      "id": "natural_english",
+      "pass": true,
+      "reason": "Tiếng Anh tự nhiên, không có tên thương hiệu thật."
+    }
+  ],
+  "block": "b02",
+  "changed_lines": true
+}

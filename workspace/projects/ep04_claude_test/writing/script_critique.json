@@ -1,0 +1,53 @@
+{
+  "stage": "script",
+  "rounds": [
+    {
+      "round": 1,
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Có thoại cho đủ B1 đến B9, đúng thứ tự, mỗi câu gắn đúng beat."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Bricky kể ngắn và ngây thơ; Max deadpan; Kofi ấm và reo; Priya tự mãn; Bà Lin cộc lốc. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B2 'still deleted', B3 'Still smiling', B4 'it counts', B5 'Next', B6 'Bad spreadsheet', B7 'Smiling since Wednesday', B8 'six days', B9 'don't delete it' đều đặt punch ở cuối câu."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu đều ngắn, ngắt nhịp bằng dấu chấm; câu dài nhất khoảng 15 từ."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Thông tin đi qua hành động và xung đột (xóa tin, gật đầu, bị đứng tên), không có đoạn giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Gag 'xóa' ở B2 quay lại ở B9 ('don't delete it'); nụ cười của Kofi được gài ở B3 và trả ở B7."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Số 23, 3,3 mỗi ngày, 4 lần, 1 tin nhắn, 1 cuộc trò chuyện, 1 ý tưởng đều lấy từ outline; không thêm số liệu mới."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Câu tiếng Anh ngắn, tự nhiên, không dịch máy; không có tên thương hiệu thật hay nhân vật có bản quyền."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    }
+  ]
+}

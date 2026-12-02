@@ -1,0 +1,140 @@
+{
+  "title": "Báo cáo tuần thầm lặng",
+  "logline": "Điện thoại đếm những điều bạn không làm, và một tin nhắn nhỏ là đủ để bắt đầu lại.",
+  "idea": "Đếm việc bỏ lỡ chỉ làm ta tự trách; mục tiêu thực tế là thêm một hành động nhỏ.",
+  "viewpoint": "Đừng chạy theo con số 0 cơ hội bỏ lỡ; cộng thêm một việc nhỏ đã đủ có ý nghĩa.",
+  "runner": "",
+  "cast": [
+    "classic_yellow",
+    "max_dev",
+    "kofi_barista",
+    "priya_lead",
+    "grandma_lin"
+  ],
+  "beats": [
+    {
+      "id": "B1",
+      "chapter": "",
+      "kind": "hook",
+      "summary": "Mở: điện thoại gửi báo cáo tuần, đếm những điều bạn KHÔNG làm.",
+      "value_shift": "Yên tâm -> lo lắng",
+      "joke": "Your phone sent you a weekly report. It counts what you didn't do.",
+      "on_screen": "WEEKLY REPORT: THINGS YOU DIDN'T DO",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 2
+    },
+    {
+      "id": "B2",
+      "chapter": "",
+      "kind": "setup",
+      "summary": "Thứ Hai: Max gõ tin nhắn hỏi thăm bạn cũ rồi xóa. Báo cáo: 1 tin nhắn chưa gửi.",
+      "value_shift": "Ngủ quên -> nhận ra việc dang dở",
+      "joke": "Max: 'Hey, long time. How are you...' Delete. Three coffees later, still deleted.",
+      "on_screen": "MON: 1 message not sent",
+      "speakers": [
+        "classic_yellow",
+        "max_dev"
+      ],
+      "est_lines": 2
+    },
+    {
+      "id": "B3",
+      "chapter": "",
+      "kind": "escalation",
+      "summary": "Thứ Tư: Kofi đứng cạnh bạn trong thang máy, khen áo. Bạn chỉ gật đầu, mắt nhìn xuống sàn; Kofi mỉm cười. Báo cáo: 1 cuộc trò chuyện bị từ chối.",
+      "value_shift": "Bình thường -> thấy mình bỏ lỡ",
+      "joke": "Kofi: 'Love that shirt!' You: nod. Kofi: 'A nod! I'll take it!'",
+      "on_screen": "WED: 1 conversation declined",
+      "speakers": [
+        "classic_yellow",
+        "kofi_barista"
+      ],
+      "est_lines": 2
+    },
+    {
+      "id": "B4",
+      "chapter": "",
+      "kind": "escalation",
+      "summary": "Thứ Sáu: bạn có ý hay trong cuộc họp nhưng im lặng; Priya nói y hệt và được khen. Báo cáo: 1 ý tưởng bị đứng tên người khác.",
+      "value_shift": "Im lặng -> mất công",
+      "joke": "Priya: 'I've been saying this for weeks.' You: 'You didn't.' Priya: 'I was right, so it counts.'",
+      "on_screen": "FRI: 1 idea, credited to Priya",
+      "speakers": [
+        "classic_yellow",
+        "priya_lead"
+      ],
+      "est_lines": 2
+    },
+    {
+      "id": "B5",
+      "chapter": "",
+      "kind": "escalation",
+      "summary": "Tổng kết: 23 cơ hội bỏ lỡ, trung bình 3,3 mỗi ngày. Bà Lin tính nhẩm và chẳng ấn tượng.",
+      "value_shift": "Hoảng -> hờ hững",
+      "joke": "Grandma Lin: 'Twenty-three. Divided by seven. Three point three. Next.'",
+      "on_screen": "TOTAL: 23 MISSED / 3.3 PER DAY",
+      "speakers": [
+        "grandma_lin",
+        "classic_yellow"
+      ],
+      "est_lines": 2
+    },
+    {
+      "id": "B6",
+      "chapter": "",
+      "kind": "complication",
+      "summary": "Bà Lin chỉ ra thước đo thiên lệch: báo cáo chỉ đếm việc không làm, không có cột nào cho việc đã làm.",
+      "value_shift": "Tự trách -> nghi ngờ thước đo",
+      "joke": "Grandma Lin: 'A spreadsheet with no column for what you did. Bad spreadsheet.'",
+      "on_screen": "COLUMNS: NOT DONE | DONE: (empty)",
+      "speakers": [
+        "grandma_lin"
+      ],
+      "est_lines": 1
+    },
+    {
+      "id": "B7",
+      "chapter": "",
+      "kind": "twist",
+      "summary": "Dòng cuối báo cáo: 4 lần bạn vô tình làm ngày người khác tốt hơn, bạn không biết. Người lạ thang máy hóa ra là Kofi, nụ cười đã được gài ở B3.",
+      "value_shift": "Tự trách -> ấm lòng bất ngờ",
+      "joke": "Kofi: 'The elevator! You made my whole week. Smiling since Wednesday.'",
+      "on_screen": "TIMES YOU MADE SOMEONE'S DAY BETTER: 4 / YOU KNEW: 0",
+      "speakers": [
+        "classic_yellow",
+        "kofi_barista"
+      ],
+      "est_lines": 2
+    },
+    {
+      "id": "B8",
+      "chapter": "",
+      "kind": "payoff",
+      "summary": "Max gửi tin nhắn đã xóa ở B2. Bạn cũ trả lời ngay: 'Ha, mình cũng đang nghĩ đến bạn.'",
+      "value_shift": "Ngại -> nhẹ lòng",
+      "joke": "Max: 'She replied in four seconds. I waited six days.'",
+      "on_screen": "MON -> SENT: 1 message",
+      "speakers": [
+        "max_dev",
+        "classic_yellow"
+      ],
+      "est_lines": 2
+    },
+    {
+      "id": "B9",
+      "chapter": "",
+      "kind": "button",
+      "summary": "Chốt: tuần sau mục tiêu không phải 0 lần bỏ lỡ, mà thêm một lần gửi tin nhắn như vậy.",
+      "value_shift": "Sợ hãi -> hành động nhỏ",
+      "joke": "Step 2: Send one more message. Just one.",
+      "on_screen": "STEP 2: SEND ONE MESSAGE",
+      "speakers": [
+        "classic_yellow"
+      ],
+      "est_lines": 1
+    }
+  ],
+  "approved": true
+}

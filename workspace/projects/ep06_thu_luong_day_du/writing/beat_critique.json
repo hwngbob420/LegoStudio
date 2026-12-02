@@ -1,0 +1,63 @@
+{
+  "stage": "beats",
+  "rounds": [
+    {
+      "round": 1,
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "hook",
+          "pass": true,
+          "reason": "The first line, 'I have found a way to skip sleep. It is coffee,' states the conflict and makes the viewer want to see whether it works."
+        },
+        {
+          "id": "one_idea",
+          "pass": true,
+          "reason": "The whole episode argues one point: coffee hides tiredness and does not replace sleep. Viewers can repeat it in one sentence."
+        },
+        {
+          "id": "viewpoint",
+          "pass": true,
+          "reason": "The viewpoint is stated in the twist and the button: the bug was Max's tired code, and Step 2 is sleep."
+        },
+        {
+          "id": "escalation",
+          "pass": true,
+          "reason": "Three escalations use concrete figures: 4 hours versus 7 to 9 hours of sleep, a five-hour caffeine half-life, and seventeen hours awake equal to about 0.05 blood alcohol."
+        },
+        {
+          "id": "twist",
+          "pass": true,
+          "reason": "The bug is revealed as a 5 a.m. loop, which was set up by the earlier 4-hour sleep count and the seventeen-hour awake fact."
+        },
+        {
+          "id": "value_shift",
+          "pass": true,
+          "reason": "Each beat changes a value: confident to doubtful, calm to suspicious, belief to challenge, feeling fine to impaired, blame to self-awareness, stubborn to accepting help."
+        },
+        {
+          "id": "button",
+          "pass": true,
+          "reason": "The last beat ends with the card 'Step 2: Sleep.' and a joke about Step 1 not replacing Step 2."
+        },
+        {
+          "id": "on_screen",
+          "pass": true,
+          "reason": "Every beat has an on-screen idea: cup count, sleep hours, a bar chart, a half-life label, a BAC comparison, a TODO comment, and the Step 2 card."
+        },
+        {
+          "id": "cast_fit",
+          "pass": true,
+          "reason": "Max is the deadpan tired dev, Priya is smug and numerical, Kofi is warm and easily delighted, Grandma Lin is unimpressed, and Bricky is innocent. Each voice is distinct."
+        },
+        {
+          "id": "length_fit",
+          "pass": true,
+          "reason": "Tổng 71 câu, trong khoảng 55–94."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    }
+  ]
+}

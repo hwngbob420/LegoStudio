@@ -1,0 +1,30 @@
+{
+  "id": "extra_002",
+  "name": "Vai phụ 2",
+  "vibe": "Quần chúng",
+  "age": "",
+  "skin": "skin_light",
+  "hair": {
+    "style": "messy",
+    "color": "hair_blonde"
+  },
+  "torso": {
+    "color": "tan_dark",
+    "print": "cardigan",
+    "print_color": "tan"
+  },
+  "arms": "tan_dark",
+  "hands": "skin_light",
+  "hips": "coral",
+  "legs": "coral",
+  "accessories": [
+    "glasses_round"
+  ],
+  "face_details": [],
+  "default_expression": "innocent_dot",
+  "voice": {
+    "sapi": "Microsoft Zira Desktop",
+    "rate": 0,
+    "pitch_semitones": 2
+  }
+}

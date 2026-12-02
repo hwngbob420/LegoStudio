@@ -1,0 +1,32 @@
+{
+  "id": "extra_005",
+  "name": "Vai phụ 5",
+  "vibe": "Quần chúng",
+  "age": "",
+  "skin": "skin_light_warm",
+  "hair": {
+    "style": "cap",
+    "color": "hair_grey"
+  },
+  "torso": {
+    "color": "lavender",
+    "print": "tee_star",
+    "print_color": "white"
+  },
+  "arms": "lavender",
+  "hands": "skin_light_warm",
+  "hips": "green",
+  "legs": "green",
+  "accessories": [
+    "glasses_round"
+  ],
+  "face_details": [
+    "blush"
+  ],
+  "default_expression": "deadpan_tired",
+  "voice": {
+    "sapi": "Microsoft David Desktop",
+    "rate": 0,
+    "pitch_semitones": -1
+  }
+}

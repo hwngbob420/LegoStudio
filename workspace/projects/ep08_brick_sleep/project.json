@@ -1,0 +1,12 @@
+{
+  "id": "ep08_brick_sleep",
+  "title": "Brick-sleep",
+  "created": "2026-11-27T14:01:13.969Z",
+  "language": "vi",
+  "settings": {
+    "quality": "final",
+    "chunk_sec": 120
+  },
+  "stages": {},
+  "chunks": []
+}

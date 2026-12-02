@@ -1,0 +1,152 @@
+{
+  "stage": "script",
+  "rounds": [
+    {
+      "round": 1,
+      "label": "Block b01 (B1–B3)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "B1, B2 and B3 each have dialogue in the approved order, and every beat in the outline for this block is covered."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Max is flat and tired, Bricky is innocent and asks plain questions, Kofi is warm and fussing, and Priya is smug and states numbers. Hiding the names still leaves the speaker identifiable."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B1 ends on the coffee-sleep joke, B2 ends on the fifth-cup line, and B3 ends on 'I checked.' Each punch is the last words of its line."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Every line is one or two short sentences, with periods for rhythm. No lines are paragraphs."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "The sleep facts come through Priya's chart and a challenge from Max, not a lecture. The only fact given is the 7 to 9 hour range, and it is said as a setup for the conflict."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "The 'four hours of sleep' line from B2 is repeated in B3 as a running gag, and the cup-count gag is planted in B1 and used again in B2."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "The 7 to 9 hour adult sleep figure is common knowledge. The 'eight hours' figure is Priya's own claim inside the story, not a fact presented as science."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "The phrasing is natural spoken English, with no Vietnamese sentence structure and no real brand names."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 2,
+      "label": "Block b02 (B4–B6)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "B4, B5 and B6 each have dialogue in the approved order, and all their summary points are covered."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Grandma Lin is dry and unimpressed, Kofi is warm and fair, Priya is smug and sure, and Max is deadpan. The speaker is identifiable without the name tags."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Each beat has a setup and a punch at the end: the half-life, the 'Nobody is fair to coffee', the 'salary' line, the 0.05 email, and the 'Go to bed' line."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Every line is one or two short sentences with periods for rhythm. There are no paragraphs."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "The half-life and BAC facts come through a challenge between characters, not a lecture. Each fact is followed by a reaction."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "The noon cup, the 'I checked' line from B3, and the 'calendar' joke pay off the earlier setups at the end of the block."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Caffeine half-life of about five hours, and seventeen hours awake being about 0.05 blood alcohol, are commonly cited facts. The 'ghost bug' is a story detail, not a claim."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "The phrasing is natural spoken English, with no real brand names. 'Who invited it?' and 'It is on your calendar' read as natural speech."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 3,
+      "label": "Block b03 (B7–B9)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "B7, B8 and B9 each have dialogue in the approved order, and all summary points are covered: the 5 a.m. loop and TODO comment, the decaf and cup count closing, the blanket, the lamp, and the morning fix."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Max is flat and deadpan, Priya is smug and claims to be right, Kofi is warm and gentle, Grandma Lin is bossy and unimpressed, and Bricky asks simple questions. The voices stay distinct."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "Each beat ends on a punch: 'That is the problem.', 'I was not joking.', 'The coffee machine is also going to bed.', 'So will you. Goodnight.', and the final 'Step 2: Sleep.'"
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Every line is one or two short sentences with periods for rhythm. There are no paragraphs and no ellipses."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "The bug is shown and explained by action and argument. The only fact is Priya's eight-hours claim, which is said as a joke."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "The cup count, the 'I have never been wrong' line, the seventeen hours, the 'I was very confident' line, and the decaf all pay off earlier setups. The button repeats the 'Step 2' rule."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "No new numbers are added. The seventeen hours and eight hours are reused from earlier beats, and the 'TODO: sleep' comment is a story detail."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "The phrasing is natural spoken English, with no real brand names. 'Sit down. This is not a request.' and 'So will you. Goodnight.' read as natural speech."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    }
+  ]
+}

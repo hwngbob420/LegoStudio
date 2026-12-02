@@ -1,0 +1,62 @@
+{
+  "id": "ep03_you",
+  "title": "You,",
+  "created": "2026-11-25T10:50:38.888Z",
+  "language": "vi",
+  "settings": {
+    "quality": "final",
+    "chunk_sec": 120
+  },
+  "stages": {},
+  "chunks": [
+    {
+      "index": 0,
+      "f0": 1,
+      "f1": 1440,
+      "status": "pending"
+    },
+    {
+      "index": 1,
+      "f0": 1441,
+      "f1": 2880,
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "f0": 2881,
+      "f1": 4320,
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "f0": 4321,
+      "f1": 5760,
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "f0": 5761,
+      "f1": 7200,
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "f0": 7201,
+      "f1": 8640,
+      "status": "pending"
+    },
+    {
+      "index": 6,
+      "f0": 8641,
+      "f1": 10080,
+      "status": "pending"
+    },
+    {
+      "index": 7,
+      "f0": 10081,
+      "f1": 10321,
+      "status": "pending"
+    }
+  ],
+  "timeline_hash": "da211ffd319e812b"
+}

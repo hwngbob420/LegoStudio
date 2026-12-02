@@ -1,0 +1,12 @@
+{
+  "id": "ep04_claude_test",
+  "title": "Claude Test",
+  "created": "2026-11-26T08:46:07.248Z",
+  "language": "vi",
+  "settings": {
+    "quality": "final",
+    "chunk_sec": 120
+  },
+  "stages": {},
+  "chunks": []
+}

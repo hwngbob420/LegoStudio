@@ -1,0 +1,1569 @@
+{
+  "title": "Phòng Điều Khiển sau bức tường",
+  "logline": "Lệch một viên gạch, Bricky thấy hành lang nơi mọi trùng hợp trong đời mình được ghi sổ, và sổ chỉ ghi lần trúng.",
+  "fps_world": 12,
+  "start_offset": 2.5,
+  "tail": 1.2,
+  "lines": [
+    {
+      "id": "L1",
+      "speaker": "classic_yellow",
+      "text": "Your keys slide under the bed. Of course they do.",
+      "gap_before": 0
+    },
+    {
+      "id": "L2",
+      "speaker": "classic_yellow",
+      "text": "You reach in. Your fingers find a loose brick.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L3",
+      "speaker": "classic_yellow",
+      "text": "You push it. The whole wall wobbles, like it was waiting.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L4",
+      "speaker": "classic_yellow",
+      "text": "Behind it, there's no mortar. There's a hallway.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L5",
+      "speaker": "classic_yellow",
+      "text": "It's long. Very long. Every panel on the wall says your name.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L6",
+      "speaker": "classic_yellow",
+      "text": "It's been a long day. The bus was late again.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L7",
+      "speaker": "classic_yellow",
+      "text": "Then every light on the way home was red.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L8",
+      "speaker": "classic_yellow",
+      "text": "You stand there with a soggy sandwich, wondering who arranges this.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L9",
+      "speaker": "classic_yellow",
+      "text": "Nobody arranges it. That's what you tell yourself.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L10",
+      "speaker": "classic_yellow",
+      "text": "Then your keys roll under the bed. Exactly there.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L11",
+      "speaker": "classic_yellow",
+      "text": "Maybe it's luck. Or maybe you're just tired.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L12",
+      "speaker": "classic_yellow",
+      "text": "Hello? Is someone there?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L13",
+      "speaker": "max_dev",
+      "text": "Sure. Hold on. I'm on coffee number three.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L14",
+      "speaker": "max_dev",
+      "text": "Oh. It's you. Again.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L15",
+      "speaker": "classic_yellow",
+      "text": "Again? I've never been here before.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L16",
+      "speaker": "max_dev",
+      "text": "You say that every Tuesday.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L17",
+      "speaker": "classic_yellow",
+      "text": "Where is here, exactly?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L18",
+      "speaker": "max_dev",
+      "text": "The Control Room. Your life runs through this room.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L19",
+      "speaker": "max_dev",
+      "text": "Every green light. Every coincidence. Every bus you missed.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L20",
+      "speaker": "priya_lead",
+      "text": "Ah, the subject arrives. Please don't touch the clipboard.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L21",
+      "speaker": "classic_yellow",
+      "text": "I'm not touching anything. I'm just leaning.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L22",
+      "speaker": "priya_lead",
+      "text": "Every coincidence in your life is routed through here. Logged. Scored.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L23",
+      "speaker": "classic_yellow",
+      "text": "Scored? By who?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L24",
+      "speaker": "max_dev",
+      "text": "By her. She has a spreadsheet.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L25",
+      "speaker": "priya_lead",
+      "text": "I have three spreadsheets. And all three are correct.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L26",
+      "speaker": "classic_yellow",
+      "text": "So I'm not in control. I'm the one being watched.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L27",
+      "speaker": "priya_lead",
+      "text": "Exam day. Dial: WEATHER. Setting: rain.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L28",
+      "speaker": "classic_yellow",
+      "text": "It rained on my exam? I thought that was just luck.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L29",
+      "speaker": "priya_lead",
+      "text": "Luck is a dial. Someone turns it. We turned it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L30",
+      "speaker": "max_dev",
+      "text": "Her words, not mine.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L31",
+      "speaker": "classic_yellow",
+      "text": "Why would you set rain on exam day?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L32",
+      "speaker": "priya_lead",
+      "text": "Rain, one hundred percent. Backup key. Standard procedure.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L33",
+      "speaker": "classic_yellow",
+      "text": "Backup for what?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L34",
+      "speaker": "max_dev",
+      "text": "Nothing. It's a backup key. It sounds bad, I know.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L35",
+      "speaker": "classic_yellow",
+      "text": "It sounds terrible. I want my exam back.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L36",
+      "speaker": "classic_yellow",
+      "text": "Bus 14 again. Why is it always late?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L37",
+      "speaker": "kofi_barista",
+      "text": "Oh, I know this one! I counted.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L38",
+      "speaker": "kofi_barista",
+      "text": "Forty-three late buses this year. Forty-three!",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L39",
+      "speaker": "classic_yellow",
+      "text": "You counted the buses?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L40",
+      "speaker": "kofi_barista",
+      "text": "I count everything. Foam, customers, bus delays.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L41",
+      "speaker": "kofi_barista",
+      "text": "Forty-three late. I love counting. Truly.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L42",
+      "speaker": "classic_yellow",
+      "text": "Is that bad?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L43",
+      "speaker": "priya_lead",
+      "text": "Total logged coincidences this year: three thousand, eight hundred and twelve.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L44",
+      "speaker": "classic_yellow",
+      "text": "That's a lot of coincidences.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L45",
+      "speaker": "priya_lead",
+      "text": "Each one logged. Each one scored. Each one ours.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L46",
+      "speaker": "max_dev",
+      "text": "Dashboard says Drama KPI: forty-seven. Out of sixty.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L47",
+      "speaker": "classic_yellow",
+      "text": "Forty-seven is bad?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L48",
+      "speaker": "max_dev",
+      "text": "Forty-seven is 'behind'. Priya needs sixty to sleep.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L49",
+      "speaker": "priya_lead",
+      "text": "The logbook itself is fine. Nobody reads it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L50",
+      "speaker": "grandma_lin",
+      "text": "Bus 14 is late because the bus is late. Not because of you.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L51",
+      "speaker": "max_dev",
+      "text": "Lin, let them have their fun.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L52",
+      "speaker": "grandma_lin",
+      "text": "I built that bus schedule. I know when it's late.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L53",
+      "speaker": "classic_yellow",
+      "text": "You built the bus schedule?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L54",
+      "speaker": "grandma_lin",
+      "text": "Forty years of spreadsheets. Nothing surprises me.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L55",
+      "speaker": "max_dev",
+      "text": "She checked the timetable twice this morning. Just to be sure.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L56",
+      "speaker": "classic_yellow",
+      "text": "So coincidences are real?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L57",
+      "speaker": "grandma_lin",
+      "text": "They're real. Nobody has to arrange them.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L58",
+      "speaker": "grandma_lin",
+      "text": "Ten million people live in this city. Someone always bumps into someone.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L59",
+      "speaker": "classic_yellow",
+      "text": "Then why is it always my bus?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L60",
+      "speaker": "grandma_lin",
+      "text": "Because you're counting your bus. Everyone counts their own.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L61",
+      "speaker": "classic_yellow",
+      "text": "Then who arranges it?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L62",
+      "speaker": "grandma_lin",
+      "text": "Nobody is aiming it at you, Bricky.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L63",
+      "speaker": "grandma_lin",
+      "text": "Dice don't have favorites.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L64",
+      "speaker": "priya_lead",
+      "text": "Our numbers prove your life is set. The data is clear.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L65",
+      "speaker": "grandma_lin",
+      "text": "Your data describes the bus, Priya. It doesn't drive it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L66",
+      "speaker": "priya_lead",
+      "text": "Correlation is a fact. I can put it on a slide.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L67",
+      "speaker": "grandma_lin",
+      "text": "A slide is not a cause. Sit down, dear.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L68",
+      "speaker": "classic_yellow",
+      "text": "So who's right?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L69",
+      "speaker": "grandma_lin",
+      "text": "Whoever checks the other column.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L70",
+      "speaker": "max_dev",
+      "text": "Drama KPI. Our target is sixty.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L71",
+      "speaker": "max_dev",
+      "text": "Viewers need drama. The drama points come from your life.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L72",
+      "speaker": "priya_lead",
+      "text": "We are at forty-seven. That is behind.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L73",
+      "speaker": "priya_lead",
+      "text": "I don't do behind. I'm already stressed about it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L74",
+      "speaker": "max_dev",
+      "text": "She's stressed. I'm stressed. The coffee is stressed.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L75",
+      "speaker": "classic_yellow",
+      "text": "What does the LUCK lever do?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L76",
+      "speaker": "kofi_barista",
+      "text": "Oh, it's a lever! Everything here is a lever.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L77",
+      "speaker": "classic_yellow",
+      "text": "Does it do anything?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L78",
+      "speaker": "kofi_barista",
+      "text": "Push it all the way up. Trust the foam.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L79",
+      "speaker": "classic_yellow",
+      "text": "Is that a good idea?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L80",
+      "speaker": "kofi_barista",
+      "text": "Good ideas are bold ideas with foam on top.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L81",
+      "speaker": "classic_yellow",
+      "text": "Okay. Fine. Here goes.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L82",
+      "speaker": "classic_yellow",
+      "text": "Pushing the LUCK lever to one hundred.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L83",
+      "speaker": "kofi_barista",
+      "text": "Bold. I like bold.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L84",
+      "speaker": "priya_lead",
+      "text": "One hundred. Go on, see how it feels.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L85",
+      "speaker": "classic_yellow",
+      "text": "It feels like someone is watching me.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L86",
+      "speaker": "priya_lead",
+      "text": "Good. Let's see how long your luck lasts.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L87",
+      "speaker": "classic_yellow",
+      "text": "The next morning, every light is green.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L88",
+      "speaker": "classic_yellow",
+      "text": "Every single one. All the way to work.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L89",
+      "speaker": "max_dev",
+      "text": "Forty-seven green lights in a row. I counted.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L90",
+      "speaker": "max_dev",
+      "text": "Forty-seven. New record.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L91",
+      "speaker": "kofi_barista",
+      "text": "That's a record I'd frame.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L92",
+      "speaker": "classic_yellow",
+      "text": "I'm not sure I want a record.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L93",
+      "speaker": "max_dev",
+      "text": "Too late. It's on the dashboard.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L94",
+      "speaker": "classic_yellow",
+      "text": "The best seat on the bus. Open. Every time.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L95",
+      "speaker": "classic_yellow",
+      "text": "The last umbrella at the shop. Mine.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L96",
+      "speaker": "classic_yellow",
+      "text": "A job offer in the mail, before the interview.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L97",
+      "speaker": "priya_lead",
+      "text": "Drama KPI: seventy. Look at you, stealing the sky.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L98",
+      "speaker": "classic_yellow",
+      "text": "Is that good?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L99",
+      "speaker": "max_dev",
+      "text": "Everything is yours now. Nobody else gets a seat.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L100",
+      "speaker": "classic_yellow",
+      "text": "Everything is mine. That's nice, right?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L101",
+      "speaker": "max_dev",
+      "text": "Including the seat that belonged to someone else.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L102",
+      "speaker": "grandma_lin",
+      "text": "Where does your luck come from, Bricky?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L103",
+      "speaker": "classic_yellow",
+      "text": "From the lever?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L104",
+      "speaker": "grandma_lin",
+      "text": "The lever moves things. It doesn't make them.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L105",
+      "speaker": "grandma_lin",
+      "text": "The bus has a fixed number of seats.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L106",
+      "speaker": "classic_yellow",
+      "text": "So?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L107",
+      "speaker": "grandma_lin",
+      "text": "You get the seat, someone else stands. The bus does not get bigger.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L108",
+      "speaker": "priya_lead",
+      "text": "That's a systems metaphor, Lin. The schedule is fine.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L109",
+      "speaker": "grandma_lin",
+      "text": "Then why is bus 14 at three stops at once?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L110",
+      "speaker": "priya_lead",
+      "text": "We don't discuss bus 14.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L111",
+      "speaker": "grandma_lin",
+      "text": "Then write it down.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L112",
+      "speaker": "grandma_lin",
+      "text": "Everything is easier to ignore when it isn't written down.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L113",
+      "speaker": "classic_yellow",
+      "text": "Did the wall just crack?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L114",
+      "speaker": "max_dev",
+      "text": "Hairline crack. Structural. Totally normal.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L115",
+      "speaker": "classic_yellow",
+      "text": "The hallway is blinking. Red, then white, then red.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L116",
+      "speaker": "max_dev",
+      "text": "One panel says SAME TUESDAY. Over and over.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L117",
+      "speaker": "classic_yellow",
+      "text": "What's falling down?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L118",
+      "speaker": "max_dev",
+      "text": "Honestly? Ask the ceiling.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L119",
+      "speaker": "classic_yellow",
+      "text": "Bus 14 is at three stops at once.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L120",
+      "speaker": "kofi_barista",
+      "text": "Four stops, if you count the bakery!",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L121",
+      "speaker": "classic_yellow",
+      "text": "Kofi, your foam is floating.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L122",
+      "speaker": "kofi_barista",
+      "text": "Oh. Oh my. It's defying gravity. It's beautiful.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L123",
+      "speaker": "max_dev",
+      "text": "It's also defying your latte.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L124",
+      "speaker": "classic_yellow",
+      "text": "Every bus is here, and every bus is late.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L125",
+      "speaker": "max_dev",
+      "text": "Three buses. One schedule. No seats left.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L126",
+      "speaker": "kofi_barista",
+      "text": "I made thirteen foam hearts today. They're all floating.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L127",
+      "speaker": "priya_lead",
+      "text": "Drama KPI is eighty-eight.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L128",
+      "speaker": "classic_yellow",
+      "text": "Is that good?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L129",
+      "speaker": "priya_lead",
+      "text": "Eighty-eight. Then one hundred. Overload.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L130",
+      "speaker": "max_dev",
+      "text": "Overload. The corridor is shaking.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L131",
+      "speaker": "classic_yellow",
+      "text": "The lights are flashing red.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L132",
+      "speaker": "priya_lead",
+      "text": "Stay calm. Everything is under control.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L133",
+      "speaker": "max_dev",
+      "text": "That's what people say right before the ceiling falls.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L134",
+      "speaker": "priya_lead",
+      "text": "This is not my fault. The numbers were correct.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L135",
+      "speaker": "max_dev",
+      "text": "Your numbers were correct. Right up until they became the problem.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L136",
+      "speaker": "priya_lead",
+      "text": "I built the best dashboard in this building.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L137",
+      "speaker": "max_dev",
+      "text": "You built the dashboard that is shaking the building.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L138",
+      "speaker": "priya_lead",
+      "text": "I have three spreadsheets that all agree with me.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L139",
+      "speaker": "max_dev",
+      "text": "They agree with you. That's the problem.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L140",
+      "speaker": "grandma_lin",
+      "text": "Look at this line. Red. Going up.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L141",
+      "speaker": "classic_yellow",
+      "text": "What's the sharp bend there?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L142",
+      "speaker": "grandma_lin",
+      "text": "That's the tipping point. The cascade has stages.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L143",
+      "speaker": "max_dev",
+      "text": "Stages. Six of them. She named them.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L144",
+      "speaker": "grandma_lin",
+      "text": "Stage one, weather. Stage two, buses. Stage three is now.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L145",
+      "speaker": "classic_yellow",
+      "text": "What's stage six?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L146",
+      "speaker": "grandma_lin",
+      "text": "Stage six is when nobody can tell which thing broke first.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L147",
+      "speaker": "classic_yellow",
+      "text": "How do I stop it?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L148",
+      "speaker": "max_dev",
+      "text": "Two options. Option A: pull the luck lever down.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L149",
+      "speaker": "classic_yellow",
+      "text": "And option B?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L150",
+      "speaker": "max_dev",
+      "text": "Open the logbook. Look at the page nobody reads.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L151",
+      "speaker": "classic_yellow",
+      "text": "Which page?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L152",
+      "speaker": "max_dev",
+      "text": "Option B. The logbook. Top drawer.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L153",
+      "speaker": "classic_yellow",
+      "text": "Oh, it's full of my life.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L154",
+      "speaker": "max_dev",
+      "text": "Every bus you caught. Every person you met. Every green light.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L155",
+      "speaker": "classic_yellow",
+      "text": "Look, the bus came on time. Nice.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L156",
+      "speaker": "max_dev",
+      "text": "Every line says it happened. So, yes. Nice.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L157",
+      "speaker": "classic_yellow",
+      "text": "So my life is pretty good.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L158",
+      "speaker": "kofi_barista",
+      "text": "Wait. Let me read this one closely.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L159",
+      "speaker": "kofi_barista",
+      "text": "Bus on time. Bus on time. Met the right person.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L160",
+      "speaker": "classic_yellow",
+      "text": "That's all of them?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L161",
+      "speaker": "kofi_barista",
+      "text": "Every single line. Not one miss.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L162",
+      "speaker": "priya_lead",
+      "text": "Misses aren't events, Kofi. Nothing happened.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L163",
+      "speaker": "classic_yellow",
+      "text": "Then where are the buses that left without me?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L164",
+      "speaker": "priya_lead",
+      "text": "Not an event.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L165",
+      "speaker": "max_dev",
+      "text": "Look under the desk.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L166",
+      "speaker": "classic_yellow",
+      "text": "There's a machine down there. It has teeth.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L167",
+      "speaker": "max_dev",
+      "text": "Paper shredder. Industrial. Very dedicated.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L168",
+      "speaker": "classic_yellow",
+      "text": "What is it shredding?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L169",
+      "speaker": "max_dev",
+      "text": "Every miss you had this year. Every bus you lost.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L170",
+      "speaker": "max_dev",
+      "text": "Your 3,812 entries are only the hits.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L171",
+      "speaker": "classic_yellow",
+      "text": "Every time I wasn't lucky?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L172",
+      "speaker": "max_dev",
+      "text": "Every time. Shredded before breakfast.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L173",
+      "speaker": "max_dev",
+      "text": "Picture a dartboard.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L174",
+      "speaker": "classic_yellow",
+      "text": "I'm picturing it. Very pointy.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L175",
+      "speaker": "max_dev",
+      "text": "You throw a dart. It hits the wall. Then you paint a circle around it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L176",
+      "speaker": "classic_yellow",
+      "text": "And then you tell everyone you aimed.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L177",
+      "speaker": "max_dev",
+      "text": "Yes. Great aim. Never a miss.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L178",
+      "speaker": "kofi_barista",
+      "text": "Oh, I know that one. I do it with latte art!",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L179",
+      "speaker": "kofi_barista",
+      "text": "Aim looks great once you paint the target after the throw.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L180",
+      "speaker": "priya_lead",
+      "text": "Misses are just noise. Random. Nothing to learn.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L181",
+      "speaker": "grandma_lin",
+      "text": "Misses are the denominator, Priya.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L182",
+      "speaker": "priya_lead",
+      "text": "Noise is noise. You can't learn from it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L183",
+      "speaker": "grandma_lin",
+      "text": "You can't learn the rate without it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L184",
+      "speaker": "priya_lead",
+      "text": "The rate is fine. Look at my hit count.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L185",
+      "speaker": "grandma_lin",
+      "text": "Your hit count, divided by nothing, is still nothing.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L186",
+      "speaker": "grandma_lin",
+      "text": "Say you have one chance a day. One in a hundred.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L187",
+      "speaker": "classic_yellow",
+      "text": "A chance of what?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L188",
+      "speaker": "grandma_lin",
+      "text": "A lucky meeting. Anything. Pick your favorite.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L189",
+      "speaker": "classic_yellow",
+      "text": "Okay. I'm picking the bus.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L190",
+      "speaker": "grandma_lin",
+      "text": "Do that every day for a year. Three hundred and sixty-five tries.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L191",
+      "speaker": "max_dev",
+      "text": "Ninety-seven percent chance you get at least one.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L192",
+      "speaker": "classic_yellow",
+      "text": "Ninety-seven percent? That's basically a guarantee.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L193",
+      "speaker": "grandma_lin",
+      "text": "Not a guarantee. Just math.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L194",
+      "speaker": "max_dev",
+      "text": "Math doesn't need luck. Just time.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L195",
+      "speaker": "classic_yellow",
+      "text": "So my brain keeps the hits and drops the misses?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L196",
+      "speaker": "grandma_lin",
+      "text": "Your brain keeps a hit log. Not a miss log.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L197",
+      "speaker": "classic_yellow",
+      "text": "Why would it do that?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L198",
+      "speaker": "grandma_lin",
+      "text": "Once you notice something, you see it everywhere.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L199",
+      "speaker": "classic_yellow",
+      "text": "Like a yellow minifig in every crowd.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L200",
+      "speaker": "priya_lead",
+      "text": "Correct. It's called frequency illusion. Look it up. Or trust my spreadsheet.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L201",
+      "speaker": "grandma_lin",
+      "text": "Of course she has a spreadsheet.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L202",
+      "speaker": "priya_lead",
+      "text": "Three of them.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L203",
+      "speaker": "grandma_lin",
+      "text": "Now don't overcorrect, Bricky.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L204",
+      "speaker": "classic_yellow",
+      "text": "Overcorrect what?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L205",
+      "speaker": "grandma_lin",
+      "text": "Not everything is random. Some of it is habit.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L206",
+      "speaker": "grandma_lin",
+      "text": "Which road you take. Which café you sit in.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L207",
+      "speaker": "grandma_lin",
+      "text": "Those decide who you bump into.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L208",
+      "speaker": "classic_yellow",
+      "text": "So I'm the one picking the crowd?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L209",
+      "speaker": "grandma_lin",
+      "text": "Partly. The dice pick the rest.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L210",
+      "speaker": "grandma_lin",
+      "text": "Don't blame the stars for your bus route.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L211",
+      "speaker": "max_dev",
+      "text": "She's right. I've had the same café for four years. Life routes me there.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L212",
+      "speaker": "classic_yellow",
+      "text": "And?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L213",
+      "speaker": "max_dev",
+      "text": "Same barista. Same table. Same people in the same line.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L214",
+      "speaker": "classic_yellow",
+      "text": "Do you want to change routes?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L215",
+      "speaker": "max_dev",
+      "text": "Maybe. After coffee number four.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L216",
+      "speaker": "kofi_barista",
+      "text": "Three hundred regulars. I know all their names.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L217",
+      "speaker": "classic_yellow",
+      "text": "Three hundred? That's a lot of names.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L218",
+      "speaker": "kofi_barista",
+      "text": "Every coincidence in my shop is a regular walking in.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L219",
+      "speaker": "classic_yellow",
+      "text": "Every day?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L220",
+      "speaker": "kofi_barista",
+      "text": "Every day! Hello, you! Your usual, yes?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L221",
+      "speaker": "kofi_barista",
+      "text": "It's not luck. It's just my favorite people.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L222",
+      "speaker": "priya_lead",
+      "text": "The log is full. The chain reaction is still spreading.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L223",
+      "speaker": "priya_lead",
+      "text": "We delete the luck. All of it. Clean slate.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L224",
+      "speaker": "classic_yellow",
+      "text": "All of it?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L225",
+      "speaker": "priya_lead",
+      "text": "All of it. Then we start over. Efficient.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L226",
+      "speaker": "classic_yellow",
+      "text": "Wait. Maybe there's another way.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L227",
+      "speaker": "classic_yellow",
+      "text": "What if we don't delete the luck?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L228",
+      "speaker": "max_dev",
+      "text": "Then what do we do with the mess?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L229",
+      "speaker": "classic_yellow",
+      "text": "We log the misses too.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L230",
+      "speaker": "classic_yellow",
+      "text": "Write down the bus I missed. And the bus I caught.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L231",
+      "speaker": "max_dev",
+      "text": "Same page. Same day.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L232",
+      "speaker": "classic_yellow",
+      "text": "Then the chart finally sees both sides.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L233",
+      "speaker": "max_dev",
+      "text": "Huh. That's a rule nobody has ever tried.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L234",
+      "speaker": "priya_lead",
+      "text": "Fine. Let's test it. I'll go first.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L235",
+      "speaker": "priya_lead",
+      "text": "I was wrong about the weather.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L236",
+      "speaker": "max_dev",
+      "text": "Say it like you mean it.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L237",
+      "speaker": "priya_lead",
+      "text": "I was wrong about the weather. The rain was never a backup.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L238",
+      "speaker": "priya_lead",
+      "text": "Oddly, that feels good to write.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L239",
+      "speaker": "classic_yellow",
+      "text": "Your smug face is gone.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L240",
+      "speaker": "grandma_lin",
+      "text": "Look at the chart now. The red line is flattening.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L241",
+      "speaker": "max_dev",
+      "text": "The average is coming back.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L242",
+      "speaker": "grandma_lin",
+      "text": "Average is good. Average is boring.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L243",
+      "speaker": "max_dev",
+      "text": "She's happy.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L244",
+      "speaker": "grandma_lin",
+      "text": "I'm not happy. I'm just not surprised.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L245",
+      "speaker": "max_dev",
+      "text": "Average. Boring. Beautiful.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L246",
+      "speaker": "max_dev",
+      "text": "Luck lever down to fifty.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L247",
+      "speaker": "kofi_barista",
+      "text": "The foam is landing again. My hearts are back!",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L248",
+      "speaker": "classic_yellow",
+      "text": "And the dashboard?",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L249",
+      "speaker": "max_dev",
+      "text": "Forty-seven.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L250",
+      "speaker": "max_dev",
+      "text": "Back to 47.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L251",
+      "speaker": "classic_yellow",
+      "text": "Back in your room, the keys are in your hand.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L252",
+      "speaker": "classic_yellow",
+      "text": "The brick looks normal. Flat, ordinary, a little dusty.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L253",
+      "speaker": "classic_yellow",
+      "text": "You open the bus app anyway. Old habit.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L254",
+      "speaker": "classic_yellow",
+      "text": "It says the bus is late.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L255",
+      "speaker": "classic_yellow",
+      "text": "Of course it does. This time, you write it down.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L256",
+      "speaker": "classic_yellow",
+      "text": "Nobody is steering your bus.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L257",
+      "speaker": "classic_yellow",
+      "text": "You only forgot the ones you missed.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L258",
+      "speaker": "max_dev",
+      "text": "Hits go in the book. Misses go in the shredder.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L259",
+      "speaker": "max_dev",
+      "text": "Also, I'm on coffee number five.",
+      "gap_before": 0.35
+    },
+    {
+      "id": "L260",
+      "speaker": "classic_yellow",
+      "text": "Step 4: Count the misses too.",
+      "gap_before": 0.35
+    }
+  ]
+}

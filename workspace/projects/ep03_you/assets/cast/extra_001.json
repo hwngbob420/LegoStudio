@@ -1,0 +1,28 @@
+{
+  "id": "extra_001",
+  "name": "Vai phụ 1",
+  "vibe": "Quần chúng",
+  "age": "",
+  "skin": "skin_light",
+  "hair": {
+    "style": "ponytail",
+    "color": "hair_blonde"
+  },
+  "torso": {
+    "color": "black",
+    "print": "apron",
+    "print_color": "white"
+  },
+  "arms": "black",
+  "hands": "skin_light",
+  "hips": "brick_red",
+  "legs": "brick_red",
+  "accessories": [],
+  "face_details": [],
+  "default_expression": "happy_closed",
+  "voice": {
+    "sapi": "Microsoft David Desktop",
+    "rate": 0,
+    "pitch_semitones": 1
+  }
+}

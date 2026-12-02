@@ -1,0 +1,544 @@
+{
+  "stage": "script",
+  "rounds": [
+    {
+      "round": 1,
+      "label": "Block b01 (B1–B3)",
+      "pass_rate": 0.75,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B1, B2, B3 đúng thứ tự, mỗi nhịp có số câu xấp xỉ est_lines (9, 9, 10)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": false,
+          "reason": "Block này chỉ có một người nói (classic_yellow) theo dàn ý, nên không có giọng nào để phân biệt; tiêu chí chưa được kiểm trong block này."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B1 'It is also the beginning of your problem.' ở cuối; B2 'slightly bigger living room.' và 'Suspiciously pleased with yourself.' ở cuối câu; B3 'never clocks out.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Mỗi câu ngắn, một ý, ngắt nhịp bằng dấu chấm; không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Phần giải thích sinh học ở B3 được chia thành các câu ngắn và gắn với hình ảnh đội dọn dẹp, không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": false,
+          "reason": "Cờ lê được gài ở B2 nhưng chưa quay lại trong block này; theo dàn ý, callback nằm ở B32 và B34. Không sửa vì đúng kế hoạch, nhưng tiêu chí 'quay lại ở cuối' chưa đạt trong block."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Nhắc hệ dọn dẹp của não lúc ngủ và nghiên cứu ở Đại học Rochester, đúng với tư liệu; không thêm số liệu mới."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Câu tiếng Anh ngắn, tự nhiên, không có tên thương hiệu thật."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 2,
+      "label": "Block b02 (B4–B6)",
+      "pass_rate": 0.875,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B4, B5, B6 đúng thứ tự; số câu xấp xỉ est_lines (12, 10, 8)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Priya (Greg) hăng hái, sắc, tự mãn qua số liệu; Kofi ấm, lớn tiếng, gọi 'my friend'; người kể khô, bình thản. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B4 'new Renaissance.' và 'anyway.' ở cuối; B5 'Why would they want espresso?' và 'dies mid-ring.' ở cuối; B6 'Nobody is sleeping in it.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Mỗi câu một ý, ngắn, dấu chấm ngắt nhịp; không câu nào là đoạn văn."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Kinh tế được kể qua cảnh: biển giảm giá, bảng menu, khách sạn trống; không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": false,
+          "reason": "Block này gài bảng trắng của Greg và 'Greg notices' nhưng chưa có gọi lại ở cuối block; cần gọi lại ở các block sau (ví dụ B22 bảng trắng bong tróc)."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Số liệu 50%/90%, 200 đô một đêm, 4:15 AM, 'fourteen glorious days', 56 giờ mỗi tuần lấy từ tư liệu; không bịa số mới."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Câu tiếng Anh tự nhiên, không dịch máy; không có tên thương hiệu thật (dùng NOSTALGIC BEAN WATER là tên quán hư cấu)."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 3,
+      "label": "Block b03 (B7–B9)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B7, B8, B9 đúng thứ tự; số câu xấp xỉ est_lines (8, 12, 8)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Priya (Greg) sắc và tự tin; Grandma Lin khô, không ấn tượng; người kể bình thản, ngây thơ. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B7 'Don't you dare call that a problem.' và 'the bonus was real.' ở cuối; B8 'Today is over.' ở cuối; B9 'Nothing exciting has ever started with a meeting.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Mỗi câu ngắn, một ý, dấu chấm ngắt nhịp; không có đoạn văn."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Thông tin đi qua hội thoại và hành động (giường, cờ lê, đèn 10 giờ); không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Cuối B9 gọi lại cú tắt đèn 10 giờ của Clara từ B8, đúng running gag."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Giường còn nguyên, cờ lê, đèn 10 giờ, cuộc họp thứ Hai đều lấy từ tư liệu; không bịa số."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Câu tiếng Anh tự nhiên, không có tên thương hiệu thật; 'operating system' là ẩn dụ chung."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 4,
+      "label": "Block b04 (B10–B12)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B10, B11, B12 đúng thứ tự; số câu xấp xỉ est_lines (12, 13, 10)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Priya (Greg) hăng hái, tự tin qua 'visionary'; Kofi (Vance) ấm, lớn tiếng, gọi folks; người kể khô, dẫn lịch sử. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B10 'Normal people ... It mostly involves Greg.' ở cuối; B11 'Vance does.' và 'Sleep is over.' ở cuối; B12 'sees unbilled inventory.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Mỗi câu ngắn, dấu chấm ngắt nhịp; không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Phần lịch sử ở B12 chia thành các câu ngắn; phần còn lại đi qua slide và hội thoại."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Câu cuối B12 gọi lại 'moodier lighting' của Vance từ B11."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "8->12->14->16 giờ, phụ cấp ca đêm, 'moodier lighting', hàng trăm ghi chép và Roger Ekirch đều lấy từ tư liệu; đã bỏ chi tiết 'cầu nguyện' không có trong tư liệu."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không có tên thương hiệu thật; các thành ngữ như 'arms race' và 'five o'clock' đúng văn phong."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 5,
+      "label": "Block b05 (B13–B15)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B13, B14, B15 đúng thứ tự; số câu xấp xỉ est_lines (7, 10, 8)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Kofi (chủ nhà) ấm, nịnh, gọi 'friend'; Max (hàng xóm) khô, deadpan; người kể bình thản, dẫn cảnh. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B13 'Nobody is allowed to be tired anymore.' ở cuối; B14 'Just don't move much.' ở cuối; B15 'where your bed used to be.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Mỗi câu ngắn, một ý, ngắt bằng dấu chấm; không có đoạn văn."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Thông tin đi qua hành động (tháo vách, đẩy ghế) và hội thoại; không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Câu cuối B15 gọi lại giường cũ (gag từ B2 và B14 về phòng bị biến thành micro-studio)."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Tháng thứ tư, thứ Năm, thợ mũ vàng, vách trượt sáu feet, nhà giờ là micro-studio, bài tập gấp đôi, lớp giữa đêm đều lấy từ tư liệu."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy; không có tên thương hiệu thật."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 6,
+      "label": "Block b06 (B16–B19)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ bốn nhịp B16, B17, B18, B19 đúng thứ tự; số câu xấp xỉ est_lines (11, 6, 8, 10)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Kofi (Vance) ấm và lạnh dần qua 'friend' và 'a cold one'; người kể khô và thẳng. Với block chỉ có hai người nói, vẫn phân biệt được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B16 'billed back to you.' ở cuối; B17 'We will wait.' ở cuối; B18 'nobody is asleep.' ở cuối; B19 'Nobody is buying that one, friend.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu ngắn, một ý, dấu chấm ngắt nhịp; không có đoạn văn."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Phép tính ở B16 được kể bằng các câu ngắn liên tiếp; nội dung còn lại đi qua hội thoại và tin nhắn."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Câu cuối B19 gọi lại 'Sorry, I was asleep' từ B18."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "12%, gấp ba, 30%, bốn bữa, 26 năm, ca 14 giờ, 2:42 AM, 'saw you were active earlier', 1:00 AM đều lấy từ tư liệu."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy; không có tên thương hiệu thật."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 7,
+      "label": "Block b07 (B20–B22)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B20, B21, B22 đúng thứ tự; số câu xấp xỉ est_lines (12, 12, 10)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Max khô và deadpan ('Good. Bye.'); Priya (Greg) giờ rỗng, nói ngắn, khác với giọng hăng hái ở B4; người kể bình thản. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B20 'Let me know... I'll keep drilling.' và 'don't actually have an answer.' ở cuối; B21 'Good. Bye.' ở cuối; B22 'still says SPANISH.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Mỗi câu ngắn, một ý, dấu chấm ngắt nhịp; không có đoạn văn dài."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Các ý được kể qua hành động (gõ cửa, đọc nhãn, cái lò vi sóng) và hội thoại; không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Câu cuối B22 gọi lại bảng trắng SPANISH của Greg từ B4; B20 gọi lại 'Power drill' và B21 gọi lại 'run out of things to say' không đổi, đều có ở giữa block nhưng callback cuối là B4."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Kẹt xe 2:30, khoan 4:00 và 3:15, nhãn chip lúc 2:45, 1:30 AM, bảy tháng app, tháng thứ tư marathon, ca 14 giờ và hợp đồng 4 giờ đều lấy từ tư liệu."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy; không có tên thương hiệu thật (chỉ nói 'a bag of chips')."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 8,
+      "label": "Block b08 (B23–B25)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B23, B24, B25 đúng thứ tự; số câu xấp xỉ est_lines (8, 10, 12)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Greg (priya_lead) nói ngắn, hụt hẫng và thật lòng; người kể khô, bình thản. Hai giọng khác nhau rõ."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B23 'Not even a sarcastic one.' và 'Me neither.' ở cuối; B24 'Long Tuesday.' ở cuối; B25 'It's ten o'clock.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Mỗi câu ngắn, một ý, dấu chấm ngắt nhịp; không có đoạn văn."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Phần REM và 'commas from time' được kể qua hình ảnh và câu ngắn; không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Câu cuối B25 gọi lại đèn 10 giờ của Clara từ B8 và B9."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Xét nghiệm và tim, 'four months ago', 'three weeks ago', sáu trăm giờ, REM và Berkeley đều lấy từ tư liệu; không thêm số liệu mới."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên; không có tên thương hiệu thật."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 9,
+      "label": "Block b09 (B26–B28)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B26, B27, B28 đúng thứ tự; số câu xấp xỉ est_lines (9, 8, 12)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Clara (grandma_lin) điềm, khô, không ấn tượng; người kể tách bạch qua mô tả và câu cảm. Với hai người nói vẫn phân biệt được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B26 'ninety seconds ago.' ở cuối; B27 'ever daydreams.' ở cuối; B28 'today is over.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu ngắn, một ý, dấu chấm ngắt nhịp; không đoạn văn."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Thông tin được kể qua cảnh (cú vấp, khối đỏ, cửa 4B) và hội thoại; không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Câu cuối B28 gọi lại câu chốt của Clara 'Lights off. Covers on. Today is over.' từ B8 và gag 10 giờ tối."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Hai tuần, chín mươi giây, mười chín tháng, hai năm rưỡi, 3:14 AM, 4B và câu nói của Clara đều lấy từ tư liệu."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên; không có tên thương hiệu thật; 'Symmetrical movie number four' là tên ngắn hư cấu."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 10,
+      "label": "Block b10 (B29–B31)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B29, B30, B31 đúng thứ tự; số câu xấp xỉ est_lines (11, 9, 10)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Greg (priya_lead) tự mỉa và hăng hái; Vance (kofi_barista) ngọt ngào, giả tạo, gọi 'friend'; người kể khô. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B29 'Greg stares at his wet shoes instead.' ở cuối; B30 'The line moves when it wants to, friend.' ở cuối; B31 'Greg is still optimizing.' ở cuối."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Các câu ngắn, một ý, dấu chấm ngắt nhịp; không đoạn văn."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Giá và add-on đi qua biển hiệu và hội thoại; không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Câu cuối B31 gọi lại 'optimizing' của Greg từ B29 và 'Clara ... at ten o'clock' từ B8."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "OFF-SWITCH $500 / 20 MIN, add-on 40 và 25 đô, ba giây đen, beep, 'rate your relaxation', 14 giờ và Vance đều lấy từ tư liệu."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên; không có tên thương hiệu thật; tên biển OFF-SWITCH là tên quán hư cấu."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    },
+    {
+      "round": 11,
+      "label": "Block b11 (B32–B34)",
+      "pass_rate": 1,
+      "checks": [
+        {
+          "id": "covers_beats",
+          "pass": true,
+          "reason": "Đủ ba nhịp B32, B33, B34 đúng thứ tự; số câu xấp xỉ est_lines (11, 9, 6)."
+        },
+        {
+          "id": "distinct_voices",
+          "pass": true,
+          "reason": "Clara (grandma_lin) khô, không ấn tượng ('Beds should be built, not bought.'); người kể bình thản, thẳng. Che tên vẫn đoán được."
+        },
+        {
+          "id": "setup_punch",
+          "pass": true,
+          "reason": "B32 'It still holds you.' ở cuối; B33 'a locked door, between yesterday and tomorrow.' ở cuối; B34 'It's free.' ở cuối câu chốt."
+        },
+        {
+          "id": "short_lines",
+          "pass": true,
+          "reason": "Câu ngắn, một ý, dấu chấm ngắt nhịp; không đoạn văn."
+        },
+        {
+          "id": "no_exposition_dump",
+          "pass": true,
+          "reason": "Kết được kể qua hành động (lắp giường, tắt đèn) và lời Clara; không có câu giảng dài."
+        },
+        {
+          "id": "callback",
+          "pass": true,
+          "reason": "Câu cuối gọi lại STEP 1 từ B2, cờ lê từ B2 và B8, Clara từ B8, và 'free' từ B31."
+        },
+        {
+          "id": "facts_from_source",
+          "pass": true,
+          "reason": "Cờ lê, thùng nhựa, khe hẹp, click, 'smaller bed' và chủ nhà làm giường nhỏ hơn đều lấy từ tư liệu; không có số liệu mới."
+        },
+        {
+          "id": "natural_english",
+          "pass": true,
+          "reason": "Tiếng Anh tự nhiên, không dịch máy; không có tên thương hiệu thật; câu chốt 'Step 2: ...' đúng định dạng."
+        }
+      ],
+      "fixes": [],
+      "applied": false
+    }
+  ]
+}
